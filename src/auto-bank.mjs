@@ -20,7 +20,7 @@ export async function loadAutoBank({fallback,fetchImpl=fetch,now=new Date()}={})
   if(!r.ok)throw Error('HTTP '+r.status);
   const text=await r.text();if(new TextEncoder().encode(text).length>MAX_BANK_BYTES)throw Error('題庫檔過大');
   const remote=currentBank(JSON.parse(text),{now});
-  if(fallback?.automation?.updated_at>remote.automation.updated_at)return {packet:currentBank(fallback,{now}),connection:'BUNDLED'};
+  if(fallback?.automation?.updated_at>remote.automation.updated_at||(fallback?.automation?.updated_at===remote.automation.updated_at&&(fallback.news?.candidates?.length??0)>(remote.news?.candidates?.length??0)))return {packet:currentBank(fallback,{now}),connection:'BUNDLED'};
   return {packet:remote,connection:'ONLINE'};
  }catch(error){
   return {packet:currentBank(fallback,{now}),connection:'OFFLINE',error:'連線未完成，使用網站內附的最近一次題庫'};

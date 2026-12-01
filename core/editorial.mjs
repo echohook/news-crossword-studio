@@ -8,6 +8,7 @@ const normalize=s=>(s??'').normalize('NFKC').replace(/[\p{P}\p{Z}\p{Cf}\s]/gu,''
 const body=c=>(c.clue??'').replace(/[（(][^）)]*字[）)]\s*$/u,'').trim();
 const institution=new Set('央行 國防部 外交部 海巡署 立法院 北約 安理會 聯合國 歐盟'.split(' '));
 export function editorialFacts(c){
+ const normWord=normalize(c.word),normClue=normalize(c.clue);
  const geo=isGeographicWord(c.word)||['國家或地區','地名'].includes(c.kind);
  const idiom=c.content_kind==='idiom';
  const definition=experiencedDefinition(c.word);
@@ -19,7 +20,7 @@ export function editorialFacts(c){
  const named=geo||agency||['企業','人物','颱風名稱'].includes(c.kind);
  const category=c.event?.categories?.[0];
  const domain=geo?'geography':idiom?'culture':definition?.domain??({'台灣':'politics','國際':'international','財經':'economy','科技':'technology','生活':'society','體育':'sports','文化':'culture'}[category]??'society');
- return {word:c.word,domain,idiom,geographic:geo,named_entity:named,institution:agency,applied,contextual,qualified:idiomQualified||(c.content_kind==='knowledge'?validateKnowledge(c,c.event):applied||contextual)};
+ return {word:c.word,normWord,normClue,domain,idiom,geographic:geo,named_entity:named,institution:agency,applied,contextual,qualified:idiomQualified||(c.content_kind==='knowledge'?validateKnowledge(c,c.event):applied||contextual)};
 }
 export function editorialLimits(target=12){
  return {idioms:2,geography:Math.max(1,Math.floor(target/6)),domain:Math.max(2,Math.ceil(target/3)),named:Math.max(2,Math.ceil(target/3)),institutions:Math.max(1,Math.floor(target/6)),domains:Math.min(4,Math.ceil(target/3)),applied:Math.ceil(target/2),contextual:0,preferred_contextual:Math.min(2,Math.floor(target/4))};
@@ -34,11 +35,11 @@ export function editorialSummary(candidates,fact=editorialFacts){
 export function editorialAdmission(existing,target,profile,factCache=new WeakMap()){
  if(!profile)return ()=>true;
  const fact=cachedFact(factCache);
- const start=editorialSummary(existing,fact),l=editorialLimits(target),clues=existing.map(c=>normalize(c.clue)),words=existing.map(c=>normalize(c.word));
+ const start=editorialSummary(existing,fact),l=editorialLimits(target),existingFacts=existing.map(fact);
  return added=>{
   const all=added.map(fact);if(all.some(f=>!f.qualified))return false;
-  for(const c of added)if(clues.some(x=>x.includes(normalize(c.word)))||words.some(w=>normalize(c.clue).includes(w)))return false;
-  if(added.length===2&&(normalize(added[0].clue).includes(normalize(added[1].word))||normalize(added[1].clue).includes(normalize(added[0].word))))return false;
+  for(const f of all)if(existingFacts.some(ef=>ef.normClue.includes(f.normWord)||f.normClue.includes(ef.normWord)))return false;
+  if(all.length===2&&(all[0].normClue.includes(all[1].normWord)||all[1].normClue.includes(all[0].normWord)))return false;
   const domains={...start.domains};for(const f of all)domains[f.domain]=(domains[f.domain]??0)+1;
   const seats=target-existing.length-added.length;
   return start.idioms+all.filter(f=>f.idiom).length<=l.idioms&&start.geography+all.filter(f=>f.geographic).length<=l.geography&&start.named+all.filter(f=>f.named_entity).length<=l.named&&start.institutions+all.filter(f=>f.institution).length<=l.institutions&&Object.values(domains).every(n=>n<=l.domain)&&Object.keys(domains).length+seats>=l.domains&&start.applied+all.filter(f=>f.applied).length+seats>=l.applied&&start.contextual+all.filter(f=>f.contextual).length+seats>=l.contextual;

@@ -1,5 +1,5 @@
 import {namedTyphoons,expandCandidates} from '../core/expansion.mjs';
-import {MAX_NEWS_EVENTS} from '../core/limits.mjs';
+import {MAX_NEWS_EVENTS,MAX_CANDIDATES} from '../core/limits.mjs';
 import {experiencedDefinition,EXPERIENCED_PROFILE} from '../core/experienced-definitions.mjs';
 import {definitionBody} from '../core/definitions.mjs';
 import {naturalClueOptions,CLUE_STYLE,normalized} from './clues.mjs';
@@ -69,7 +69,7 @@ export function buildBank(feedResults,{now=new Date(),previous,idioms=[],lexicon
  const collected=collectEvents(events,{issueDate:issue}),eventMap=new Map(collected.accepted.map(e=>[e.event_id,e])),seen=new Set(),usedClues=new Set(),candidates=[];
  const proposed=generateCandidates(collected.accepted).sort((a,b)=>(profile?Number(b.clue_options?.some(o=>o.clue_kind==='event'))-Number(a.clue_options?.some(o=>o.clue_kind==='event')):0)||eventMap.get(b.event_id).published_at.localeCompare(eventMap.get(a.event_id).published_at)||b.answer_score-a.answer_score||a.id.localeCompare(b.id));
  for(const c of proposed){
-  if(seen.has(c.word)||candidates.length>=500)continue;
+  if(seen.has(c.word)||candidates.length>=MAX_CANDIDATES)continue;
   for(const option of c.clue_options??[]){
    const candidate={...c,...option};delete candidate.clue_options;
    const clueText=normalized(candidate.clue);

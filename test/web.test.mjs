@@ -1,15 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {MAX_EDITIONS} from '../core/edition-policy.mjs';
 import {generateEditions} from '../core/editions.mjs';
 import {assertPrintableReport} from '../src/pdf.mjs';
 import {preparePacket} from '../src/worker.mjs';
 const input=JSON.parse(readFileSync(new URL('../core/examples/mixed-input.json',import.meta.url),'utf8'));
 const report=generateEditions(input,{solverOptions:{attempts:256,seed:2}});
 test('browser PDF accepts a complete, independently valid, nonrepeating batch',()=>assert.equal(assertPrintableReport(report),true));
-test('PDF rejects incomplete output and requests outside the 1-7 limit',()=>{
+test('PDF rejects incomplete output and requests outside the 1-MAX_EDITIONS limit',()=>{
  assert.throws(()=>assertPrintableReport({...report,status:'INCOMPLETE'}));
- assert.throws(()=>assertPrintableReport({...report,requested_count:8,generated_count:8}));
+ assert.throws(()=>assertPrintableReport({...report,requested_count:MAX_EDITIONS+1,generated_count:MAX_EDITIONS+1}));
 });
 test('PDF reverse scans even when a saved report claims all PASS',()=>{
  const r=structuredClone(report),p=r.editions[0].puzzle,b=Array.from({length:10},()=>Array(10).fill('■'));

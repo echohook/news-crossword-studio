@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {generateEditions} from '../editions.mjs';
-import {validateEditionDiversity} from '../edition-policy.mjs';
+import {MAX_EDITIONS,validateEditionDiversity} from '../edition-policy.mjs';
 const c=(id,word,clue)=>({id,word,event_id:id,clue});
 const pool=[c('a','黃金','貴重的黃色金屬。（2字）'),c('b','金牌','競賽第一名的獎牌。（2字）')];
 const options={solverOptions:{target:2,attempts:3,seed:2},maxVariantAttempts:1};
@@ -22,8 +22,8 @@ test('batch inputs are read-only and seed makes every edition reproducible',()=>
  assert.deepEqual(pool,before);assert.deepEqual(a,b);
 });
 test('count and attempt bounds fail before generation',()=>{
- for(const count of [0,-1,1.5,'3',8,7.5,50,NaN])assert.throws(()=>generateEditions(pool,{count}));
- assert.equal(generateEditions(pool,{...options,count:7}).requested_count,7);
+ for(const count of [0,-1,1.5,'3',MAX_EDITIONS+1,7.5,50,NaN])assert.throws(()=>generateEditions(pool,{count}));
+ assert.equal(generateEditions(pool,{...options,count:MAX_EDITIONS}).requested_count,MAX_EDITIONS);
  for(const maxVariantAttempts of [0,11,'2'])assert.throws(()=>generateEditions(pool,{maxVariantAttempts}));
 });
 test('incomplete target and leaking clues never enter printable batch',()=>{

@@ -70,15 +70,37 @@ export async function createReportPdf(report,{regular,bold}) {
   for(const [di,d]of ['H','V'].entries()) {
    const x=cols[di];draw((d==='H'?'橫向':'直向')+(sheet.mode==='player'?'題目':'答案')+(d==='H'?' →':' ↓'),x,head,15,true);
    page.drawLine({start:{x,y:head-7},end:{x:x+width,y:head-7},thickness:.5,color:rgb(.55,.55,.55)});
-   let y=head-28;
-   for(const e of entries[d]) {
-    const prefix=e.label+(d==='H'?'.':'、');
-    if(sheet.mode==='player') {
-     draw(prefix,x,y,13.5,true);
-     for(const line of wrap(e.clue,width-30,13.5)){draw(line,x+30,y,13.5);y-=18;}y-=4;
-    }else{draw(prefix,x,y,15,true);draw(e.answer,x+32,y,17,true);if(e.clue.startsWith('【成語】'))draw('【成語】',x+32+heavy.widthOfTextAtSize(e.answer,17)+8,y,10);y-=32;}
+   const startY=head-28;
+   if(sheet.mode==='player') {
+    const presets=[[13.5,18,4,30],[12,15.5,3,28],[11,14,2,26]];
+    let chosen=presets.at(-1),wrappedList=[];
+    for(const p of presets) {
+     const [fSize,lStep,gap,indent]=p;
+     const list=entries[d].map(e=>({e,lines:wrap(e.clue,width-indent,fSize)}));
+     const endY=list.reduce((yy,{lines})=>yy-lines.length*lStep-gap,startY);
+     chosen=p;wrappedList=list;
+     if(endY>=54)break;
+    }
+    const [fSize,lStep,gap,indent]=chosen;
+    let y=startY;
+    for(const {e,lines} of wrappedList) {
+     draw(e.label+(d==='H'?'.':'、'),x,y,fSize,true);
+     for(const line of lines){draw(line,x+indent,y,fSize);y-=lStep;}y-=gap;
+    }
+    if(y<54)throw Error('題目超出 A4 版面，請縮短提示後重新產題。');
+   } else {
+    const answerStep=startY-entries[d].length*32>=54?32:startY-entries[d].length*26>=54?26:22;
+    const ansSize=answerStep>=32?17:answerStep>=26?15:13.5;
+    const lblSize=answerStep>=32?15:13.5;
+    let y=startY;
+    for(const e of entries[d]) {
+     const prefix=e.label+(d==='H'?'.':'、');
+     draw(prefix,x,y,lblSize,true);draw(e.answer,x+32,y,ansSize,true);
+     if(e.clue.startsWith('【成語】'))draw('【成語】',x+32+heavy.widthOfTextAtSize(e.answer,ansSize)+8,y,10);
+     y-=answerStep;
+    }
+    if(y<54)throw Error('題目超出 A4 版面，請縮短提示後重新產題。');
    }
-   if(y<54)throw Error('題目超出 A4 版面，請縮短提示後重新產題。');
   }
   page.drawLine({start:{x:M,y:42},end:{x:W-M,y:42},thickness:.4,color:rgb(.65,.65,.65)});
   draw(sheet.mode==='player'?'新聞來源：中央通訊社 RSS｜時事與成語':'答案頁請另行保管，勿與作答頁同時發放。',M,27,9);

@@ -1,8 +1,10 @@
 import {MAX_NEWS_EVENTS,MAX_CANDIDATES} from '../core/limits.mjs';
 import {EXPERIENCED_PROFILE} from '../core/editorial.mjs';
+import {applyGameMode} from '../core/modes.mjs';
 import {createReportPdf} from './pdf.mjs';
 import {generateVerifiedEditions,verifiedCapacity} from '../core/verified-bank.mjs';
 import {collectEvents,generateCandidates} from '../core/news.mjs';
+import {gradeAnswers} from '../core/worksheet.mjs';
 import {checkCandidates} from '../core/model.mjs';
 export function preparePacket(raw) {
  const p=structuredClone(raw);
@@ -12,7 +14,7 @@ export function preparePacket(raw) {
  if(p.news.events.length>MAX_NEWS_EVENTS||p.idioms.length>300)throw Error('題庫過大，請分成數期匯入。');
  const collected=collectEvents(p.news.events,{issueDate:p.news.issue_date,fixture:p.news.dataset_mode==='fixture'});
  if(p.news.candidates===undefined)p.news.candidates=generateCandidates(collected.accepted);
- if(!Array.isArray(p.news.candidates)||p.news.candidates.length>MAX_CANDIDATES)throw Error('每期新聞候選上限為 500 題。');
+ if(!Array.isArray(p.news.candidates)||p.news.candidates.length>MAX_CANDIDATES)throw Error('每期新聞候選上限為 '+MAX_CANDIDATES+' 題。');
  if(p.idioms.length)checkCandidates(p.idioms);
  if(p.news.candidates.length)checkCandidates(p.news.candidates);
  if(p.automation?.generation_check&&verifiedCapacity(p)===null)delete p.automation.generation_check;
@@ -23,10 +25,13 @@ export function preparePacket(raw) {
 if(typeof self!=='undefined')self.onmessage=async({data})=>{
  try {
   if(data.type==='pdf'){const bytes=await createReportPdf(data.report,data.fonts);self.postMessage({id:data.id,type:'pdf',bytes},[bytes.buffer]);return;}
+  if(data.type==='grade'){const grade=gradeAnswers(data.puzzle,data.submission,{reveal:!!data.reveal,maxClueChars:data.maxClueChars??60});self.postMessage({id:data.id,type:'grade',grade});return;}
   const prepared=preparePacket(data.packet);
   if(data.type==='prepare'){self.postMessage({id:data.id,type:'prepared',...prepared});return;}
   if(data.type!=='generate')throw Error('未知操作。');
-  const report=generateVerifiedEditions(prepared.packet,{count:data.count,attempts:32,seed:data.seed??2,onProgress:progress=>self.postMessage({id:data.id,type:'progress',...progress})});
+  const configured=applyGameMode(prepared.packet,{mode:data.gameMode??'standard',topic:data.gameTopic??'all'});
+  const report=generateVerifiedEditions(configured.packet,{count:data.count,attempts:32,seed:data.seed??2,solverOptions:configured.solverOptions,onProgress:progress=>self.postMessage({id:data.id,type:'progress',...progress})});
+  report.game_mode={id:configured.modeSpec.id,label:configured.modeSpec.label,topic:configured.topicSpec.id,topic_label:configured.topicSpec.label};
   self.postMessage({id:data.id,type:'result',report,packet:prepared.packet});
  }catch(e){self.postMessage({id:data.id,type:'error',message:e.message});}
 };

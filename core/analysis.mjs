@@ -12,14 +12,20 @@ export function analyzeCandidates(candidates, {target=12,minEntries=8}={}) {
   const scope=filterCandidateScope(candidates);
   const pool=[...scope.accepted].sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
   const neighbors=new Map(pool.map(c=>[c.id,new Set()]));
+  const uniqueChars=pool.map(c=>[...new Set(Array.from(c.word))]);
   const links=[];
-  for(let i=0;i<pool.length;i++) for(let j=i+1;j<pool.length;j++) {
-    const b=new Set(Array.from(pool[j].word));
-    const shared=[...new Set(Array.from(pool[i].word).filter(ch=>b.has(ch)))];
-    if(shared.length) {
-      neighbors.get(pool[i].id).add(pool[j].id);
-      neighbors.get(pool[j].id).add(pool[i].id);
-      links.push({a:pool[i].id,b:pool[j].id,characters:shared});
+  for(let i=0;i<pool.length;i++) {
+    const charsA=uniqueChars[i], idA=pool[i].id;
+    for(let j=i+1;j<pool.length;j++) {
+      const charsB=uniqueChars[j];
+      const shared=[];
+      for(let a=0;a<charsA.length;a++) if(charsB.includes(charsA[a])) shared.push(charsA[a]);
+      if(shared.length) {
+        const idB=pool[j].id;
+        neighbors.get(idA).add(idB);
+        neighbors.get(idB).add(idA);
+        links.push({a:idA,b:idB,characters:shared});
+      }
     }
   }
   const crossable=pool.filter(c=>neighbors.get(c.id).size>0);

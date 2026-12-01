@@ -15,7 +15,7 @@ import {MAX_EDITIONS,answerKey,clueKey,validateEditionDiversity} from './edition
  * Shared characters remain permitted: only whole answers / questions are unique.
  */
 export function generateEditions(input,{count=1,solverOptions={},maxVariantAttempts=3,maxClueChars=60,onProgress=null}={}) {
- if(!Number.isSafeInteger(count)||count<1||count>MAX_EDITIONS)throw Error('份數需為 1～7 的整數');
+ if(!Number.isSafeInteger(count)||count<1||count>MAX_EDITIONS)throw Error('份數需為 1～'+MAX_EDITIONS+' 的整數');
  if(!Number.isSafeInteger(maxVariantAttempts)||maxVariantAttempts<1||maxVariantAttempts>10)throw Error('每份搜尋次數需為 1～10 的整數');
  if(onProgress!==null&&typeof onProgress!=='function')throw Error('onProgress 必須是函式');
  if(!input||typeof input!=='object')throw Error('需提供題庫輸入');

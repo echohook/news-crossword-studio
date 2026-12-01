@@ -1,4 +1,4 @@
-export const MAX_EDITIONS = 7;
+export const MAX_EDITIONS = 15;
 /** Content-only validation; independent of Solver and board geometry checks. */
 export const answerKey=value=>typeof value==='string'?value.normalize('NFKC').trim():'';
 export const clueKey=value=>typeof value==='string'?value.normalize('NFKC')
