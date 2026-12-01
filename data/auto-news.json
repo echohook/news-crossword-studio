@@ -4237,6 +4237,89 @@
         "content_revision": "cna-d373a780873ba2e8d79d"
       },
       {
+        "event_id": "cna-ef0e8e7a778cce186af6",
+        "dedup_key": "https://www.cna.com.tw/news/acn/202612010127.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T05:35:33.000Z",
+        "title": "中國青年找工作　求職者：競爭太激烈",
+        "rss_lead": "（中央社記者李雅雯上海1日電）中國今年迎來大學畢業生1270萬人，規模創新高。有青年求職者待業迄今5個月未覓得工作，直言就業市場「挺難的」，競爭者太多、競爭太激烈；也有求職者對於就業市場樂觀看待。",
+        "summary": "中國青年找工作　求職者：競爭太激烈",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-c4e2ef85196d8edfa244",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/acn/202612010127.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "中國青年找工作　求職者：競爭太激烈\n（中央社記者李雅雯上海1日電）中國今年迎來大學畢業生1270萬人，規模創新高。有青年求職者待業迄今5個月未覓得工作，直言就業市場「挺難的」，競爭者太多、競爭太激烈；也有求職者對於就業市場樂觀看待。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "就業",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "人力投入有報酬工作的狀態，產業轉型時須兼顧技能與職缺的配合。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "人力投入有報酬工作的狀態，產業轉型時須兼顧技能與職缺的配合。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-ef0e8e7a778cce186af6"
+        ],
+        "content_revision": "cna-ef0e8e7a778cce186af6"
+      },
+      {
+        "event_id": "cna-a547932a7755abb12b23",
+        "dedup_key": "https://www.cna.com.tw/news/acn/202612010131.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T05:41:42.000Z",
+        "title": "亞洲體育律師協會總部設香港",
+        "rss_lead": "（中央社記者張謙香港1日電）由亞洲奧林匹克理事會主導籌備成立的亞洲體育律師協會，已確定將總部和秘書處設在香港。",
+        "summary": "亞洲體育律師協會總部設香港",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-ef1598d3cad506d55bcf",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/acn/202612010131.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "亞洲體育律師協會總部設香港\n（中央社記者張謙香港1日電）由亞洲奧林匹克理事會主導籌備成立的亞洲體育律師協會，已確定將總部和秘書處設在香港。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-a547932a7755abb12b23"
+        ],
+        "content_revision": "cna-a547932a7755abb12b23"
+      },
+      {
         "event_id": "cna-b1d196796c055b2a0498",
         "dedup_key": "https://www.cna.com.tw/news/acul/202611250160.aspx",
         "event_date": "2026-11-25",
@@ -14532,6 +14615,300 @@
           "cna-784e257ecadaa9cf9068"
         ],
         "content_revision": "cna-784e257ecadaa9cf9068"
+      },
+      {
+        "event_id": "cna-d7758d0717cf2fa50640",
+        "dedup_key": "https://www.cna.com.tw/news/afe/202612010132.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T05:41:44.000Z",
+        "title": "台積電尾盤壓回收平盤　台股42000點大關得而復失",
+        "rss_lead": "（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天延續反彈走勢、震盪走高，盤中最多上漲1171.65點，收復42000點大關。可惜尾盤台積電股價壓回，大盤漲幅收斂，終場集中市場指數上漲420.49點或1.02%，收在41540.04點，為連續第4個交易日收紅。成交值新台幣1兆106億元。",
+        "summary": "台積電尾盤壓回收平盤　台股42000點大關得而復失",
+        "categories": [
+          "財經"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-a3ab09ddb92d8dc699cd",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/afe/202612010132.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "台積電尾盤壓回收平盤　台股42000點大關得而復失\n（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天延續反彈走勢、震盪走高，盤中最多上漲1171.65點，收復42000點大關。可惜尾盤台積電股價壓回，大盤漲幅收斂，終場集中市場指數上漲420.49點或1.02%，收在41540.04點，為連續第4個交易日收紅。成交值新台幣1兆106億元。",
+            "section": "財經"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "台股",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "以加權指數觀察整體表現、受企業獲利與資金流向影響的本地市場簡稱。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "以加權指數觀察整體表現、受企業獲利與資金流向影響的本地市場簡稱。（2字）"
+          },
+          {
+            "word": "新台幣",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-d7758d0717cf2fa50640"
+        ],
+        "content_revision": "cna-d7758d0717cf2fa50640"
+      },
+      {
+        "event_id": "cna-ad0a91a94a467dd75b5f",
+        "dedup_key": "https://www.cna.com.tw/news/afe/202612010138.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T05:53:57.000Z",
+        "title": "台股漲420.49點",
+        "rss_lead": "（中央社台北1日電）台北股市今天開低走高，收盤漲420.49點，為41540.04點，漲幅1.02%，成交金額新台幣1兆106.6億元。",
+        "summary": "台股漲420.49點",
+        "categories": [
+          "財經"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-eb4d0a1613eca7bf2f8e",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/afe/202612010138.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "台股漲420.49點\n（中央社台北1日電）台北股市今天開低走高，收盤漲420.49點，為41540.04點，漲幅1.02%，成交金額新台幣1兆106.6億元。",
+            "section": "財經"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "股市",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "集中交易公司股權的市場，價格會反映預期獲利及投資人的風險評價。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "集中交易公司股權的市場，價格會反映預期獲利及投資人的風險評價。（2字）"
+          },
+          {
+            "word": "台股",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "據報導，本地股票市場漲420.49點。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "event",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              },
+              {
+                "clue": "以加權指數觀察整體表現、受企業獲利與資金流向影響的本地市場簡稱。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "據報導，本地股票市場漲420.49點。（2字）"
+          },
+          {
+            "word": "新台幣",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-ad0a91a94a467dd75b5f"
+        ],
+        "content_revision": "cna-ad0a91a94a467dd75b5f"
+      },
+      {
+        "event_id": "cna-017d47abb943c9bbbbcc",
+        "dedup_key": "https://www.cna.com.tw/news/afe/202612010142.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T06:06:06.000Z",
+        "title": "12月台股期指漲292點",
+        "rss_lead": "（中央社台北1日電）台北股市今天終場漲420.49點，收41540.04點。12月台指期以41542點作收，上漲292點，與現貨相較，正價差1.96點。",
+        "summary": "12月台股期指漲292點",
+        "categories": [
+          "財經"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-8a10d23f7f0d69a3b530",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/afe/202612010142.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "12月台股期指漲292點\n（中央社台北1日電）台北股市今天終場漲420.49點，收41540.04點。12月台指期以41542點作收，上漲292點，與現貨相較，正價差1.96點。",
+            "section": "財經"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "股市",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "集中交易公司股權的市場，價格會反映預期獲利及投資人的風險評價。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "集中交易公司股權的市場，價格會反映預期獲利及投資人的風險評價。（2字）"
+          },
+          {
+            "word": "台股",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "以加權指數觀察整體表現、受企業獲利與資金流向影響的本地市場簡稱。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "以加權指數觀察整體表現、受企業獲利與資金流向影響的本地市場簡稱。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-017d47abb943c9bbbbcc"
+        ],
+        "content_revision": "cna-017d47abb943c9bbbbcc"
+      },
+      {
+        "event_id": "cna-c07b935fd03293dd0b00",
+        "dedup_key": "https://www.cna.com.tw/news/afe/202612010146.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T06:13:15.000Z",
+        "title": "台股上漲420點連4紅　PCB、光通訊等族群跌深反彈",
+        "rss_lead": "（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天延續反彈走勢，盤中最多上漲1171.65點，收復42000點大關，尾盤台積電股價壓回，大盤漲幅跟著收斂，終場集中市場指數上漲420.49點或1.02%，收在41540.04點，連續第4個交易日收紅，成交值新台幣1兆106億元。",
+        "summary": "台股上漲420點連4紅　PCB、光通訊等族群跌深反彈",
+        "categories": [
+          "財經"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-15fc96ed080c1df60fbc",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/afe/202612010146.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "台股上漲420點連4紅　PCB、光通訊等族群跌深反彈\n（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天延續反彈走勢，盤中最多上漲1171.65點，收復42000點大關，尾盤台積電股價壓回，大盤漲幅跟著收斂，終場集中市場指數上漲420.49點或1.02%，收在41540.04點，連續第4個交易日收紅，成交值新台幣1兆106億元。",
+            "section": "財經"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "台股",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "據報導，本地股票市場上漲420點連4紅　PCB、光通訊等族群跌深反彈。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "event",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              },
+              {
+                "clue": "以加權指數觀察整體表現、受企業獲利與資金流向影響的本地市場簡稱。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "據報導，本地股票市場上漲420點連4紅　PCB、光通訊等族群跌深反彈。（2字）"
+          },
+          {
+            "word": "新台幣",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-c07b935fd03293dd0b00"
+        ],
+        "content_revision": "cna-c07b935fd03293dd0b00"
       },
       {
         "event_id": "cna-79e85093db05f8ca029e",
@@ -33384,6 +33761,63 @@
           "cna-d47e3a3b75d224ea3329"
         ],
         "content_revision": "cna-d47e3a3b75d224ea3329"
+      },
+      {
+        "event_id": "cna-842502cc3ef121fb2a5d",
+        "dedup_key": "https://www.cna.com.tw/news/aipl/202612010125.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T05:33:29.000Z",
+        "title": "國際刑警組織大會台灣未受邀　外交部盼屏棄政治考量",
+        "rss_lead": "（中央社記者楊堯茹台北1日電）國際刑警組織全體大會登場，外交部今天表示，國際刑警組織沒有發邀請函給台灣，但這沒有影響友盟國家持續以多元管道表達對台灣的支持，也希望國際刑警組織屏棄政治考量，以公平、公正、公開的角度來看待台灣的國際參與。",
+        "summary": "國際刑警組織大會台灣未受邀　外交部盼屏棄政治考量",
+        "categories": [
+          "台灣"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-21465c598552b5f3faa7",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aipl/202612010125.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "國際刑警組織大會台灣未受邀　外交部盼屏棄政治考量\n（中央社記者楊堯茹台北1日電）國際刑警組織全體大會登場，外交部今天表示，國際刑警組織沒有發邀請函給台灣，但這沒有影響友盟國家持續以多元管道表達對台灣的支持，也希望國際刑警組織屏棄政治考量，以公平、公正、公開的角度來看待台灣的國際參與。",
+            "section": "台灣"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "外交部",
+            "kind": "機關或組織",
+            "clue_options": [
+              {
+                "clue": "據報導，某機關或組織盼屏棄政治考量。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "event",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              },
+              {
+                "clue": "辦理對外關係與領事事務，並在海外事故時協調急難協助的中央部會。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "據報導，某機關或組織盼屏棄政治考量。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-842502cc3ef121fb2a5d"
+        ],
+        "content_revision": "cna-842502cc3ef121fb2a5d"
       },
       {
         "event_id": "cna-d74c45cbe028fae1bddb",
@@ -61620,6 +62054,44 @@
     ],
     "candidates": [
       {
+        "word": "台股",
+        "kind": "財經用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "據報導，本地股票市場上漲420點連4紅　PCB、光通訊等族群跌深反彈。（2字）",
+        "id": "cna-c07b935fd03293dd0b00::台股",
+        "event_id": "cna-c07b935fd03293dd0b00",
+        "event_revision": "cna-c07b935fd03293dd0b00",
+        "source_support": [
+          {
+            "source_id": "rss-15fc96ed080c1df60fbc",
+            "evidence": "台股上漲420點連4紅　PCB、光通訊等族群跌深反彈\n（中央社記者曾仁凱台北1日電）AI市場信心重振，台股今天延續反彈走勢，盤中最多上漲1171.65點，收復42000點大關，尾盤台積電股價壓回，大盤漲幅跟著收斂，終場集中市場指數上漲420.49點或1.02%，收在41540.04點，連續第4個交易日收紅，成交值新台幣1兆106億元。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "event",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "外交部",
+        "kind": "機關或組織",
+        "answer_score": 89,
+        "difficulty": "medium",
+        "clue": "據報導，某機關或組織盼屏棄政治考量。（3字）",
+        "id": "cna-842502cc3ef121fb2a5d::外交部",
+        "event_id": "cna-842502cc3ef121fb2a5d",
+        "event_revision": "cna-842502cc3ef121fb2a5d",
+        "source_support": [
+          {
+            "source_id": "rss-21465c598552b5f3faa7",
+            "evidence": "國際刑警組織大會台灣未受邀　外交部盼屏棄政治考量\n（中央社記者楊堯茹台北1日電）國際刑警組織全體大會登場，外交部今天表示，國際刑警組織沒有發邀請函給台灣，但這沒有影響友盟國家持續以多元管道表達對台灣的支持，也希望國際刑警組織屏棄政治考量，以公平、公正、公開的角度來看待台灣的國際參與。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "event",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
         "word": "德國",
         "kind": "國家或地區",
         "answer_score": 86,
@@ -61708,25 +62180,6 @@
           {
             "source_id": "rss-e385d2b715579b2437df",
             "evidence": "馬克宏籲川普尊重法國選舉　勿加以干預\n（中央社巴黎30日綜合外電報導）法國總統馬克宏今天警告美國總統川普，不應「干預」法國總統大選。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "event",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "台股",
-        "kind": "財經用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "據報導，本地股票市場11月底開戶數1486.4萬人續創高　月增3.6萬人。（2字）",
-        "id": "cna-69c284359c5b665f9dbe::台股",
-        "event_id": "cna-69c284359c5b665f9dbe",
-        "event_revision": "cna-69c284359c5b665f9dbe",
-        "source_support": [
-          {
-            "source_id": "rss-ab249a44f070ccdf5192",
-            "evidence": "台股11月底開戶數1486.4萬人續創高　月增3.6萬人\n（中央社記者曾仁凱台北1日電）11月台股劇烈震盪，4萬點大關失而復得，全月下跌4092.28點，為連續第2個月回檔。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -62475,6 +62928,44 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
+        "word": "股市",
+        "kind": "財經用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "集中交易公司股權的市場，價格會反映預期獲利及投資人的風險評價。（2字）",
+        "id": "cna-017d47abb943c9bbbbcc::股市",
+        "event_id": "cna-017d47abb943c9bbbbcc",
+        "event_revision": "cna-017d47abb943c9bbbbcc",
+        "source_support": [
+          {
+            "source_id": "rss-8a10d23f7f0d69a3b530",
+            "evidence": "12月台股期指漲292點\n（中央社台北1日電）台北股市今天終場漲420.49點，收41540.04點。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "就業",
+        "kind": "財經用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "人力投入有報酬工作的狀態，產業轉型時須兼顧技能與職缺的配合。（2字）",
+        "id": "cna-ef0e8e7a778cce186af6::就業",
+        "event_id": "cna-ef0e8e7a778cce186af6",
+        "event_revision": "cna-ef0e8e7a778cce186af6",
+        "source_support": [
+          {
+            "source_id": "rss-c4e2ef85196d8edfa244",
+            "evidence": "有青年求職者待業迄今5個月未覓得工作，直言就業市場「挺難的」，競爭者太多、競爭太激烈；也有求職者對於就業市場樂觀看待。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
         "word": "安居樂業",
         "kind": "專業用語",
         "answer_domain": "culture",
@@ -62704,25 +63195,6 @@
           {
             "source_id": "rss-02043a5e8d2ab36f87e5",
             "evidence": "AFACT大會台北登場　許添財：數位貿易應以合作取代競爭\n（中央社記者梁家柔台北1日電）聯合國亞太貿易便捷化與電子商務理事會第44屆大會今天舉行開幕典禮，理事會主席暨商研院董事長許添財表示，在人工智慧（AI）發展、綠色轉型及地緣政治變局重塑全球貿易的時代，沒有任何經濟體能夠單打獨鬥並取得成功，而數位貿易需要建立在信任、互通性上，應以合作取代零和競爭，透過共享標準、相互投資及跨境貿易來建構可信賴的生態系統。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "外交部",
-        "kind": "機關或組織",
-        "answer_score": 89,
-        "difficulty": "medium",
-        "clue": "辦理對外關係與領事事務，並在海外事故時協調急難協助的中央部會。（3字）",
-        "id": "cna-28fec6edb50eb6b7a929::外交部",
-        "event_id": "cna-28fec6edb50eb6b7a929",
-        "event_revision": "cna-28fec6edb50eb6b7a929",
-        "source_support": [
-          {
-            "source_id": "rss-e4b0ee07b8b5ead4029e",
-            "evidence": "越南明年主辦APEC　外交部下週組團出席資深官員會議\n（中央社記者楊堯茹台北1日電）APEC明年主辦經濟體為越南，外交部今天表示，外交部將組團出席7日至9日在越南歸仁舉行的「非正式資深官員會議」，而經濟領袖會議將於明年11月5日至11日在富國島舉行。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -63252,25 +63724,6 @@
           {
             "source_id": "rss-2bb7be33d618538178ee",
             "evidence": "新台幣開盤貶1.4分　為32.96元\n（中央社台北1日電）台北外匯市場新台幣兌美元匯率今天以32.96元開盤，貶1.4分。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "股市",
-        "kind": "財經用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "集中交易公司股權的市場，價格會反映預期獲利及投資人的風險評價。（2字）",
-        "id": "cna-2803ce22f304b2493278::股市",
-        "event_id": "cna-2803ce22f304b2493278",
-        "event_revision": "cna-2803ce22f304b2493278",
-        "source_support": [
-          {
-            "source_id": "rss-3b1ad99d9ecb195a2b75",
-            "evidence": "台股開盤跌0.98點\n（中央社台北1日電）台北股市今天開盤跌0.98點，加權股價指數為41118.57點，成交金額新台幣147.93億元。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -64426,25 +64879,6 @@
         "difficulty": "medium",
         "clue": "具備工作能力與意願卻尚未找到有酬工作者，占整體勞動力人口的百分比。（3字）",
         "id": "cna-c3f747f44ad0a12de335::失業率",
-        "event_id": "cna-c3f747f44ad0a12de335",
-        "event_revision": "cna-c3f747f44ad0a12de335",
-        "source_support": [
-          {
-            "source_id": "rss-6886a3af863770edd21d",
-            "evidence": "身障失業人數創新高　德國研究：經濟疲軟阻礙就業平權\n（中央社記者林尚縈柏林29日專電）德國身心障礙者失業率連續3年上升，失業人數創13年來新高。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "就業",
-        "kind": "財經用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "人力投入有報酬工作的狀態，產業轉型時須兼顧技能與職缺的配合。（2字）",
-        "id": "cna-c3f747f44ad0a12de335::就業",
         "event_id": "cna-c3f747f44ad0a12de335",
         "event_revision": "cna-c3f747f44ad0a12de335",
         "source_support": [
@@ -71549,6 +71983,39 @@
       "clue_profile": "experienced-adults-v1"
     },
     {
+      "id": "idiom:按部就班",
+      "event_id": "idiom:按部就班",
+      "word": "按部就班",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "依循既定程序與規範逐項推進，行事井然有序。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "依循既定程序與規範逐項推進，行事井然有序。"
+      },
+      "related_news": {
+        "event_id": "cna-842502cc3ef121fb2a5d",
+        "method": "shared_character",
+        "seed_word": "外交部",
+        "shared_character": "部",
+        "path": [
+          {
+            "from": "外交部",
+            "to": "按部就班",
+            "character": "部"
+          }
+        ],
+        "source_id": "rss-21465c598552b5f3faa7"
+      }
+    },
+    {
       "id": "idiom:日新月異",
       "event_id": "idiom:日新月異",
       "word": "日新月異",
@@ -71843,39 +72310,6 @@
           }
         ],
         "source_id": "rss-8992d00a89166a33d826"
-      }
-    },
-    {
-      "id": "idiom:按部就班",
-      "event_id": "idiom:按部就班",
-      "word": "按部就班",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "依循既定程序與規範逐項推進，行事井然有序。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "依循既定程序與規範逐項推進，行事井然有序。"
-      },
-      "related_news": {
-        "event_id": "cna-fe8f0f9d6214d50630f6",
-        "method": "shared_character",
-        "seed_word": "文化部",
-        "shared_character": "部",
-        "path": [
-          {
-            "from": "文化部",
-            "to": "按部就班",
-            "character": "部"
-          }
-        ],
-        "source_id": "rss-6d82768364127e020d1c"
       }
     },
     {
@@ -75466,7 +75900,7 @@
   },
   "automation": {
     "enabled": true,
-    "updated_at": "2026-12-01T05:56:31.381Z",
+    "updated_at": "2026-12-01T06:26:30.238Z",
     "window": {
       "from": "2026-11-25",
       "to": "2026-12-01"
@@ -75566,7 +76000,7 @@
       "seed": 2,
       "attempts": 16,
       "backtrack": true,
-      "fingerprint": "4d660d8de65de764ebd4b7889cd46b2fe7c8054744f328435bc8e2c7ffb769ce",
+      "fingerprint": "e4ee4a9749fbcf6c31aff484978a2fa5d6e2d597fae1e603d0519ed8b3c7606f",
       "grid_valid": true,
       "editorial_valid": true,
       "nonrepeating": true
