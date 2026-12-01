@@ -15,10 +15,10 @@ let bankConnection='ONLINE';
 let packet,report=null,preview=null,mode='player',editionIndex=0,worker,active=false;
 let nextId=1;const pending=new Map();
 const playSessions=new Map();
-let timerHandle=null,isComposing=false;
+let timerHandle=null,isComposing=false,boardZoomed=false;
 
 function startWorker(){
- worker=new Worker(new URL('./worker.js?v=1.16.1',import.meta.url),{type:'module'});
+ worker=new Worker(new URL('./worker.js?v=1.16.2',import.meta.url),{type:'module'});
  worker.onmessage=({data})=>{
   if(data.type==='progress'){
    if(!pending.has(data.id))return;
@@ -242,9 +242,13 @@ function drawWorksheet(sheet,edition=null){
  $('board').replaceChildren();$('board').style.setProperty('--size',sheet.size);
  for(const [r,row]of sheet.board.entries())for(const[c,v]of row.entries()){
   const ck=r+','+c;
+  const labels=starts.get(ck)??{};
+  const val=playMode?session.grid[r][c]:starterPreviewSet.has(ck)?edition?.answers?.board?.[r]?.[c]?.value:v.value;
   let cls='cell'+(v.block?' block':'');
   if(!v.block&&playMode){
    cls+=' playable';
+   if(val)cls+=' has-letter';
+   if(labels.H||labels.V)cls+=' has-start';
    if(inWordSet.has(ck))cls+=' in-word';
    const st=session.statusMap.get(ck);if(st)cls+=' '+st;
    if(session.starters.has(ck))cls+=' starter';
@@ -255,10 +259,8 @@ function drawWorksheet(sheet,edition=null){
   }
   const cell=el('div',cls);
   if(!v.block){
-   const labels=starts.get(ck)??{};
    if(labels.H)cell.append(el('span','num',labels.H));
    if(labels.V)cell.append(el('span','num'+(labels.H?' right':''),labels.V));
-   const val=playMode?session.grid[r][c]:starterPreviewSet.has(ck)?edition?.answers?.board?.[r]?.[c]?.value:v.value;
    if(val)cell.append(el('span','letter',val));
    if(playMode){
     cell.onclick=()=>{
@@ -470,6 +472,18 @@ cellInput.addEventListener('keydown',ev=>{
  }
 });
 
+$('btn-zoom').onclick=()=>{
+ boardZoomed=!boardZoomed;
+ const vp=$('board-viewport');
+ if(vp)vp.classList.toggle('zoomed',boardZoomed);
+ $('btn-zoom').textContent=boardZoomed?'🔍 還原大小':'🔍 放大盤面';
+ $('btn-zoom').setAttribute('aria-pressed',String(boardZoomed));
+ if(boardZoomed){
+  const focusedCell=$('board')?.querySelector('.cell.focused');
+  if(focusedCell)focusedCell.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+ }
+ focusCellInput();
+};
 $('btn-dir').onclick=()=>{
  const e=report?.editions[editionIndex];if(!e||mode!=='play')return;
  const session=getPlaySession(e),rec=session.cellMap.get(session.focus.r+','+session.focus.c);
