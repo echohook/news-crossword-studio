@@ -19571,6 +19571,140 @@
         "content_revision": "cna-89b2a11eb74a37121a1f"
       },
       {
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "dedup_key": "https://www.cna.com.tw/news/ahel/202612010014.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T00:37:25.000Z",
+        "title": "新竹關西清晨10.5度　吳德榮：各地白天暖如春、高溫上看30度",
+        "rss_lead": "（中央社記者張雄風台北1日電）氣象署表示，今晨平地最低溫在新竹縣關西鎮攝氏10.5度；吳德榮今天指出，白天各地暖陽如春、逐日回溫，週末高溫上看32度，8日前後才會有東北季風南下。",
+        "summary": "新竹關西清晨10.5度　吳德榮：各地白天暖如春、高溫上看30度",
+        "categories": [
+          "生活"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-3fbea90e100ea32ae258",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/ahel/202612010014.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "新竹關西清晨10.5度　吳德榮：各地白天暖如春、高溫上看30度\n（中央社記者張雄風台北1日電）氣象署表示，今晨平地最低溫在新竹縣關西鎮攝氏10.5度；吳德榮今天指出，白天各地暖陽如春、逐日回溫，週末高溫上看32度，8日前後才會有東北季風南下。",
+            "section": "生活"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "季風",
+            "kind": "專業用語",
+            "answer_domain": "environment",
+            "clue_options": [
+              {
+                "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-fd88c3175d40d6dc77de"
+        ],
+        "content_revision": "cna-fd88c3175d40d6dc77de"
+      },
+      {
+        "event_id": "cna-d4e6dd9d7e8151f8c172",
+        "dedup_key": "https://www.cna.com.tw/news/ahel/202612010018.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T00:58:34.000Z",
+        "title": "AI愈聰明人腦愈懶惰？　全球中央搶救思考力",
+        "rss_lead": "（中央社台北1日電）AI愈聰明，人們反而需要保有不急著求答案的耐心。讀長文、寫下想法、與人辯論不同觀點，看似老套，卻是不能外包的思考練習。《全球中央》雜誌12月號封面故事〈搶救思考力〉看各國如何找回閱讀力，在科技浪潮中守住自己的判斷。",
+        "summary": "AI愈聰明人腦愈懶惰？　全球中央搶救思考力",
+        "categories": [
+          "生活"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-b3309fa428b8674e055c",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/ahel/202612010018.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "AI愈聰明人腦愈懶惰？　全球中央搶救思考力\n（中央社台北1日電）AI愈聰明，人們反而需要保有不急著求答案的耐心。讀長文、寫下想法、與人辯論不同觀點，看似老套，卻是不能外包的思考練習。《全球中央》雜誌12月號封面故事〈搶救思考力〉看各國如何找回閱讀力，在科技浪潮中守住自己的判斷。",
+            "section": "生活"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-d4e6dd9d7e8151f8c172"
+        ],
+        "content_revision": "cna-d4e6dd9d7e8151f8c172"
+      },
+      {
+        "event_id": "cna-3bc6d4f0d514d8364312",
+        "dedup_key": "https://www.cna.com.tw/news/ahel/202612010030.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T01:55:01.000Z",
+        "title": "曾獲醫療典範獎　名醫陳順勝82歲癌逝",
+        "rss_lead": "（中央社記者林巧璉高雄1日電）高雄長庚表示，長庚醫院名譽副院長陳順勝11月30日因癌症辭世，享年82歲。陳順勝因曾擔任前總統陳水扁醫療小組副召集人而廣為人知，他也是庫賈氏病專家，並長年投身偏鄉醫療，曾獲頒醫療典範獎。",
+        "summary": "曾獲醫療典範獎　名醫陳順勝82歲癌逝",
+        "categories": [
+          "生活"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-68a1a6881f6b4d506d93",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/ahel/202612010030.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "曾獲醫療典範獎　名醫陳順勝82歲癌逝\n（中央社記者林巧璉高雄1日電）高雄長庚表示，長庚醫院名譽副院長陳順勝11月30日因癌症辭世，享年82歲。陳順勝因曾擔任前總統陳水扁醫療小組副召集人而廣為人知，他也是庫賈氏病專家，並長年投身偏鄉醫療，曾獲頒醫療典範獎。",
+            "section": "生活"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "醫療",
+            "kind": "生活用語",
+            "clue_options": [
+              {
+                "clue": "結合診斷、治療與照護處理健康問題的專業服務，資源分配涉及公平與效率。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "結合診斷、治療與照護處理健康問題的專業服務，資源分配涉及公平與效率。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-3bc6d4f0d514d8364312"
+        ],
+        "content_revision": "cna-3bc6d4f0d514d8364312"
+      },
+      {
         "event_id": "cna-1b751fb51885f152bec5",
         "dedup_key": "https://www.cna.com.tw/news/aipl/202611250098.aspx",
         "event_date": "2026-11-25",
@@ -30901,6 +31035,123 @@
           "cna-66be5fa69ebb9f0373dd"
         ],
         "content_revision": "cna-66be5fa69ebb9f0373dd"
+      },
+      {
+        "event_id": "cna-ff9b4297ab56848fff87",
+        "dedup_key": "https://www.cna.com.tw/news/aipl/202612010026.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T01:43:52.000Z",
+        "title": "選後是否啟動內閣改組？卓榮泰：目前並無深入討論",
+        "rss_lead": "（中央社記者陳俊華台北1日電）九合一選舉剛落幕，各界關注行政院是否改組。行政院長卓榮泰今天說，總統依憲法任用行政院長及官員，屬總統職權，目前並沒有任何深入討論。",
+        "summary": "選後是否啟動內閣改組？卓榮泰：目前並無深入討論",
+        "categories": [
+          "台灣"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-69212fcd5affd950cc5a",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aipl/202612010026.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "選後是否啟動內閣改組？卓榮泰：目前並無深入討論\n（中央社記者陳俊華台北1日電）九合一選舉剛落幕，各界關注行政院是否改組。行政院長卓榮泰今天說，總統依憲法任用行政院長及官員，屬總統職權，目前並沒有任何深入討論。",
+            "section": "台灣"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "選舉",
+            "kind": "專業用語",
+            "answer_domain": "politics",
+            "clue_options": [
+              {
+                "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-ff9b4297ab56848fff87"
+        ],
+        "content_revision": "cna-ff9b4297ab56848fff87"
+      },
+      {
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "dedup_key": "https://www.cna.com.tw/news/aipl/202612010031.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T01:56:03.000Z",
+        "title": "是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視",
+        "rss_lead": "（中央社記者陳俊華台北1日電）立法院會11月20日三讀通過普發現金新台幣2萬元特別條例。行政院長卓榮泰今天說，只要不需舉債、不排擠其他政務正常運作、合法合憲等3條件同時存在，4700億元經費從何而來，會全面檢討。",
+        "summary": "是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視",
+        "categories": [
+          "台灣"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-7dd9273ce62ebf386ef2",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aipl/202612010031.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "是否普發2萬？卓榮泰：不舉債等3條件下審慎檢視\n（中央社記者陳俊華台北1日電）立法院會11月20日三讀通過普發現金新台幣2萬元特別條例。行政院長卓榮泰今天說，只要不需舉債、不排擠其他政務正常運作、合法合憲等3條件同時存在，4700億元經費從何而來，會全面檢討。",
+            "section": "台灣"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "立法院",
+            "kind": "機關或組織",
+            "clue_options": [
+              {
+                "clue": "透過法律案、預算案及質詢等職權監督行政部門的中央民意機關。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "透過法律案、預算案及質詢等職權監督行政部門的中央民意機關。（3字）"
+          },
+          {
+            "word": "新台幣",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-a2b407ffdcc63bd48cd2"
+        ],
+        "content_revision": "cna-a2b407ffdcc63bd48cd2"
       },
       {
         "event_id": "cna-d74c45cbe028fae1bddb",
@@ -48853,6 +49104,89 @@
         "content_revision": "cna-39fdadecc9d5683437ea"
       },
       {
+        "event_id": "cna-5413864ceef5fbac5688",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612010013.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T00:29:23.000Z",
+        "title": "金正恩列車據傳已進入中國　首次國是訪問將會習近平",
+        "rss_lead": "（中央社首爾1日綜合外電報導）北韓領導人金正恩應中國國家主席習近平之邀前往北京進行國是訪問，這將是他首次對中國的全規格國是訪問。據日媒報導，載有金正恩的專屬列車，今天凌晨已自北韓進入中國。",
+        "summary": "金正恩列車據傳已進入中國　首次國是訪問將會習近平",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-cd9472ab0f65c8b4ed46",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612010013.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "金正恩列車據傳已進入中國　首次國是訪問將會習近平\n（中央社首爾1日綜合外電報導）北韓領導人金正恩應中國國家主席習近平之邀前往北京進行國是訪問，這將是他首次對中國的全規格國是訪問。據日媒報導，載有金正恩的專屬列車，今天凌晨已自北韓進入中國。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-5413864ceef5fbac5688"
+        ],
+        "content_revision": "cna-5413864ceef5fbac5688"
+      },
+      {
+        "event_id": "cna-2fba9761c17a5a14c6b7",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612010021.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T01:13:41.000Z",
+        "title": "台灣捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫",
+        "rss_lead": "（中央社記者唐雅陵聖保羅30日專電）駐巴西代表廖志賢11月26日應邀出席首都巴西利亞扶輪社活動，活動由扶輪社社長席瓦主持，並由該社團隊介紹由台灣駐巴西代表處合作贊助100部輪椅的「包容之輪」關懷計畫。",
+        "summary": "台灣捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-67270ac1bb895bca0a9f",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612010021.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "台灣捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫\n（中央社記者唐雅陵聖保羅30日專電）駐巴西代表廖志賢11月26日應邀出席首都巴西利亞扶輪社活動，活動由扶輪社社長席瓦主持，並由該社團隊介紹由台灣駐巴西代表處合作贊助100部輪椅的「包容之輪」關懷計畫。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "台灣",
+            "kind": "國家或地區",
+            "clue_options": [
+              {
+                "clue": "據報導，某國捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "event",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "據報導，某國捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-2fba9761c17a5a14c6b7"
+        ],
+        "content_revision": "cna-2fba9761c17a5a14c6b7"
+      },
+      {
         "event_id": "cna-d01abb83f0a42e7d8409",
         "dedup_key": "https://www.cna.com.tw/news/aopl/202612010022.aspx",
         "event_date": "2026-12-01",
@@ -48902,6 +49236,156 @@
           "cna-d01abb83f0a42e7d8409"
         ],
         "content_revision": "cna-d01abb83f0a42e7d8409"
+      },
+      {
+        "event_id": "cna-62e0467eb448db3d6f5a",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612010024.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T01:27:48.000Z",
+        "title": "中國管制人形、帶腿機器人出口　強化科技戰略布局",
+        "rss_lead": "（中央社北京1日綜合外電報導）中國宣布將對具潛在軍事用途的人形及其他帶腿式機器人出口實施管制，新規將於年底正式生效。這顯示北京正尋求在尖端科技領域建立對關鍵技術的掌控優勢。",
+        "summary": "中國管制人形、帶腿機器人出口　強化科技戰略布局",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-d190e0fc82a084f3bc93",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612010024.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "中國管制人形、帶腿機器人出口　強化科技戰略布局\n（中央社北京1日綜合外電報導）中國宣布將對具潛在軍事用途的人形及其他帶腿式機器人出口實施管制，新規將於年底正式生效。這顯示北京正尋求在尖端科技領域建立對關鍵技術的掌控優勢。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "機器人",
+            "kind": "科技用語",
+            "clue_options": [
+              {
+                "clue": "整合感測、控制與機械結構，可自動執行搬運、組裝或精密作業的裝置。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "整合感測、控制與機械結構，可自動執行搬運、組裝或精密作業的裝置。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-62e0467eb448db3d6f5a"
+        ],
+        "content_revision": "cna-62e0467eb448db3d6f5a"
+      },
+      {
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612010028.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T01:50:57.000Z",
+        "title": "洛杉磯嚴防強烈風暴來襲　恐引發致命洪患",
+        "rss_lead": "（中央社洛杉磯30日綜合外電報導）美國加州洛杉磯地區今天嚴陣以待，準備迎接即將到來的豪雨。氣象預報人員警告，這波豪雨恐在遭野火肆虐過的山坡及人口稠密地區引發可能「危及生命」的洪災。",
+        "summary": "洛杉磯嚴防強烈風暴來襲　恐引發致命洪患",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-a09cd2ab5589397ff37a",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612010028.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "洛杉磯嚴防強烈風暴來襲　恐引發致命洪患\n（中央社洛杉磯30日綜合外電報導）美國加州洛杉磯地區今天嚴陣以待，準備迎接即將到來的豪雨。氣象預報人員警告，這波豪雨恐在遭野火肆虐過的山坡及人口稠密地區引發可能「危及生命」的洪災。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "豪雨",
+            "kind": "生活用語",
+            "clue_options": [
+              {
+                "clue": "氣象警戒中，以累積降水量達到較高門檻判定的強降雨等級。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "氣象警戒中，以累積降水量達到較高門檻判定的強降雨等級。（2字）"
+          },
+          {
+            "word": "野火",
+            "kind": "專業用語",
+            "answer_domain": "environment",
+            "clue_options": [
+              {
+                "clue": "在森林或草地等自然植被區域蔓延的火災，煙霾也可能造成跨境影響。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "在森林或草地等自然植被區域蔓延的火災，煙霾也可能造成跨境影響。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-a5c5a5ced00ce8d6621d"
+        ],
+        "content_revision": "cna-a5c5a5ced00ce8d6621d"
+      },
+      {
+        "event_id": "cna-df99b9b0320203082621",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612010033.aspx",
+        "event_date": "2026-12-01",
+        "updated_at": "2026-12-01",
+        "published_at": "2026-12-01T02:10:07.000Z",
+        "title": "胡德堡基地槍案兇手　美聯邦法官裁定暫緩槍決",
+        "rss_lead": "（中央社華盛頓30日綜合外電報導）美國聯邦法官今天裁定，暫緩執行德州軍事基地槍擊案兇手哈山（Nidal Hasan）死刑。他因2009年在胡德堡（Fort Hood）殺害13人而被定罪。",
+        "summary": "胡德堡基地槍案兇手　美聯邦法官裁定暫緩槍決",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-795df1700eb37d17ff6b",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612010033.aspx",
+            "published_at": "2026-12-01",
+            "excerpt": "胡德堡基地槍案兇手　美聯邦法官裁定暫緩槍決\n（中央社華盛頓30日綜合外電報導）美國聯邦法官今天裁定，暫緩執行德州軍事基地槍擊案兇手哈山（Nidal Hasan）死刑。他因2009年在胡德堡（Fort Hood）殺害13人而被定罪。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-df99b9b0320203082621"
+        ],
+        "content_revision": "cna-df99b9b0320203082621"
       },
       {
         "event_id": "cna-c4c50efeefc4fe5bbe29",
@@ -57401,6 +57885,25 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
+        "word": "台灣",
+        "kind": "國家或地區",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "據報導，某國捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫。（2字）",
+        "id": "cna-2fba9761c17a5a14c6b7::台灣",
+        "event_id": "cna-2fba9761c17a5a14c6b7",
+        "event_revision": "cna-2fba9761c17a5a14c6b7",
+        "source_support": [
+          {
+            "source_id": "rss-67270ac1bb895bca0a9f",
+            "evidence": "台灣捐百部輪椅　巴西利亞扶輪社推包容之輪關懷計畫\n（中央社記者唐雅陵聖保羅30日專電）駐巴西代表廖志賢11月26日應邀出席首都巴西利亞扶輪社活動，活動由扶輪社社長席瓦主持，並由該社團隊介紹由台灣駐巴西代表處合作贊助100部輪椅的「包容之輪」關懷計畫。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "event",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
         "word": "新台幣",
         "kind": "財經用語",
         "answer_score": 89,
@@ -57736,25 +58239,6 @@
           {
             "source_id": "rss-8a1a1145df37786a1aa1",
             "evidence": "無人機襲科威特釀2義大利人死亡　聯合國秘書長籲各方克制\n（中央社紐約聯合國總部27日綜合外電報導）聯合國秘書長古特瑞斯（Antonio Guterres）今天譴責一起被指控由伊朗發動的無人機攻擊事件。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "event",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "台灣",
-        "kind": "國家或地區",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "據報導，某國與羅馬尼亞國防組織簽合作備忘錄　深化軍工航太交流。（2字）",
-        "id": "cna-c9322f534516c6b14f41::台灣",
-        "event_id": "cna-c9322f534516c6b14f41",
-        "event_revision": "cna-c9322f534516c6b14f41",
-        "source_support": [
-          {
-            "source_id": "rss-600fbb8219a66ddd71c0",
-            "evidence": "台灣與羅馬尼亞國防組織簽合作備忘錄　深化軍工航太交流\n（中央社記者劉郁葶布拉格27日專電）台灣國防產業發展協會理事長吳明蔚與羅馬尼亞國防工業雇主組織（OPIA）執行長皮爾克勒貝斯庫（Răzvan-Marian Pîrcălăbescu）今日在布加勒斯特簽署瞭解備忘錄，深化台灣與羅馬尼亞的軍工與航太產業交流。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -58238,6 +58722,44 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
+        "word": "立法院",
+        "kind": "機關或組織",
+        "answer_score": 89,
+        "difficulty": "medium",
+        "clue": "透過法律案、預算案及質詢等職權監督行政部門的中央民意機關。（3字）",
+        "id": "cna-a2b407ffdcc63bd48cd2::立法院",
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "event_revision": "cna-a2b407ffdcc63bd48cd2",
+        "source_support": [
+          {
+            "source_id": "rss-7dd9273ce62ebf386ef2",
+            "evidence": "卓榮泰：不舉債等3條件下審慎檢視\n（中央社記者陳俊華台北1日電）立法院會11月20日三讀通過普發現金新台幣2萬元特別條例。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "醫療",
+        "kind": "生活用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "結合診斷、治療與照護處理健康問題的專業服務，資源分配涉及公平與效率。（2字）",
+        "id": "cna-3bc6d4f0d514d8364312::醫療",
+        "event_id": "cna-3bc6d4f0d514d8364312",
+        "event_revision": "cna-3bc6d4f0d514d8364312",
+        "source_support": [
+          {
+            "source_id": "rss-68a1a6881f6b4d506d93",
+            "evidence": "曾獲醫療典範獎　名醫陳順勝82歲癌逝\n（中央社記者林巧璉高雄1日電）高雄長庚表示，長庚醫院名譽副院長陳順勝11月30日因癌症辭世，享年82歲。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
         "word": "網路攻擊",
         "kind": "科技用語",
         "answer_score": 92,
@@ -58250,6 +58772,65 @@
           {
             "source_id": "rss-f0a64c9d764ae59762a5",
             "evidence": "網攻嚴重  香港推預防措施\n（中央社記者張謙香港1日電）香港最近受網路攻擊情況嚴重，最新個案涉及30萬人個資可能受影響，港府為此宣布多項預防措施，包括為中小企業等提供免費人工智慧（AI）保安掃描。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "豪雨",
+        "kind": "生活用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "氣象警戒中，以累積降水量達到較高門檻判定的強降雨等級。（2字）",
+        "id": "cna-a5c5a5ced00ce8d6621d::豪雨",
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "event_revision": "cna-a5c5a5ced00ce8d6621d",
+        "source_support": [
+          {
+            "source_id": "rss-a09cd2ab5589397ff37a",
+            "evidence": "洛杉磯嚴防強烈風暴來襲　恐引發致命洪患\n（中央社洛杉磯30日綜合外電報導）美國加州洛杉磯地區今天嚴陣以待，準備迎接即將到來的豪雨。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "野火",
+        "kind": "專業用語",
+        "answer_domain": "environment",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "在森林或草地等自然植被區域蔓延的火災，煙霾也可能造成跨境影響。（2字）",
+        "id": "cna-a5c5a5ced00ce8d6621d::野火",
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "event_revision": "cna-a5c5a5ced00ce8d6621d",
+        "source_support": [
+          {
+            "source_id": "rss-a09cd2ab5589397ff37a",
+            "evidence": "氣象預報人員警告，這波豪雨恐在遭野火肆虐過的山坡及人口稠密地區引發可能「危及生命」的洪災。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "選舉",
+        "kind": "專業用語",
+        "answer_domain": "politics",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）",
+        "id": "cna-ff9b4297ab56848fff87::選舉",
+        "event_id": "cna-ff9b4297ab56848fff87",
+        "event_revision": "cna-ff9b4297ab56848fff87",
+        "source_support": [
+          {
+            "source_id": "rss-69212fcd5affd950cc5a",
+            "evidence": "卓榮泰：目前並無深入討論\n（中央社記者陳俊華台北1日電）九合一選舉剛落幕，各界關注行政院是否改組。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -58277,12 +58858,12 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "美元",
+        "word": "匯率",
         "kind": "財經用語",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "國際貿易與外匯存底常用的計價貨幣，其利率變動牽動跨境資金。（2字）",
-        "id": "cna-8b7b1e7ef5ae7d7a3605::美元",
+        "clue": "出口商收取外幣後換回本國貨幣的所得，會受這項比價影響。（2字）",
+        "id": "cna-8b7b1e7ef5ae7d7a3605::匯率",
         "event_id": "cna-8b7b1e7ef5ae7d7a3605",
         "event_revision": "cna-8b7b1e7ef5ae7d7a3605",
         "source_support": [
@@ -58296,12 +58877,12 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "匯率",
+        "word": "美元",
         "kind": "財經用語",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "出口商收取外幣後換回本國貨幣的所得，會受這項比價影響。（2字）",
-        "id": "cna-8b7b1e7ef5ae7d7a3605::匯率",
+        "clue": "國際貿易與外匯存底常用的計價貨幣，其利率變動牽動跨境資金。（2字）",
+        "id": "cna-8b7b1e7ef5ae7d7a3605::美元",
         "event_id": "cna-8b7b1e7ef5ae7d7a3605",
         "event_revision": "cna-8b7b1e7ef5ae7d7a3605",
         "source_support": [
@@ -58354,19 +58935,19 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "選舉",
+        "word": "季風",
         "kind": "專業用語",
-        "answer_domain": "politics",
+        "answer_domain": "environment",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）",
-        "id": "cna-66be5fa69ebb9f0373dd::選舉",
-        "event_id": "cna-66be5fa69ebb9f0373dd",
-        "event_revision": "cna-66be5fa69ebb9f0373dd",
+        "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）",
+        "id": "cna-fd88c3175d40d6dc77de::季風",
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "event_revision": "cna-fd88c3175d40d6dc77de",
         "source_support": [
           {
-            "source_id": "rss-16eabc2e698c3b4f6e36",
-            "evidence": "花蓮縣長選舉驗票　地院完成查封程序12/4起重新計票\n（中央社記者李先鳳花蓮縣1日電）無黨籍花蓮縣長候選人張峻以357票之差敗選，聲請驗票。"
+            "source_id": "rss-3fbea90e100ea32ae258",
+            "evidence": "新竹關西清晨10.5度　吳德榮：各地白天暖如春、高溫上看30度\n（中央社記者張雄風台北1日電）氣象署表示，今晨平地最低溫在新竹縣關西鎮攝氏10.5度；吳德榮今天指出，白天各地暖陽如春、逐日回溫，週末高溫上看32度，8日前後才會有東北季風南下。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -58686,25 +59267,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "防災",
-        "kind": "生活用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "在災害發生前降低曝險與脆弱性的工作，包含土地管理、整備及演練。（2字）",
-        "id": "cna-d579f377cc8040929c23::防災",
-        "event_id": "cna-d579f377cc8040929c23",
-        "event_revision": "cna-d579f377cc8040929c23",
-        "source_support": [
-          {
-            "source_id": "rss-7b6cd4cefd609f2017e2",
-            "evidence": "印尼107縣市傳洪水土石流　當局籲加強防災準備\n（中央社記者羅薇佳雅加達30日專電）印尼進入雨季，多地豪雨引發洪水、土石流及強風等災害。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "洪水",
         "kind": "專業用語",
         "answer_domain": "environment",
@@ -58725,12 +59287,12 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "豪雨",
+        "word": "防災",
         "kind": "生活用語",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "氣象警戒中，以累積降水量達到較高門檻判定的強降雨等級。（2字）",
-        "id": "cna-d579f377cc8040929c23::豪雨",
+        "clue": "在災害發生前降低曝險與脆弱性的工作，包含土地管理、整備及演練。（2字）",
+        "id": "cna-d579f377cc8040929c23::防災",
         "event_id": "cna-d579f377cc8040929c23",
         "event_revision": "cna-d579f377cc8040929c23",
         "source_support": [
@@ -58823,25 +59385,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "資安",
-        "kind": "科技用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "從帳號權限、系統防護到事件應變，維護數位資料機密與完整性的工作簡稱。（2字）",
-        "id": "cna-9ad36e20b8e925e0086f::資安",
-        "event_id": "cna-9ad36e20b8e925e0086f",
-        "event_revision": "cna-9ad36e20b8e925e0086f",
-        "source_support": [
-          {
-            "source_id": "rss-4a76369529f16d61206b",
-            "evidence": "資安人士揪反串帳號引戰資訊路徑\n（中央社記者王揚宇台北30日電）九合一甫落幕，網傳洋流「小水滴」要發動罷免台北市長蔣萬安。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "罷免",
         "kind": "專業用語",
         "answer_domain": "politics",
@@ -58855,6 +59398,25 @@
           {
             "source_id": "rss-4a76369529f16d61206b",
             "evidence": "網傳洋流罷免蔣萬安？"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "資安",
+        "kind": "科技用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "從帳號權限、系統防護到事件應變，維護數位資料機密與完整性的工作簡稱。（2字）",
+        "id": "cna-9ad36e20b8e925e0086f::資安",
+        "event_id": "cna-9ad36e20b8e925e0086f",
+        "event_revision": "cna-9ad36e20b8e925e0086f",
+        "source_support": [
+          {
+            "source_id": "rss-4a76369529f16d61206b",
+            "evidence": "資安人士揪反串帳號引戰資訊路徑\n（中央社記者王揚宇台北30日電）九合一甫落幕，網傳洋流「小水滴」要發動罷免台北市長蔣萬安。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -58921,13 +59483,13 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "文物",
+        "word": "典藏",
         "kind": "專業用語",
         "answer_domain": "culture",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "承載人類活動及文化意義的實物，其價值須結合來源與歷史脈絡判斷。（2字）",
-        "id": "cna-8df6cc6b15b34df5fa3c::文物",
+        "clue": "以徵集、登錄、保存及管理維持文物可研究與展示的博物館工作。（2字）",
+        "id": "cna-8df6cc6b15b34df5fa3c::典藏",
         "event_id": "cna-8df6cc6b15b34df5fa3c",
         "event_revision": "cna-8df6cc6b15b34df5fa3c",
         "source_support": [
@@ -58941,13 +59503,13 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "典藏",
+        "word": "文物",
         "kind": "專業用語",
         "answer_domain": "culture",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "以徵集、登錄、保存及管理維持文物可研究與展示的博物館工作。（2字）",
-        "id": "cna-8df6cc6b15b34df5fa3c::典藏",
+        "clue": "承載人類活動及文化意義的實物，其價值須結合來源與歷史脈絡判斷。（2字）",
+        "id": "cna-8df6cc6b15b34df5fa3c::文物",
         "event_id": "cna-8df6cc6b15b34df5fa3c",
         "event_revision": "cna-8df6cc6b15b34df5fa3c",
         "source_support": [
@@ -58974,25 +59536,6 @@
           {
             "source_id": "rss-6d82768364127e020d1c",
             "evidence": "文化部長李遠聞訊深感哀悼與不捨，文化部將呈請總統明令褒揚，同時請人權館盡力協助家屬處理治喪事宜。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "醫療",
-        "kind": "生活用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "結合診斷、治療與照護處理健康問題的專業服務，資源分配涉及公平與效率。（2字）",
-        "id": "cna-0a840858e9bbce1f81e7::醫療",
-        "event_id": "cna-0a840858e9bbce1f81e7",
-        "event_revision": "cna-0a840858e9bbce1f81e7",
-        "source_support": [
-          {
-            "source_id": "rss-944acdce77de55c7e705",
-            "evidence": "澎湖醫院引進新式無線心電圖設備  強化離島照護量能\n（中央社澎湖縣30日電）衛福部澎湖醫院為持續強化離島心血管疾病照護量能，最近引進新型無線貼片式心電圖設備，提供鄉親更完善、便利的心臟醫療照護服務。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -59113,25 +59656,6 @@
           {
             "source_id": "rss-c40d77ae79eedb331a0a",
             "evidence": "政治受難者呂昱  家中昏倒送醫不治\n（中央社記者楊思瑞台南30日電）曾擔任行政院推動轉型正義會報民間委員的政治受難者、作家呂昱（呂建興）今天上午在家突然昏倒，疑因心肌梗塞送醫宣告不治，告別式等後事處置由家屬安排中。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "立法院",
-        "kind": "機關或組織",
-        "answer_score": 89,
-        "difficulty": "medium",
-        "clue": "透過法律案、預算案及質詢等職權監督行政部門的中央民意機關。（3字）",
-        "id": "cna-7f766a8747de725d014f::立法院",
-        "event_id": "cna-7f766a8747de725d014f",
-        "event_revision": "cna-7f766a8747de725d014f",
-        "source_support": [
-          {
-            "source_id": "rss-e5378a9f33675498aa85",
-            "evidence": "蔣萬安受訪時表示，人事有異動會跟大家報告，松機遷建會結合立法院夥伴一起跟中央溝通。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -59592,6 +60116,25 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
+        "word": "景氣",
+        "kind": "財經用語",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "整體經濟活動的起伏狀態，投資、就業與消費常隨其循環變化。（2字）",
+        "id": "cna-e1f77b4cd9a38b2b2d82::景氣",
+        "event_id": "cna-e1f77b4cd9a38b2b2d82",
+        "event_revision": "cna-e1f77b4cd9a38b2b2d82",
+        "source_support": [
+          {
+            "source_id": "rss-ea7ae69c553641a586bc",
+            "evidence": "中國PMI連2月景氣收縮  法人：2027出口成長趨緩壓力大\n（中央社台北30日電）中國國家統計局今天發布，11月中國製造業採購經理指數（PMI）為49.4，僅較10月微升0.1，連續2個月呈景氣收縮。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
         "word": "財政",
         "kind": "專業用語",
         "answer_domain": "economy",
@@ -59605,25 +60148,6 @@
           {
             "source_id": "rss-ea7ae69c553641a586bc",
             "evidence": "法人認為，這代表中國今年底前經濟動能將持續疲弱，且今年支撐中國經濟的出口成長明年恐將放緩，官方將面臨改採更積極財政政策的壓力。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "景氣",
-        "kind": "財經用語",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "整體經濟活動的起伏狀態，投資、就業與消費常隨其循環變化。（2字）",
-        "id": "cna-e1f77b4cd9a38b2b2d82::景氣",
-        "event_id": "cna-e1f77b4cd9a38b2b2d82",
-        "event_revision": "cna-e1f77b4cd9a38b2b2d82",
-        "source_support": [
-          {
-            "source_id": "rss-ea7ae69c553641a586bc",
-            "evidence": "中國PMI連2月景氣收縮  法人：2027出口成長趨緩壓力大\n（中央社台北30日電）中國國家統計局今天發布，11月中國製造業採購經理指數（PMI）為49.4，僅較10月微升0.1，連續2個月呈景氣收縮。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -60180,26 +60704,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "季風",
-        "kind": "專業用語",
-        "answer_domain": "environment",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）",
-        "id": "cna-8df5af1dcf7d873838f8::季風",
-        "event_id": "cna-8df5af1dcf7d873838f8",
-        "event_revision": "cna-8df5af1dcf7d873838f8",
-        "source_support": [
-          {
-            "source_id": "rss-c451d12408d61d817777",
-            "evidence": "29日各地大多晴到多雲　30日白天起漸回暖\n（中央社記者黃巧雯台北28日電）東北季風影響，氣象署今天表示，明天各地大多為晴到多雲，清晨受輻射冷卻影響，各地低溫約16到18度，北部近山區、空曠地區溫度會再低1至2度，30日白天起氣溫將逐漸回升。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "央行",
         "kind": "機關或組織",
         "answer_score": 86,
@@ -60399,13 +60903,13 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "股利",
+        "word": "壽險",
         "kind": "專業用語",
         "answer_domain": "economy",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "企業將盈餘分配給股東的收益，可採現金或股票方式發放。（2字）",
-        "id": "cna-2f157bef74065e47f5fc::股利",
+        "clue": "以人的生存或死亡為給付條件的保險，設計時常涉及家庭保障與傳承。（2字）",
+        "id": "cna-2f157bef74065e47f5fc::壽險",
         "event_id": "cna-2f157bef74065e47f5fc",
         "event_revision": "cna-2f157bef74065e47f5fc",
         "source_support": [
@@ -60419,13 +60923,13 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "壽險",
+        "word": "股利",
         "kind": "專業用語",
         "answer_domain": "economy",
         "answer_score": 86,
         "difficulty": "medium",
-        "clue": "以人的生存或死亡為給付條件的保險，設計時常涉及家庭保障與傳承。（2字）",
-        "id": "cna-2f157bef74065e47f5fc::壽險",
+        "clue": "企業將盈餘分配給股東的收益，可採現金或股票方式發放。（2字）",
+        "id": "cna-2f157bef74065e47f5fc::股利",
         "event_id": "cna-2f157bef74065e47f5fc",
         "event_revision": "cna-2f157bef74065e47f5fc",
         "source_support": [
@@ -62909,6 +63413,237 @@
         "source_support": []
       },
       {
+        "id": "knowledge:憲法法庭",
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "word": "憲法法庭",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "politics",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "由司法院審理法規是否違憲、機關權限爭議及重大基本權案件的合議審判組織。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "由司法院審理法規是否違憲、機關權限爭議及重大基本權案件的合議審判組織。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "立法院",
+          "shared_character": "法",
+          "path": [
+            {
+              "from": "立法院",
+              "to": "憲法法庭",
+              "character": "法"
+            }
+          ],
+          "source_id": "rss-7dd9273ce62ebf386ef2"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:大法官",
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "word": "大法官",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "politics",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "專責解釋根本大法、統一法令見解並守護憲政秩序的最高司法審判成員。（3字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "專責解釋根本大法、統一法令見解並守護憲政秩序的最高司法審判成員。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "立法院",
+          "shared_character": "法",
+          "path": [
+            {
+              "from": "立法院",
+              "to": "大法官",
+              "character": "法"
+            }
+          ],
+          "source_id": "rss-7dd9273ce62ebf386ef2"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:獨立書店",
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "word": "獨立書店",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "culture",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "非屬大型連鎖體系，由經營者依獨特選書理念與社區連結打造的閱讀空間。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "非屬大型連鎖體系，由經營者依獨特選書理念與社區連結打造的閱讀空間。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "立法院",
+          "shared_character": "立",
+          "path": [
+            {
+              "from": "立法院",
+              "to": "獨立書店",
+              "character": "立"
+            }
+          ],
+          "source_id": "rss-7dd9273ce62ebf386ef2"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:精準醫療",
+        "event_id": "cna-3bc6d4f0d514d8364312",
+        "word": "精準醫療",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "health",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "結合個人基因檢測、生活型態與環境數據，量身選擇最合適標靶或療法的醫學模式。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "結合個人基因檢測、生活型態與環境數據，量身選擇最合適標靶或療法的醫學模式。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "醫療",
+          "shared_character": "醫",
+          "path": [
+            {
+              "from": "醫療",
+              "to": "精準醫療",
+              "character": "醫"
+            }
+          ],
+          "source_id": "rss-68a1a6881f6b4d506d93"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:遠距醫療",
+        "event_id": "cna-3bc6d4f0d514d8364312",
+        "word": "遠距醫療",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "health",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "透過視訊與生理數值傳輸，讓偏鄉或行動不便患者獲得專科醫師診察建議的服務。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "透過視訊與生理數值傳輸，讓偏鄉或行動不便患者獲得專科醫師診察建議的服務。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "醫療",
+          "shared_character": "醫",
+          "path": [
+            {
+              "from": "醫療",
+              "to": "遠距醫療",
+              "character": "醫"
+            }
+          ],
+          "source_id": "rss-68a1a6881f6b4d506d93"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:分級醫療",
+        "event_id": "cna-3bc6d4f0d514d8364312",
+        "word": "分級醫療",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "health",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "引導輕症患者先至基層診所就醫、急重症再轉診大型院所，避免資源壅塞的制度。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "引導輕症患者先至基層診所就醫、急重症再轉診大型院所，避免資源壅塞的制度。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "醫療",
+          "shared_character": "醫",
+          "path": [
+            {
+              "from": "醫療",
+              "to": "分級醫療",
+              "character": "醫"
+            }
+          ],
+          "source_id": "rss-68a1a6881f6b4d506d93"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:森林火災",
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "word": "森林火災",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "發生於林地並藉乾燥枝葉與強風迅速延燒的災情，常嚴重破壞棲地與碳匯功能。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "發生於林地並藉乾燥枝葉與強風迅速延燒的災情，常嚴重破壞棲地與碳匯功能。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "野火",
+          "shared_character": "火",
+          "path": [
+            {
+              "from": "野火",
+              "to": "森林火災",
+              "character": "火"
+            }
+          ],
+          "source_id": "rss-a09cd2ab5589397ff37a"
+        },
+        "source_support": []
+      },
+      {
         "id": "knowledge:公開收購",
         "event_id": "cna-d01abb83f0a42e7d8409",
         "word": "公開收購",
@@ -63041,6 +63776,138 @@
         "source_support": []
       },
       {
+        "id": "knowledge:風災",
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "word": "風災",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "強烈氣流侵襲，造成房屋、農作物或公共設施受損的災害。（2字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+          "meaning": "強烈氣流侵襲，造成房屋、農作物或公共設施受損的災害。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "季風",
+          "shared_character": "風",
+          "path": [
+            {
+              "from": "季風",
+              "to": "風災",
+              "character": "風"
+            }
+          ],
+          "source_id": "rss-3fbea90e100ea32ae258"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:暴風圈",
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "word": "暴風圈",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "熱帶氣旋周圍，持續風速達指定標準的範圍，並不等於降雨影響區。（3字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+          "meaning": "熱帶氣旋周圍，持續風速達指定標準的範圍，並不等於降雨影響區。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "季風",
+          "shared_character": "風",
+          "path": [
+            {
+              "from": "季風",
+              "to": "暴風圈",
+              "character": "風"
+            }
+          ],
+          "source_id": "rss-3fbea90e100ea32ae258"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:颱風眼",
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "word": "颱風眼",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "熱帶氣旋中心附近，可能短暫風弱少雲、外圍卻環繞強烈對流的區域。（3字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+          "meaning": "熱帶氣旋中心附近，可能短暫風弱少雲、外圍卻環繞強烈對流的區域。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "季風",
+          "shared_character": "風",
+          "path": [
+            {
+              "from": "季風",
+              "to": "颱風眼",
+              "character": "風"
+            }
+          ],
+          "source_id": "rss-3fbea90e100ea32ae258"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:颱風",
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "word": "颱風",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "形成於西北太平洋的熱帶氣旋達到一定強度後的名稱，路徑與地形會左右災害。（2字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "形成於西北太平洋的熱帶氣旋達到一定強度後的名稱，路徑與地形會左右災害。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "季風",
+          "shared_character": "風",
+          "path": [
+            {
+              "from": "季風",
+              "to": "颱風",
+              "character": "風"
+            }
+          ],
+          "source_id": "rss-3fbea90e100ea32ae258"
+        },
+        "source_support": []
+      },
+      {
         "id": "knowledge:經濟制裁",
         "event_id": "cna-b96aea56dbb35963c361",
         "word": "經濟制裁",
@@ -63136,105 +64003,6 @@
             }
           ],
           "source_id": "rss-ab0609e72a7a5814e75d"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:風災",
-        "event_id": "cna-1de0a901609be0123546",
-        "word": "風災",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "強烈氣流侵襲，造成房屋、農作物或公共設施受損的災害。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-          "meaning": "強烈氣流侵襲，造成房屋、農作物或公共設施受損的災害。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "風險",
-          "shared_character": "風",
-          "path": [
-            {
-              "from": "風險",
-              "to": "風災",
-              "character": "風"
-            }
-          ],
-          "source_id": "rss-60917f340510d2da013f"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:暴風圈",
-        "event_id": "cna-1de0a901609be0123546",
-        "word": "暴風圈",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "熱帶氣旋周圍，持續風速達指定標準的範圍，並不等於降雨影響區。（3字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-          "meaning": "熱帶氣旋周圍，持續風速達指定標準的範圍，並不等於降雨影響區。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "風險",
-          "shared_character": "風",
-          "path": [
-            {
-              "from": "風險",
-              "to": "暴風圈",
-              "character": "風"
-            }
-          ],
-          "source_id": "rss-60917f340510d2da013f"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:颱風眼",
-        "event_id": "cna-1de0a901609be0123546",
-        "word": "颱風眼",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "熱帶氣旋中心附近，可能短暫風弱少雲、外圍卻環繞強烈對流的區域。（3字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-          "meaning": "熱帶氣旋中心附近，可能短暫風弱少雲、外圍卻環繞強烈對流的區域。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "風險",
-          "shared_character": "風",
-          "path": [
-            {
-              "from": "風險",
-              "to": "颱風眼",
-              "character": "風"
-            }
-          ],
-          "source_id": "rss-60917f340510d2da013f"
         },
         "source_support": []
       },
@@ -63470,105 +64238,6 @@
         "source_support": []
       },
       {
-        "id": "knowledge:防波堤",
-        "event_id": "cna-d579f377cc8040929c23",
-        "word": "防波堤",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "港口外圍削減浪能、維護港內水面穩定的海岸構造物。（3字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-          "meaning": "港口外圍削減浪能、維護港內水面穩定的海岸構造物。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "防災",
-          "shared_character": "防",
-          "path": [
-            {
-              "from": "防災",
-              "to": "防波堤",
-              "character": "防"
-            }
-          ],
-          "source_id": "rss-7b6cd4cefd609f2017e2"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:堤防",
-        "event_id": "cna-d579f377cc8040929c23",
-        "word": "堤防",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "沿河道或海岸修築，用以阻擋洪水或海水侵入的長形設施。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-          "meaning": "沿河道或海岸修築，用以阻擋洪水或海水侵入的長形設施。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "防災",
-          "shared_character": "防",
-          "path": [
-            {
-              "from": "防災",
-              "to": "堤防",
-              "character": "防"
-            }
-          ],
-          "source_id": "rss-7b6cd4cefd609f2017e2"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:森林火災",
-        "event_id": "cna-d579f377cc8040929c23",
-        "word": "森林火災",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "發生於林地並藉乾燥枝葉與強風迅速延燒的災情，常嚴重破壞棲地與碳匯功能。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "發生於林地並藉乾燥枝葉與強風迅速延燒的災情，常嚴重破壞棲地與碳匯功能。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "防災",
-          "shared_character": "災",
-          "path": [
-            {
-              "from": "防災",
-              "to": "森林火災",
-              "character": "災"
-            }
-          ],
-          "source_id": "rss-7b6cd4cefd609f2017e2"
-        },
-        "source_support": []
-      },
-      {
         "id": "knowledge:滯洪池",
         "event_id": "cna-d579f377cc8040929c23",
         "word": "滯洪池",
@@ -63628,6 +64297,72 @@
               "from": "洪水",
               "to": "再生水",
               "character": "水"
+            }
+          ],
+          "source_id": "rss-7b6cd4cefd609f2017e2"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:防波堤",
+        "event_id": "cna-d579f377cc8040929c23",
+        "word": "防波堤",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "港口外圍削減浪能、維護港內水面穩定的海岸構造物。（3字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+          "meaning": "港口外圍削減浪能、維護港內水面穩定的海岸構造物。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "防災",
+          "shared_character": "防",
+          "path": [
+            {
+              "from": "防災",
+              "to": "防波堤",
+              "character": "防"
+            }
+          ],
+          "source_id": "rss-7b6cd4cefd609f2017e2"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:堤防",
+        "event_id": "cna-d579f377cc8040929c23",
+        "word": "堤防",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "沿河道或海岸修築，用以阻擋洪水或海水侵入的長形設施。（2字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+          "meaning": "沿河道或海岸修築，用以阻擋洪水或海水侵入的長形設施。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "防災",
+          "shared_character": "防",
+          "path": [
+            {
+              "from": "防災",
+              "to": "堤防",
+              "character": "防"
             }
           ],
           "source_id": "rss-7b6cd4cefd609f2017e2"
@@ -64130,105 +64865,6 @@
         "source_support": []
       },
       {
-        "id": "knowledge:精準醫療",
-        "event_id": "cna-0a840858e9bbce1f81e7",
-        "word": "精準醫療",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "health",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "結合個人基因檢測、生活型態與環境數據，量身選擇最合適標靶或療法的醫學模式。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "結合個人基因檢測、生活型態與環境數據，量身選擇最合適標靶或療法的醫學模式。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "醫療",
-          "shared_character": "醫",
-          "path": [
-            {
-              "from": "醫療",
-              "to": "精準醫療",
-              "character": "醫"
-            }
-          ],
-          "source_id": "rss-944acdce77de55c7e705"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:遠距醫療",
-        "event_id": "cna-0a840858e9bbce1f81e7",
-        "word": "遠距醫療",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "health",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "透過視訊與生理數值傳輸，讓偏鄉或行動不便患者獲得專科醫師診察建議的服務。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "透過視訊與生理數值傳輸，讓偏鄉或行動不便患者獲得專科醫師診察建議的服務。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "醫療",
-          "shared_character": "醫",
-          "path": [
-            {
-              "from": "醫療",
-              "to": "遠距醫療",
-              "character": "醫"
-            }
-          ],
-          "source_id": "rss-944acdce77de55c7e705"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:分級醫療",
-        "event_id": "cna-0a840858e9bbce1f81e7",
-        "word": "分級醫療",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "health",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "引導輕症患者先至基層診所就醫、急重症再轉診大型院所，避免資源壅塞的制度。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "引導輕症患者先至基層診所就醫、急重症再轉診大型院所，避免資源壅塞的制度。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "醫療",
-          "shared_character": "醫",
-          "path": [
-            {
-              "from": "醫療",
-              "to": "分級醫療",
-              "character": "醫"
-            }
-          ],
-          "source_id": "rss-944acdce77de55c7e705"
-        },
-        "source_support": []
-      },
-      {
         "id": "knowledge:薪資上限",
         "event_id": "cna-db82e383cfc7cc65f98d",
         "word": "薪資上限",
@@ -64423,105 +65059,6 @@
             }
           ],
           "source_id": "rss-8ea5e3fe2a4e626171e4"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:憲法法庭",
-        "event_id": "cna-7f766a8747de725d014f",
-        "word": "憲法法庭",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "politics",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "由司法院審理法規是否違憲、機關權限爭議及重大基本權案件的合議審判組織。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "由司法院審理法規是否違憲、機關權限爭議及重大基本權案件的合議審判組織。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "立法院",
-          "shared_character": "法",
-          "path": [
-            {
-              "from": "立法院",
-              "to": "憲法法庭",
-              "character": "法"
-            }
-          ],
-          "source_id": "rss-e5378a9f33675498aa85"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:大法官",
-        "event_id": "cna-7f766a8747de725d014f",
-        "word": "大法官",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "politics",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "專責解釋根本大法、統一法令見解並守護憲政秩序的最高司法審判成員。（3字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "專責解釋根本大法、統一法令見解並守護憲政秩序的最高司法審判成員。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "立法院",
-          "shared_character": "法",
-          "path": [
-            {
-              "from": "立法院",
-              "to": "大法官",
-              "character": "法"
-            }
-          ],
-          "source_id": "rss-e5378a9f33675498aa85"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:獨立書店",
-        "event_id": "cna-7f766a8747de725d014f",
-        "word": "獨立書店",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "culture",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "非屬大型連鎖體系，由經營者依獨特選書理念與社區連結打造的閱讀空間。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "非屬大型連鎖體系，由經營者依獨特選書理念與社區連結打造的閱讀空間。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "立法院",
-          "shared_character": "立",
-          "path": [
-            {
-              "from": "立法院",
-              "to": "獨立書店",
-              "character": "立"
-            }
-          ],
-          "source_id": "rss-e5378a9f33675498aa85"
         },
         "source_support": []
       },
@@ -65281,39 +65818,6 @@
             }
           ],
           "source_id": "rss-c638f957ee41564dab4a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:颱風",
-        "event_id": "cna-8df5af1dcf7d873838f8",
-        "word": "颱風",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "形成於西北太平洋的熱帶氣旋達到一定強度後的名稱，路徑與地形會左右災害。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "形成於西北太平洋的熱帶氣旋達到一定強度後的名稱，路徑與地形會左右災害。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "季風",
-          "shared_character": "風",
-          "path": [
-            {
-              "from": "季風",
-              "to": "颱風",
-              "character": "風"
-            }
-          ],
-          "source_id": "rss-c451d12408d61d817777"
         },
         "source_support": []
       },
@@ -66363,6 +66867,44 @@
         "source_support": []
       },
       {
+        "id": "knowledge:修憲",
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "word": "修憲",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "politics",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "變更國家根本法的程序，門檻通常高於一般法律的制定。（2字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "變更國家根本法的程序，門檻通常高於一般法律的制定。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "立法院",
+          "shared_character": "法",
+          "path": [
+            {
+              "from": "立法院",
+              "to": "憲法法庭",
+              "character": "法"
+            },
+            {
+              "from": "憲法法庭",
+              "to": "修憲",
+              "character": "憲"
+            }
+          ],
+          "source_id": "rss-7dd9273ce62ebf386ef2"
+        },
+        "source_support": []
+      },
+      {
         "id": "knowledge:布袋戲",
         "event_id": "cna-d01abb83f0a42e7d8409",
         "word": "布袋戲",
@@ -66432,44 +66974,6 @@
               "from": "水土保持",
               "to": "環保",
               "character": "保"
-            }
-          ],
-          "source_id": "rss-7b6cd4cefd609f2017e2"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:野火",
-        "event_id": "cna-d579f377cc8040929c23",
-        "word": "野火",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "在森林或草地等自然植被區域蔓延的火災，煙霾也可能造成跨境影響。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "在森林或草地等自然植被區域蔓延的火災，煙霾也可能造成跨境影響。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "防災",
-          "shared_character": "災",
-          "path": [
-            {
-              "from": "防災",
-              "to": "森林火災",
-              "character": "災"
-            },
-            {
-              "from": "森林火災",
-              "to": "野火",
-              "character": "火"
             }
           ],
           "source_id": "rss-7b6cd4cefd609f2017e2"
@@ -66625,44 +67129,6 @@
             }
           ],
           "source_id": "rss-f7bdb5477f716f9e3d41"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:修憲",
-        "event_id": "cna-7f766a8747de725d014f",
-        "word": "修憲",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "politics",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "變更國家根本法的程序，門檻通常高於一般法律的制定。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "變更國家根本法的程序，門檻通常高於一般法律的制定。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "立法院",
-          "shared_character": "法",
-          "path": [
-            {
-              "from": "立法院",
-              "to": "憲法法庭",
-              "character": "法"
-            },
-            {
-              "from": "憲法法庭",
-              "to": "修憲",
-              "character": "憲"
-            }
-          ],
-          "source_id": "rss-e5378a9f33675498aa85"
         },
         "source_support": []
       },
@@ -68551,6 +69017,204 @@
       }
     },
     {
+      "id": "idiom:立竿見影",
+      "event_id": "idiom:立竿見影",
+      "word": "立竿見影",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "在陽光下豎起竹竿立刻看見影子，比喻措施馬上顯現成效。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "在陽光下豎起竹竿立刻看見影子，比喻措施馬上顯現成效。"
+      },
+      "related_news": {
+        "event_id": "cna-a2b407ffdcc63bd48cd2",
+        "method": "shared_character",
+        "seed_word": "立法院",
+        "shared_character": "立",
+        "path": [
+          {
+            "from": "立法院",
+            "to": "立竿見影",
+            "character": "立"
+          }
+        ],
+        "source_id": "rss-7dd9273ce62ebf386ef2"
+      }
+    },
+    {
+      "id": "idiom:未雨綢繆",
+      "event_id": "idiom:未雨綢繆",
+      "word": "未雨綢繆",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "事情尚未發生就先做好準備，以免臨時措手不及的處事態度。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "事情尚未發生就先做好準備，以免臨時措手不及的處事態度。"
+      },
+      "related_news": {
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "method": "shared_character",
+        "seed_word": "豪雨",
+        "shared_character": "雨",
+        "path": [
+          {
+            "from": "豪雨",
+            "to": "未雨綢繆",
+            "character": "雨"
+          }
+        ],
+        "source_id": "rss-a09cd2ab5589397ff37a"
+      }
+    },
+    {
+      "id": "idiom:雨過天晴",
+      "event_id": "idiom:雨過天晴",
+      "word": "雨過天晴",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "原指降水停止、天空轉為明朗，也比喻困難消除、局勢好轉。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "原指降水停止、天空轉為明朗，也比喻困難消除、局勢好轉。"
+      },
+      "related_news": {
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "method": "shared_character",
+        "seed_word": "豪雨",
+        "shared_character": "雨",
+        "path": [
+          {
+            "from": "豪雨",
+            "to": "雨過天晴",
+            "character": "雨"
+          }
+        ],
+        "source_id": "rss-a09cd2ab5589397ff37a"
+      }
+    },
+    {
+      "id": "idiom:風調雨順",
+      "event_id": "idiom:風調雨順",
+      "word": "風調雨順",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "氣候合宜、降水適時適量，有利於農作生長與民生安定。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "氣候合宜、降水適時適量，有利於農作生長與民生安定。"
+      },
+      "related_news": {
+        "event_id": "cna-a5c5a5ced00ce8d6621d",
+        "method": "shared_character",
+        "seed_word": "豪雨",
+        "shared_character": "雨",
+        "path": [
+          {
+            "from": "豪雨",
+            "to": "風調雨順",
+            "character": "雨"
+          }
+        ],
+        "source_id": "rss-a09cd2ab5589397ff37a"
+      }
+    },
+    {
+      "id": "idiom:一舉兩得",
+      "event_id": "idiom:一舉兩得",
+      "word": "一舉兩得",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "採取一項行動卻同時收穫兩方面的好處。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "採取一項行動卻同時收穫兩方面的好處。"
+      },
+      "related_news": {
+        "event_id": "cna-ff9b4297ab56848fff87",
+        "method": "shared_character",
+        "seed_word": "選舉",
+        "shared_character": "舉",
+        "path": [
+          {
+            "from": "選舉",
+            "to": "一舉兩得",
+            "character": "舉"
+          }
+        ],
+        "source_id": "rss-69212fcd5affd950cc5a"
+      }
+    },
+    {
+      "id": "idiom:舉一反三",
+      "event_id": "idiom:舉一反三",
+      "word": "舉一反三",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "從一件已知事例類推理解其他相通的道理。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "從一件已知事例類推理解其他相通的道理。"
+      },
+      "related_news": {
+        "event_id": "cna-ff9b4297ab56848fff87",
+        "method": "shared_character",
+        "seed_word": "選舉",
+        "shared_character": "舉",
+        "path": [
+          {
+            "from": "選舉",
+            "to": "舉一反三",
+            "character": "舉"
+          }
+        ],
+        "source_id": "rss-69212fcd5affd950cc5a"
+      }
+    },
+    {
       "id": "idiom:公正廉明",
       "event_id": "idiom:公正廉明",
       "word": "公正廉明",
@@ -68617,69 +69281,168 @@
       }
     },
     {
-      "id": "idiom:一舉兩得",
-      "event_id": "idiom:一舉兩得",
-      "word": "一舉兩得",
+      "id": "idiom:風聲鶴唳",
+      "event_id": "idiom:風聲鶴唳",
+      "word": "風聲鶴唳",
       "content_kind": "idiom",
       "kind": "成語",
       "answer_domain": "culture",
       "difficulty": "medium",
       "answer_score": 84,
-      "clue": "採取一項行動卻同時收穫兩方面的好處。（4字）",
+      "clue": "敗軍逃亡時，連自然界的細微聲響也疑為追兵；形容極度驚恐疑懼。（4字）",
       "clue_style": "magazine-v1",
       "clue_kind": "meaning",
       "clue_profile": "experienced-adults-v1",
       "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "採取一項行動卻同時收穫兩方面的好處。"
+        "publisher": "教育部辭典（線索另撰）",
+        "url": "https://dict.idioms.moe.edu.tw/bookView.jsp?ID=95",
+        "meaning": "敗軍逃亡時，連自然界的細微聲響也疑為追兵；形容極度驚恐疑懼。"
       },
       "related_news": {
-        "event_id": "cna-66be5fa69ebb9f0373dd",
+        "event_id": "cna-fd88c3175d40d6dc77de",
         "method": "shared_character",
-        "seed_word": "選舉",
-        "shared_character": "舉",
+        "seed_word": "季風",
+        "shared_character": "風",
         "path": [
           {
-            "from": "選舉",
-            "to": "一舉兩得",
-            "character": "舉"
+            "from": "季風",
+            "to": "風聲鶴唳",
+            "character": "風"
           }
         ],
-        "source_id": "rss-16eabc2e698c3b4f6e36"
+        "source_id": "rss-3fbea90e100ea32ae258"
       }
     },
     {
-      "id": "idiom:舉一反三",
-      "event_id": "idiom:舉一反三",
-      "word": "舉一反三",
+      "id": "idiom:風起雲湧",
+      "event_id": "idiom:風起雲湧",
+      "word": "風起雲湧",
       "content_kind": "idiom",
       "kind": "成語",
       "answer_domain": "culture",
       "difficulty": "medium",
       "answer_score": 84,
-      "clue": "從一件已知事例類推理解其他相通的道理。（4字）",
+      "clue": "新思潮或社會力量接連興起，勢頭迅速而盛大，可用此四字形容。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "教育部辭典（線索另撰）",
+        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=6134&la=0&powerMode=0",
+        "meaning": "新思潮或社會力量接連興起，勢頭迅速而盛大，可用此四字形容。"
+      },
+      "related_news": {
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "method": "shared_character",
+        "seed_word": "季風",
+        "shared_character": "風",
+        "path": [
+          {
+            "from": "季風",
+            "to": "風起雲湧",
+            "character": "風"
+          }
+        ],
+        "source_id": "rss-3fbea90e100ea32ae258"
+      }
+    },
+    {
+      "id": "idiom:乘風破浪",
+      "event_id": "idiom:乘風破浪",
+      "word": "乘風破浪",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "船隻借著順勢劈開波濤前進，比喻排除萬難奮勇向前。（4字）",
       "clue_style": "magazine-v1",
       "clue_kind": "meaning",
       "clue_profile": "experienced-adults-v1",
       "knowledge_source": {
         "publisher": "時事填字樂詞義編輯庫",
         "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "從一件已知事例類推理解其他相通的道理。"
+        "meaning": "船隻借著順勢劈開波濤前進，比喻排除萬難奮勇向前。"
       },
       "related_news": {
-        "event_id": "cna-66be5fa69ebb9f0373dd",
+        "event_id": "cna-fd88c3175d40d6dc77de",
         "method": "shared_character",
-        "seed_word": "選舉",
-        "shared_character": "舉",
+        "seed_word": "季風",
+        "shared_character": "風",
         "path": [
           {
-            "from": "選舉",
-            "to": "舉一反三",
-            "character": "舉"
+            "from": "季風",
+            "to": "乘風破浪",
+            "character": "風"
           }
         ],
-        "source_id": "rss-16eabc2e698c3b4f6e36"
+        "source_id": "rss-3fbea90e100ea32ae258"
+      }
+    },
+    {
+      "id": "idiom:一帆風順",
+      "event_id": "idiom:一帆風順",
+      "word": "一帆風順",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "船隻張滿帆順著氣流前行，比喻旅途或行事毫無阻礙。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "船隻張滿帆順著氣流前行，比喻旅途或行事毫無阻礙。"
+      },
+      "related_news": {
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "method": "shared_character",
+        "seed_word": "季風",
+        "shared_character": "風",
+        "path": [
+          {
+            "from": "季風",
+            "to": "一帆風順",
+            "character": "風"
+          }
+        ],
+        "source_id": "rss-3fbea90e100ea32ae258"
+      }
+    },
+    {
+      "id": "idiom:雷厲風行",
+      "event_id": "idiom:雷厲風行",
+      "word": "雷厲風行",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "施政或執行規定聲勢猛烈且速度極快，毫不鬆懈。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "施政或執行規定聲勢猛烈且速度極快，毫不鬆懈。"
+      },
+      "related_news": {
+        "event_id": "cna-fd88c3175d40d6dc77de",
+        "method": "shared_character",
+        "seed_word": "季風",
+        "shared_character": "風",
+        "path": [
+          {
+            "from": "季風",
+            "to": "雷厲風行",
+            "character": "風"
+          }
+        ],
+        "source_id": "rss-3fbea90e100ea32ae258"
       }
     },
     {
@@ -68779,204 +69542,6 @@
           }
         ],
         "source_id": "rss-b88faddcf52b77e58a4d"
-      }
-    },
-    {
-      "id": "idiom:風聲鶴唳",
-      "event_id": "idiom:風聲鶴唳",
-      "word": "風聲鶴唳",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "敗軍逃亡時，連自然界的細微聲響也疑為追兵；形容極度驚恐疑懼。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "教育部辭典（線索另撰）",
-        "url": "https://dict.idioms.moe.edu.tw/bookView.jsp?ID=95",
-        "meaning": "敗軍逃亡時，連自然界的細微聲響也疑為追兵；形容極度驚恐疑懼。"
-      },
-      "related_news": {
-        "event_id": "cna-1de0a901609be0123546",
-        "method": "shared_character",
-        "seed_word": "風險",
-        "shared_character": "風",
-        "path": [
-          {
-            "from": "風險",
-            "to": "風聲鶴唳",
-            "character": "風"
-          }
-        ],
-        "source_id": "rss-60917f340510d2da013f"
-      }
-    },
-    {
-      "id": "idiom:風起雲湧",
-      "event_id": "idiom:風起雲湧",
-      "word": "風起雲湧",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "新思潮或社會力量接連興起，勢頭迅速而盛大，可用此四字形容。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "教育部辭典（線索另撰）",
-        "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=6134&la=0&powerMode=0",
-        "meaning": "新思潮或社會力量接連興起，勢頭迅速而盛大，可用此四字形容。"
-      },
-      "related_news": {
-        "event_id": "cna-1de0a901609be0123546",
-        "method": "shared_character",
-        "seed_word": "風險",
-        "shared_character": "風",
-        "path": [
-          {
-            "from": "風險",
-            "to": "風起雲湧",
-            "character": "風"
-          }
-        ],
-        "source_id": "rss-60917f340510d2da013f"
-      }
-    },
-    {
-      "id": "idiom:乘風破浪",
-      "event_id": "idiom:乘風破浪",
-      "word": "乘風破浪",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "船隻借著順勢劈開波濤前進，比喻排除萬難奮勇向前。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "船隻借著順勢劈開波濤前進，比喻排除萬難奮勇向前。"
-      },
-      "related_news": {
-        "event_id": "cna-1de0a901609be0123546",
-        "method": "shared_character",
-        "seed_word": "風險",
-        "shared_character": "風",
-        "path": [
-          {
-            "from": "風險",
-            "to": "乘風破浪",
-            "character": "風"
-          }
-        ],
-        "source_id": "rss-60917f340510d2da013f"
-      }
-    },
-    {
-      "id": "idiom:一帆風順",
-      "event_id": "idiom:一帆風順",
-      "word": "一帆風順",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "船隻張滿帆順著氣流前行，比喻旅途或行事毫無阻礙。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "船隻張滿帆順著氣流前行，比喻旅途或行事毫無阻礙。"
-      },
-      "related_news": {
-        "event_id": "cna-1de0a901609be0123546",
-        "method": "shared_character",
-        "seed_word": "風險",
-        "shared_character": "風",
-        "path": [
-          {
-            "from": "風險",
-            "to": "一帆風順",
-            "character": "風"
-          }
-        ],
-        "source_id": "rss-60917f340510d2da013f"
-      }
-    },
-    {
-      "id": "idiom:風調雨順",
-      "event_id": "idiom:風調雨順",
-      "word": "風調雨順",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "氣候合宜、降水適時適量，有利於農作生長與民生安定。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "氣候合宜、降水適時適量，有利於農作生長與民生安定。"
-      },
-      "related_news": {
-        "event_id": "cna-1de0a901609be0123546",
-        "method": "shared_character",
-        "seed_word": "風險",
-        "shared_character": "風",
-        "path": [
-          {
-            "from": "風險",
-            "to": "風調雨順",
-            "character": "風"
-          }
-        ],
-        "source_id": "rss-60917f340510d2da013f"
-      }
-    },
-    {
-      "id": "idiom:雷厲風行",
-      "event_id": "idiom:雷厲風行",
-      "word": "雷厲風行",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "施政或執行規定聲勢猛烈且速度極快，毫不鬆懈。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "施政或執行規定聲勢猛烈且速度極快，毫不鬆懈。"
-      },
-      "related_news": {
-        "event_id": "cna-1de0a901609be0123546",
-        "method": "shared_character",
-        "seed_word": "風險",
-        "shared_character": "風",
-        "path": [
-          {
-            "from": "風險",
-            "to": "雷厲風行",
-            "character": "風"
-          }
-        ],
-        "source_id": "rss-60917f340510d2da013f"
       }
     },
     {
@@ -69277,39 +69842,6 @@
       }
     },
     {
-      "id": "idiom:防患未然",
-      "event_id": "idiom:防患未然",
-      "word": "防患未然",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "在禍害尚未形成前，先採取措施加以預防。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "在禍害尚未形成前，先採取措施加以預防。"
-      },
-      "related_news": {
-        "event_id": "cna-d579f377cc8040929c23",
-        "method": "shared_character",
-        "seed_word": "防災",
-        "shared_character": "防",
-        "path": [
-          {
-            "from": "防災",
-            "to": "防患未然",
-            "character": "防"
-          }
-        ],
-        "source_id": "rss-7b6cd4cefd609f2017e2"
-      }
-    },
-    {
       "id": "idiom:飲水思源",
       "event_id": "idiom:飲水思源",
       "word": "飲水思源",
@@ -69376,66 +69908,33 @@
       }
     },
     {
-      "id": "idiom:未雨綢繆",
-      "event_id": "idiom:未雨綢繆",
-      "word": "未雨綢繆",
+      "id": "idiom:防患未然",
+      "event_id": "idiom:防患未然",
+      "word": "防患未然",
       "content_kind": "idiom",
       "kind": "成語",
       "answer_domain": "culture",
       "difficulty": "medium",
       "answer_score": 84,
-      "clue": "事情尚未發生就先做好準備，以免臨時措手不及的處事態度。（4字）",
+      "clue": "在禍害尚未形成前，先採取措施加以預防。（4字）",
       "clue_style": "magazine-v1",
       "clue_kind": "meaning",
       "clue_profile": "experienced-adults-v1",
       "knowledge_source": {
         "publisher": "時事填字樂詞義編輯庫",
         "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "事情尚未發生就先做好準備，以免臨時措手不及的處事態度。"
+        "meaning": "在禍害尚未形成前，先採取措施加以預防。"
       },
       "related_news": {
         "event_id": "cna-d579f377cc8040929c23",
         "method": "shared_character",
-        "seed_word": "豪雨",
-        "shared_character": "雨",
+        "seed_word": "防災",
+        "shared_character": "防",
         "path": [
           {
-            "from": "豪雨",
-            "to": "未雨綢繆",
-            "character": "雨"
-          }
-        ],
-        "source_id": "rss-7b6cd4cefd609f2017e2"
-      }
-    },
-    {
-      "id": "idiom:雨過天晴",
-      "event_id": "idiom:雨過天晴",
-      "word": "雨過天晴",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "原指降水停止、天空轉為明朗，也比喻困難消除、局勢好轉。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "原指降水停止、天空轉為明朗，也比喻困難消除、局勢好轉。"
-      },
-      "related_news": {
-        "event_id": "cna-d579f377cc8040929c23",
-        "method": "shared_character",
-        "seed_word": "豪雨",
-        "shared_character": "雨",
-        "path": [
-          {
-            "from": "豪雨",
-            "to": "雨過天晴",
-            "character": "雨"
+            "from": "防災",
+            "to": "防患未然",
+            "character": "防"
           }
         ],
         "source_id": "rss-7b6cd4cefd609f2017e2"
@@ -69637,39 +70136,6 @@
           }
         ],
         "source_id": "rss-f7bdb5477f716f9e3d41"
-      }
-    },
-    {
-      "id": "idiom:立竿見影",
-      "event_id": "idiom:立竿見影",
-      "word": "立竿見影",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "在陽光下豎起竹竿立刻看見影子，比喻措施馬上顯現成效。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "在陽光下豎起竹竿立刻看見影子，比喻措施馬上顯現成效。"
-      },
-      "related_news": {
-        "event_id": "cna-7f766a8747de725d014f",
-        "method": "shared_character",
-        "seed_word": "立法院",
-        "shared_character": "立",
-        "path": [
-          {
-            "from": "立法院",
-            "to": "立竿見影",
-            "character": "立"
-          }
-        ],
-        "source_id": "rss-e5378a9f33675498aa85"
       }
     },
     {
@@ -70990,6 +71456,44 @@
       }
     },
     {
+      "id": "idiom:精益求精",
+      "event_id": "idiom:精益求精",
+      "word": "精益求精",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "已經做得相當出色，仍持續雕琢追求更高品質。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "已經做得相當出色，仍持續雕琢追求更高品質。"
+      },
+      "related_news": {
+        "event_id": "cna-3bc6d4f0d514d8364312",
+        "method": "shared_character",
+        "seed_word": "醫療",
+        "shared_character": "醫",
+        "path": [
+          {
+            "from": "醫療",
+            "to": "精準醫療",
+            "character": "醫"
+          },
+          {
+            "from": "精準醫療",
+            "to": "精益求精",
+            "character": "精"
+          }
+        ],
+        "source_id": "rss-68a1a6881f6b4d506d93"
+      }
+    },
+    {
       "id": "idiom:擇善固執",
       "event_id": "idiom:擇善固執",
       "word": "擇善固執",
@@ -71025,44 +71529,6 @@
           }
         ],
         "source_id": "rss-7b6cd4cefd609f2017e2"
-      }
-    },
-    {
-      "id": "idiom:精益求精",
-      "event_id": "idiom:精益求精",
-      "word": "精益求精",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "已經做得相當出色，仍持續雕琢追求更高品質。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "已經做得相當出色，仍持續雕琢追求更高品質。"
-      },
-      "related_news": {
-        "event_id": "cna-0a840858e9bbce1f81e7",
-        "method": "shared_character",
-        "seed_word": "醫療",
-        "shared_character": "醫",
-        "path": [
-          {
-            "from": "醫療",
-            "to": "精準醫療",
-            "character": "醫"
-          },
-          {
-            "from": "精準醫療",
-            "to": "精益求精",
-            "character": "精"
-          }
-        ],
-        "source_id": "rss-944acdce77de55c7e705"
       }
     },
     {
@@ -71148,7 +71614,7 @@
   },
   "automation": {
     "enabled": true,
-    "updated_at": "2026-12-01T02:20:20.804Z",
+    "updated_at": "2026-12-01T02:46:30.787Z",
     "window": {
       "from": "2026-11-25",
       "to": "2026-12-01"
@@ -71248,7 +71714,7 @@
       "seed": 2,
       "attempts": 16,
       "backtrack": true,
-      "fingerprint": "24212ea28364471ecbff62d8e9712f4f551d328a8b19cea1b4406a269fa88e88",
+      "fingerprint": "c25a247b5d2b51353cb0a9caaa782ff294f5b4fb2c867e93cc6e9b18c4496302",
       "grid_valid": true,
       "editorial_valid": true,
       "nonrepeating": true
