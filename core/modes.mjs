@@ -1,11 +1,13 @@
 import {editorialFacts} from './editorial.mjs';
+import {DIFFICULTY_LEVELS, applyDifficulty} from './difficulty.mjs';
+export {DIFFICULTY_LEVELS};
 
 export const GAME_MODES = Object.freeze({
  standard: Object.freeze({
   id: 'standard',
   label: '標準時事版（12 題）',
   shortLabel: '標準 12 題',
-  description: '時事與延伸 10 題＋成語 2 題（8×8～10×10），跨至少 4 大領域平衡出題。',
+  description: '時事與延伸 10 題＋成語 2 題（8×8～10×10），經典報刊規格。',
   mix: Object.freeze({news: 10, idiom: 2}),
   sizes: Object.freeze([8, 9, 10]),
   preserveEditorial: true
@@ -57,22 +59,25 @@ export const GAME_TOPICS = Object.freeze({
  sports_culture: Object.freeze({id: 'sports_culture', label: '體育競技與文化藝術', domains: ['sports', 'culture'], categories: ['體育', '文化']})
 });
 
-export function resolveGameConfig({mode = 'standard', topic = 'all'} = {}) {
+export function resolveGameConfig({mode = 'standard', topic = 'all', difficulty = 'hard'} = {}) {
  const modeSpec = GAME_MODES[mode];
  if (!modeSpec) throw Error('未知遊戲模式：' + mode);
  const topicSpec = GAME_TOPICS[topic];
  if (!topicSpec) throw Error('未知主題分類：' + topic);
- return {modeSpec, topicSpec};
+ const difficultySpec = DIFFICULTY_LEVELS[difficulty];
+ if (!difficultySpec) throw Error('未知難易度：' + difficulty);
+ return {modeSpec, topicSpec, difficultySpec};
 }
 
-export function applyGameMode(packet, {mode = 'standard', topic = 'all'} = {}) {
- const {modeSpec, topicSpec} = resolveGameConfig({mode, topic});
- if (mode === 'standard' && topic === 'all') {
-  return {packet: structuredClone(packet), solverOptions: {sizes: [...modeSpec.sizes]}, modeSpec, topicSpec};
+export function applyGameMode(packet, {mode = 'standard', topic = 'all', difficulty = 'hard'} = {}) {
+ const {modeSpec, topicSpec, difficultySpec} = resolveGameConfig({mode, topic, difficulty});
+ if (mode === 'standard' && topic === 'all' && difficulty === 'hard') {
+  return {packet: structuredClone(packet), solverOptions: {sizes: [...modeSpec.sizes]}, modeSpec, topicSpec, difficultySpec};
  }
- const shaped = structuredClone(packet);
+ const diffResult = applyDifficulty(packet, difficulty);
+ const shaped = diffResult.packet;
  shaped.mix = {...modeSpec.mix};
- if (!modeSpec.preserveEditorial || topic !== 'all') {
+ if (!modeSpec.preserveEditorial || topic !== 'all' || difficulty !== 'hard') {
   delete shaped.editorial_policy;
  }
  if (topic !== 'all') {
@@ -89,5 +94,5 @@ export function applyGameMode(packet, {mode = 'standard', topic = 'all'} = {}) {
  if (shaped.automation?.generation_check) {
   delete shaped.automation.generation_check;
  }
- return {packet: shaped, solverOptions: {sizes: [...modeSpec.sizes]}, modeSpec, topicSpec};
+ return {packet: shaped, solverOptions: {sizes: [...modeSpec.sizes]}, modeSpec, topicSpec, difficultySpec};
 }

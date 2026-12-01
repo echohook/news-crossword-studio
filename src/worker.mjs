@@ -1,6 +1,7 @@
 import {MAX_NEWS_EVENTS,MAX_CANDIDATES} from '../core/limits.mjs';
 import {EXPERIENCED_PROFILE} from '../core/editorial.mjs';
 import {applyGameMode} from '../core/modes.mjs';
+import {computeStarterCells} from '../core/difficulty.mjs';
 import {createReportPdf} from './pdf.mjs';
 import {generateVerifiedEditions,verifiedCapacity} from '../core/verified-bank.mjs';
 import {collectEvents,generateCandidates} from '../core/news.mjs';
@@ -29,8 +30,10 @@ if(typeof self!=='undefined')self.onmessage=async({data})=>{
   const prepared=preparePacket(data.packet);
   if(data.type==='prepare'){self.postMessage({id:data.id,type:'prepared',...prepared});return;}
   if(data.type!=='generate')throw Error('未知操作。');
-  const configured=applyGameMode(prepared.packet,{mode:data.gameMode??'standard',topic:data.gameTopic??'all'});
+  const configured=applyGameMode(prepared.packet,{mode:data.gameMode??'standard',topic:data.gameTopic??'all',difficulty:data.gameDifficulty??'hard'});
   const report=generateVerifiedEditions(configured.packet,{count:data.count,attempts:32,seed:data.seed??2,solverOptions:configured.solverOptions,onProgress:progress=>self.postMessage({id:data.id,type:'progress',...progress})});
+  for(const ed of report.editions)ed.starter_cells=computeStarterCells(ed,configured.difficultySpec.id);
+  report.difficulty={id:configured.difficultySpec.id,label:configured.difficultySpec.label,shortLabel:configured.difficultySpec.shortLabel};
   report.game_mode={id:configured.modeSpec.id,label:configured.modeSpec.label,topic:configured.topicSpec.id,topic_label:configured.topicSpec.label};
   self.postMessage({id:data.id,type:'result',report,packet:prepared.packet});
  }catch(e){self.postMessage({id:data.id,type:'error',message:e.message});}

@@ -78,6 +78,8 @@ main{max-width:1190px;margin:auto;padding:22px 24px}
 .cell.wrong{background:#fdecea;color:#a62822}
 .cell.focused{background:#ffe89e!important;box-shadow:inset 0 0 0 2.5px #bd8623;z-index:1}
 .cell.hinted .letter{color:#285591}
+.cell.starter{background:#f3f7fd}
+.cell.starter .letter{color:#2f5c94;font-weight:700}
 .cell .num{position:absolute;left:3px;top:0;font-size:11px;line-height:1.25;font-weight:700;color:#475870;pointer-events:none}
 .cell .num.right{left:auto;right:3px;color:#6c5319}
 .cell-input{position:absolute;width:36px;height:36px;opacity:0;border:0;padding:0;margin:0;background:transparent;color:transparent;caret-color:transparent;z-index:2;pointer-events:none}

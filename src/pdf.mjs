@@ -31,13 +31,14 @@ export async function createReportPdf(report,{regular,bold}) {
  const W=595.2756,H=841.8898,M=36.85;
  const period=report.issue_date?newsWindow(report.issue_date):null;
  const periodText=period?'新聞期間：'+period.from.replaceAll('-','.')+' - '+period.to.replaceAll('-','.'):'';
- const sheets=[...report.editions.map(e=>({sheet:e.player,edition:e.edition_number})),...report.editions.map(e=>({sheet:e.answers,edition:e.edition_number}))];
- for(const [index,{sheet,edition}]of sheets.entries()) {
+ const sheets=[...report.editions.map(e=>({sheet:e.player,answers:e.answers,starters:new Set((e.starter_cells??[]).map(p=>p.row+','+p.col)),edition:e.edition_number})),...report.editions.map(e=>({sheet:e.answers,answers:e.answers,starters:new Set(),edition:e.edition_number}))];
+ const diffTag=report.difficulty?.shortLabel?'（'+report.difficulty.shortLabel+'）':'';
+ for(const [index,{sheet,answers,starters,edition}]of sheets.entries()) {
   const page=doc.addPage([W,H]),entries=numbered(sheet),starts=new Map();
-  const draw=(text,x,y,size=13.5,isBold=false)=>{supportedText(text);page.drawText(text,{x,y,size,font:isBold?heavy:font,color:rgb(0,0,0)});};
+  const draw=(text,x,y,size=13.5,isBold=false,color=rgb(0,0,0))=>{supportedText(text);page.drawText(text,{x,y,size,font:isBold?heavy:font,color});};
   const right=(text,x,y,size,isBold=false)=>draw(text,x-(isBold?heavy:font).widthOfTextAtSize(text,size),y,size,isBold);
   draw('時事填字樂',M,H-48,27,true);
-  right('第 '+edition+' 份・'+(sheet.mode==='player'?'作答頁':'答案頁'),W-M,H-46,14,true);
+  right('第 '+edition+' 份・'+(sheet.mode==='player'?'作答頁':'答案頁')+diffTag,W-M,H-46,13.5,true);
   const subtitle=periodText+(sheet.mode==='player'?(periodText?'　　':'')+'填答日期：________________':'');
   if(font.widthOfTextAtSize(subtitle,10.5)>W-2*M)throw Error('日期列超出版面。');
   draw(subtitle,M,H-70,10.5);
@@ -45,13 +46,17 @@ export async function createReportPdf(report,{regular,bold}) {
   const cell=({8:12,9:11.5,10:10.5}[sheet.size])*2.8346457;
   const left=(W-cell*sheet.size)/2,top=H-98,bottom=top-cell*sheet.size;
   for(const [r,row]of sheet.board.entries())for(const [c,value]of row.entries()) {
-   const x=left+c*cell,y=top-(r+1)*cell;
-   page.drawRectangle({x,y,width:cell,height:cell,color:value.block?rgb(.24,.24,.24):rgb(1,1,1),borderWidth:.75,borderColor:rgb(0,0,0)});
+   const x=left+c*cell,y=top-(r+1)*cell,ck=r+','+c;
+   page.drawRectangle({x,y,width:cell,height:cell,color:value.block?rgb(.24,.24,.24):starters.has(ck)?rgb(.95,.97,1):rgb(1,1,1),borderWidth:.75,borderColor:rgb(0,0,0)});
    if(value.block)continue;
-   const labels=starts.get(r+','+c)??{};
+   const labels=starts.get(ck)??{};
    if(labels.H)draw(labels.H,x+2.7,y+cell-10,9,true);
    if(labels.V){const lx=labels.H?x+cell-2.7-heavy.widthOfTextAtSize(labels.V,9):x+2.7;draw(labels.V,lx,y+cell-10,9,true);}
    if(sheet.mode==='answers')draw(value.value,x+(cell-font.widthOfTextAtSize(value.value,20))/2,y+4.5,20);
+   else if(starters.has(ck)&&answers?.board?.[r]?.[c]?.value){
+    const ch=answers.board[r][c].value;
+    draw(ch,x+(cell-font.widthOfTextAtSize(ch,19))/2,y+4.8,19,false,rgb(.22,.38,.60));
+   }
   }
   const width=(W-2*M-19.84)/2,cols=[M,M+width+19.84],head=bottom-25;
   function wrap(text,max,size) {

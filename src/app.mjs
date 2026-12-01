@@ -3,7 +3,8 @@ import {verifiedCapacity} from '../core/verified-bank.mjs';
 import {MAX_BANK_BYTES} from '../core/limits.mjs';
 import {MAX_EDITIONS} from '../core/edition-policy.mjs';
 import {editorialFacts,editorialLimits} from '../core/editorial.mjs';
-import {GAME_MODES,GAME_TOPICS,applyGameMode} from '../core/modes.mjs';
+import {GAME_MODES,GAME_TOPICS,DIFFICULTY_LEVELS,applyGameMode} from '../core/modes.mjs';
+import {computeStarterCells} from '../core/difficulty.mjs';
 import {gradeAnswers} from '../core/worksheet.mjs';
 import {loadAutoBank} from './auto-bank.mjs';
 import {assertPrintableReport} from './pdf.mjs';
@@ -17,7 +18,7 @@ const playSessions=new Map();
 let timerHandle=null,isComposing=false;
 
 function startWorker(){
- worker=new Worker(new URL('./worker.js?v=1.15.0',import.meta.url),{type:'module'});
+ worker=new Worker(new URL('./worker.js?v=1.16.0',import.meta.url),{type:'module'});
  worker.onmessage=({data})=>{
   if(data.type==='progress'){
    if(!pending.has(data.id))return;
@@ -61,17 +62,28 @@ function getPlaySession(edition){
  for(const d of ['H','V'])for(const e of entries[d])for(const pt of entryCells(e)){
   const k=pt.r+','+pt.c,rec=cellMap.get(k)??{H:null,V:null};rec[d]=e;cellMap.set(k,rec);
  }
- const firstEntry=entries.H[0]??entries.V[0]??null;
+ const grid=Array.from({length:sheet.size},()=>Array(sheet.size).fill(''));
+ const starters=new Set(),statusMap=new Map();
+ const starterList=edition.starter_cells??computeStarterCells(edition,report?.difficulty?.id??'hard');
+ for(const pt of starterList){
+  const ch=edition.answers?.board?.[pt.row]?.[pt.col]?.value;
+  if(ch){const ck=pt.row+','+pt.col;grid[pt.row][pt.col]=ch;starters.add(ck);statusMap.set(ck,'correct');}
+ }
+ let initialFocus={r:0,c:0,dir:'H'};
+ for(const e of [...entries.H,...entries.V]){
+  const emptyPt=entryCells(e).find(p=>!grid[p.r][p.c]);
+  if(emptyPt){initialFocus={r:emptyPt.r,c:emptyPt.c,dir:e.direction};break;}
+ }
  const session={
   id,size:sheet.size,entries,cellMap,playableCells,
-  grid:Array.from({length:sheet.size},()=>Array(sheet.size).fill('')),
-  hinted:new Set(),statusMap:new Map(),solvedEntries:new Set(),
-  focus:firstEntry?{r:firstEntry.row,c:firstEntry.col,dir:firstEntry.direction}:{r:0,c:0,dir:'H'},
+  grid,starters,hinted:new Set(),statusMap,solvedEntries:new Set(),
+  focus:initialFocus,
   elapsed:0,hintsUsed:0,checksUsed:0,started:false,solved:false,feedback:'',feedbackTone:''
  };
  playSessions.set(id,session);
  return session;
 }
+const isLockedCell=(session,ck)=>session.starters.has(ck)||session.hinted.has(ck);
 
 function activeEntry(session){
  const k=session.focus.r+','+session.focus.c,rec=session.cellMap.get(k);
@@ -174,7 +186,7 @@ function commitCharacters(raw){
  const curEntry=activeEntry(session);
  if(chars.length===1||!curEntry){
   const {r,c}=session.focus,ck=r+','+c;
-  if(!session.hinted.has(ck)){session.grid[r][c]=chars[0];session.statusMap.delete(ck);}
+  if(!isLockedCell(session,ck)){session.grid[r][c]=chars[0];session.statusMap.delete(ck);}
   advanceCursor(session,curEntry,r,c,1);
  }else{
   const pts=entryCells(curEntry);
@@ -183,7 +195,7 @@ function commitCharacters(raw){
   let lastPt=pts[curIdx];
   for(let i=0;i<chars.length&&startIdx+i<pts.length;i++){
    const pt=pts[startIdx+i],ck=pt.r+','+pt.c;
-   if(!session.hinted.has(ck)){session.grid[pt.r][pt.c]=chars[i];session.statusMap.delete(ck);}
+   if(!isLockedCell(session,ck)){session.grid[pt.r][pt.c]=chars[i];session.statusMap.delete(ck);}
    lastPt=pt;
   }
   session.focus.r=lastPt.r;session.focus.c=lastPt.c;
@@ -218,6 +230,7 @@ function drawVictory(edition,session){
 function drawWorksheet(sheet,edition=null){
  const playMode=mode==='play'&&!!edition;
  const session=playMode?getPlaySession(edition):null;
+ const starterPreviewSet=!playMode&&mode==='player'&&edition?new Set((edition.starter_cells??[]).map(p=>p.row+','+p.col)):new Set();
  const entries=playMode?session.entries:displayEntries(sheet),starts=new Map();
  for(const d of ['H','V'])for(const e of entries[d]){const key=e.row+','+e.col;const labels=starts.get(key)??{};labels[d]=e.label;starts.set(key,labels);}
  const curEntry=playMode?activeEntry(session):null;
@@ -234,15 +247,18 @@ function drawWorksheet(sheet,edition=null){
    cls+=' playable';
    if(inWordSet.has(ck))cls+=' in-word';
    const st=session.statusMap.get(ck);if(st)cls+=' '+st;
+   if(session.starters.has(ck))cls+=' starter';
    if(session.hinted.has(ck))cls+=' hinted';
    if(session.focus.r===r&&session.focus.c===c)cls+=' focused';
+  }else if(!v.block&&starterPreviewSet.has(ck)){
+   cls+=' starter';
   }
   const cell=el('div',cls);
   if(!v.block){
    const labels=starts.get(ck)??{};
    if(labels.H)cell.append(el('span','num',labels.H));
    if(labels.V)cell.append(el('span','num'+(labels.H?' right':''),labels.V));
-   const val=playMode?session.grid[r][c]:v.value;
+   const val=playMode?session.grid[r][c]:starterPreviewSet.has(ck)?edition?.answers?.board?.[r]?.[c]?.value:v.value;
    if(val)cell.append(el('span','letter',val));
    if(playMode){
     cell.onclick=()=>{
@@ -323,8 +339,9 @@ function updatePreview(){
  const e=report?.editions[editionIndex];
  const sheet=e?(mode==='answers'?e.answers:e.player):preview;
  if(sheet)drawWorksheet(sheet,e);
+ const diffBadge=report?.difficulty?.shortLabel?'｜'+report.difficulty.shortLabel:'';
  const modeTag=report?.game_mode&&report.game_mode.id!=='standard'?'｜'+report.game_mode.label:'';
- $('preview-title').textContent=e?'第 '+e.edition_number+' 份'+modeTag:'準備產題';
+ $('preview-title').textContent=e?'第 '+e.edition_number+' 份'+diffBadge+modeTag:'準備產題';
  if(!sheet){$('board').replaceChildren();$('clues').replaceChildren();$('play-toolbar').hidden=true;$('active-clue-bar').hidden=true;$('play-victory').hidden=true;$('cell-input').hidden=true;}
  if(e?.content_summary){const c=e.content_summary.selected;$('quota-news').textContent=c.news;$('quota-idiom').textContent=c.idiom;}
  else updateModePreview();
@@ -345,14 +362,17 @@ function updatePreview(){
 }
 
 function updateModePreview(){
+ const selectedDiff=$('game-difficulty')?.value??'medium';
  const selectedMode=$('game-mode')?.value??'standard',selectedTopic=$('game-topic')?.value??'all';
+ const diffSpec=DIFFICULTY_LEVELS[selectedDiff]??DIFFICULTY_LEVELS.medium;
  const spec=GAME_MODES[selectedMode]??GAME_MODES.standard;
  const topicSpec=GAME_TOPICS[selectedTopic]??GAME_TOPICS.all;
+ if($('diff-desc'))$('diff-desc').textContent=diffSpec.description;
  $('mode-desc').textContent=spec.description+(selectedTopic!=='all'?'（已篩選：'+topicSpec.label+'）':'');
  $('quota-news').textContent=spec.mix.news;
  $('quota-idiom').textContent=spec.mix.idiom;
  if(!packet)return;
- const configured=applyGameMode(packet,{mode:selectedMode,topic:selectedTopic});
+ const configured=applyGameMode(packet,{mode:selectedMode,topic:selectedTopic,difficulty:selectedDiff});
  const p=configured.packet,m=p.mix;
  $('pool-count').textContent=p.news.candidates.filter(c=>c.content_kind!=='knowledge').length+' 時事／'+p.news.candidates.filter(c=>c.content_kind==='knowledge').length+' 延伸／'+p.idioms.length+' 成語';
  const eventMapForCapacity=new Map(p.news.events.map(e=>[e.event_id,e]));
@@ -360,8 +380,8 @@ function updateModePreview(){
  const crossable=capacityPool.length?analyzeCandidates(capacityPool,{target:m.news+m.idiom,minEntries:m.news+m.idiom}).crossableCount:0;
  let cap=Math.min(Math.floor(crossable/(m.news+m.idiom)),Math.floor((p.news.candidates.length+Math.min(p.idioms.length,m.idiom*MAX_EDITIONS))/(m.news+m.idiom)),Math.floor(p.news.candidates.length/m.news),MAX_EDITIONS);
  if(p.editorial_policy){const facts=p.news.candidates.map(c=>editorialFacts({...c,event:eventMapForCapacity.get(c.event_id)})),limits=editorialLimits(m.news+m.idiom);if(limits.contextual)cap=Math.min(cap,Math.floor(facts.filter(f=>f.contextual).length/limits.contextual));cap=Math.min(cap,Math.floor(facts.filter(f=>f.applied).length/limits.applied));}
- const verified=selectedMode==='standard'&&selectedTopic==='all'?verifiedCapacity(packet):null;
- $('capacity').textContent=(verified!==null?'本期題庫已實測驗證可連續產出 '+verified+' 份不重複題卷。':'此模式依可交叉候選估算，至多可嘗試 '+Math.max(0,cap)+' 份。')+' 可交叉候選 '+crossable+' 個。';
+ const verified=selectedMode==='standard'&&selectedTopic==='all'&&selectedDiff==='hard'?verifiedCapacity(packet):null;
+ $('capacity').textContent=(verified!==null?'本期題庫已實測驗證可連續產出 '+verified+' 份不重複題卷。':'此難度與模式依可交叉候選估算，至多可嘗試 '+Math.max(0,cap)+' 份。')+' 可交叉候選 '+crossable+' 個。';
 }
 
 function updatePool(window){
@@ -373,18 +393,19 @@ function updatePool(window){
  $('auto-status').textContent=a?'最近更新：'+stamp+'　'+a.source_count+' 個新聞分類來源／'+packet.news.candidates.length+' 個時事與延伸候選／'+packet.idioms.length+' 個成語。 '+status:'目前使用自訂題庫；可取得最新題庫回到自動模式。';
 }
 
-async function generate(count=Number($('count').value),gameMode=$('game-mode').value,gameTopic=$('game-topic').value){
+async function generate(count=Number($('count').value),gameMode=$('game-mode').value,gameTopic=$('game-topic').value,gameDifficulty=$('game-difficulty')?.value??'medium'){
  if(active)throw Error('正在產題中，請稍候。');
  if(!Number.isInteger(count)||count<1||count>MAX_EDITIONS)throw Error('一次產出份數需為 1～'+MAX_EDITIONS+'。');
  active=true;$('generate').disabled=true;$('cancel').hidden=false;stopTimer();
  $('progress').textContent='正在排盤並檢查每份題目…';$('download-pdf').disabled=true;
  try {
   const seed=crypto.getRandomValues(new Uint32Array(1))[0];
-  const result=await askWorker({type:'generate',packet,count,seed,gameMode,gameTopic});
+  const result=await askWorker({type:'generate',packet,count,seed,gameMode,gameTopic,gameDifficulty});
   report=result.report;packet=result.packet;editionIndex=0;
   mode=report.editions.length?'play':'player';
   $('result-status').classList.toggle('error',report.status!=='COMPLETE');
-  $('result-status').textContent=report.status==='COMPLETE'?'已完成 '+report.generated_count+' 份；各份驗證通過且完全不重複，可直接點擊下方盤面線上闖關或下載 A4 PDF。':'指定 '+count+' 份，完成 '+report.generated_count+' 份。'+(report.shortage?.code==='CROSSABLE_POOL_TOO_SMALL'?'剩餘可交叉答案不足，請減少份數或切換全部題材。':report.shortage?'剩餘題庫不足，可減少份數或切換全部題材。':'搜尋未找到足夠的合法盤面，可減少份數再試。');
+  const starterNote=report.editions[0]?.starter_cells?.length?'（盤面已提供 '+report.editions[0].starter_cells.length+' 格開局引導字）':'';
+  $('result-status').textContent=report.status==='COMPLETE'?'已完成 '+report.generated_count+' 份'+starterNote+'；各份驗證通過且完全不重複，可直接點擊下方盤面線上闖關或下載 A4 PDF。':'指定 '+count+' 份，完成 '+report.generated_count+' 份。'+(report.shortage?.code==='CROSSABLE_POOL_TOO_SMALL'?'剩餘可交叉答案不足，請減少份數或切換全部題材。':report.shortage?'剩餘題庫不足，可減少份數或切換全部題材。':'搜尋未找到足夠的合法盤面，可減少份數再試。');
   if(report.editions.some(e=>e.content_summary?.fallback))$('result-status').textContent+=' 成語不足或無法排入的部分已改用時事或延伸知識題。';
   if(report.shortage?.available.crossable!==undefined)$('result-status').textContent+=' 剩餘 '+report.shortage.available.crossable+' 個答案可交叉。';
   if(report.shortage)$('result-status').textContent+=' 下一份需 '+report.shortage.needed_for_next.total+' 題，剩餘 '+report.shortage.available.total+' 題。';
@@ -392,6 +413,7 @@ async function generate(count=Number($('count').value),gameMode=$('game-mode').v
  }finally{active=false;$('generate').disabled=false;$('cancel').hidden=true;$('progress').textContent='';}
 }
 
+$('game-difficulty').onchange=()=>updateModePreview();
 $('game-mode').onchange=()=>{if($('game-mode').value==='focus'&&$('game-topic').value==='all')$('game-topic').value='technology';updateModePreview();};
 $('game-topic').onchange=()=>updateModePreview();
 
@@ -413,11 +435,11 @@ cellInput.addEventListener('keydown',ev=>{
  if(ev.key==='Backspace'||ev.key==='Delete'){
   ev.preventDefault();
   const {r,c}=session.focus,ck=r+','+c,cur=activeEntry(session);
-  if(session.grid[r][c]&&!session.hinted.has(ck)){session.grid[r][c]='';session.statusMap.delete(ck);}
+  if(session.grid[r][c]&&!isLockedCell(session,ck)){session.grid[r][c]='';session.statusMap.delete(ck);}
   else if(ev.key==='Backspace'&&cur){
    advanceCursor(session,cur,r,c,-1);
    const pk=session.focus.r+','+session.focus.c;
-   if(!session.hinted.has(pk)){session.grid[session.focus.r][session.focus.c]='';session.statusMap.delete(pk);}
+   if(!isLockedCell(session,pk)){session.grid[session.focus.r][session.focus.c]='';session.statusMap.delete(pk);}
   }
   updatePreview();return;
  }
@@ -462,7 +484,16 @@ $('btn-hint').onclick=()=>{
  const e=report?.editions[editionIndex];if(!e||mode!=='play')return;
  const session=getPlaySession(e);if(session.solved)return;
  ensureTimer(session);
- const {r,c}=session.focus,ck=r+','+c,ansChar=e.answers.board[r]?.[c]?.value;
+ let {r,c}=session.focus,ck=r+','+c;
+ const cur=activeEntry(session);
+ // If current cell already matches answer or is locked, jump to next unrevealed/wrong cell first
+ if(isLockedCell(session,ck)||session.grid[r][c]===e.answers.board[r]?.[c]?.value){
+  const curNeed=cur?entryCells(cur).find(p=>!isLockedCell(session,p.r+','+p.c)&&session.grid[p.r][p.c]!==e.answers.board[p.r]?.[p.c]?.value):null;
+  const anyNeed=curNeed??session.playableCells.find(p=>!isLockedCell(session,p.r+','+p.c)&&session.grid[p.r][p.c]!==e.answers.board[p.r]?.[p.c]?.value);
+  if(!anyNeed)return;
+  r=anyNeed.r;c=anyNeed.c;ck=r+','+c;session.focus.r=r;session.focus.c=c;
+ }
+ const ansChar=e.answers.board[r]?.[c]?.value;
  if(!ansChar)return;
  session.grid[r][c]=ansChar;session.hinted.add(ck);session.statusMap.set(ck,'correct');session.hintsUsed++;
  advanceCursor(session,activeEntry(session),r,c,1);
@@ -616,10 +647,10 @@ ready.then(()=>{drawBank(true);$('issue-date').max=new Intl.DateTimeFormat('en-C
 function registerTools(){
  const context=document.modelContext;if(!context?.registerTool)return;const lifecycle=new AbortController();window.addEventListener('pagehide',()=>lifecycle.abort(),{once:true});
  const register=tool=>{try{Promise.resolve(context.registerTool(tool,{signal:lifecycle.signal})).catch(()=>{});}catch{}};
- register({name:'read_crossword_workbench',title:'讀取出題狀態',description:'讀取本期日期、候選題數、遊戲模式與目前產題狀態。',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:true},
- execute:async input=>{if(!input||Object.keys(input).length)throw Error('不接受參數。');await ready;return {issue_date:packet.news.issue_date,news_candidates:packet.news.candidates.length,idiom_candidates:packet.idioms.length,max_editions:MAX_EDITIONS,modes:Object.keys(GAME_MODES),topics:Object.keys(GAME_TOPICS),status:report?.status??'NOT_GENERATED'};}});
- register({name:'generate_crossword_editions',title:'產生填字題目',description:'依目前題庫與指定模式產生 1～15 份不重複填字題，並開啟線上闖關與預覽。',inputSchema:{type:'object',properties:{count:{type:'integer',minimum:1,maximum:MAX_EDITIONS},mode:{type:'string',enum:Object.keys(GAME_MODES)},topic:{type:'string',enum:Object.keys(GAME_TOPICS)}},required:['count'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:true},
- execute:async input=>{if(!input||!Number.isInteger(input.count)||input.count<1||input.count>MAX_EDITIONS)throw Error('份數需為 1～'+MAX_EDITIONS+'。');await ready;const gMode=input.mode??$('game-mode').value,gTopic=input.topic??$('game-topic').value;$('game-mode').value=gMode;$('game-topic').value=gTopic;$('count').value=String(input.count);updateModePreview();return generate(input.count,gMode,gTopic);}});
+ register({name:'read_crossword_workbench',title:'讀取出題狀態',description:'讀取本期日期、候選題數、難易度、遊戲模式與目前產題狀態。',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true,untrustedContentHint:true},
+ execute:async input=>{if(!input||Object.keys(input).length)throw Error('不接受參數。');await ready;return {issue_date:packet.news.issue_date,news_candidates:packet.news.candidates.length,idiom_candidates:packet.idioms.length,max_editions:MAX_EDITIONS,difficulties:Object.keys(DIFFICULTY_LEVELS),modes:Object.keys(GAME_MODES),topics:Object.keys(GAME_TOPICS),status:report?.status??'NOT_GENERATED'};}});
+ register({name:'generate_crossword_editions',title:'產生填字題目',description:'依目前題庫與指定難度、模式產生 1～15 份不重複填字題，並開啟線上闖關與預覽。',inputSchema:{type:'object',properties:{count:{type:'integer',minimum:1,maximum:MAX_EDITIONS},difficulty:{type:'string',enum:Object.keys(DIFFICULTY_LEVELS)},mode:{type:'string',enum:Object.keys(GAME_MODES)},topic:{type:'string',enum:Object.keys(GAME_TOPICS)}},required:['count'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:true},
+ execute:async input=>{if(!input||!Number.isInteger(input.count)||input.count<1||input.count>MAX_EDITIONS)throw Error('份數需為 1～'+MAX_EDITIONS+'。');await ready;const gDiff=input.difficulty??$('game-difficulty').value,gMode=input.mode??$('game-mode').value,gTopic=input.topic??$('game-topic').value;$('game-difficulty').value=gDiff;$('game-mode').value=gMode;$('game-topic').value=gTopic;$('count').value=String(input.count);updateModePreview();return generate(input.count,gMode,gTopic,gDiff);}});
  register({name:'update_crossword_clues',title:'更新題目提示',description:'依候選題目識別碼修改多個提示，套用到目前題庫並清除舊預覽。',inputSchema:{type:'object',properties:{changes:{type:'array',minItems:1,maxItems:800,items:{type:'object',properties:{id:{type:'string'},clue:{type:'string'}},required:['id','clue'],additionalProperties:false}}},required:['changes'],additionalProperties:false},annotations:{readOnlyHint:false,untrustedContentHint:true},
  execute:async input=>{await ready;if(!input||Object.keys(input).length!==1||!Array.isArray(input.changes)||!input.changes.length||input.changes.length>800)throw Error('需提供提示修改清單。');const p=structuredClone(packet),pool=[...p.news.candidates,...p.idioms],ids=new Set();
  for(const change of input.changes){if(!change||Object.keys(change).length!==2||typeof change.id!=='string'||typeof change.clue!=='string'||!change.clue.trim()||ids.has(change.id))throw Error('提示修改格式錯誤。');const c=pool.find(c=>c.id===change.id);if(!c)throw Error('找不到題目 '+change.id);ids.add(change.id);c.clue=change.clue;}
