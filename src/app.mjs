@@ -18,7 +18,7 @@ const playSessions=new Map();
 let timerHandle=null,isComposing=false;
 
 function startWorker(){
- worker=new Worker(new URL('./worker.js?v=1.16.0',import.meta.url),{type:'module'});
+ worker=new Worker(new URL('./worker.js?v=1.16.1',import.meta.url),{type:'module'});
  worker.onmessage=({data})=>{
   if(data.type==='progress'){
    if(!pending.has(data.id))return;
