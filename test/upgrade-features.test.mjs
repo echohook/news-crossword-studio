@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {EXPERIENCED_DEFINITIONS,EXPERIENCED_PROFILE,experiencedEventBody} from '../core/experienced-definitions.mjs';
 import {EXPANSION_IDIOMS} from '../core/expansion-definitions.mjs';
+import {expandCandidates} from '../core/expansion.mjs';
 import {MAX_EDITIONS,clueKey} from '../core/edition-policy.mjs';
 import {GAME_MODES,GAME_TOPICS,applyGameMode,resolveGameConfig} from '../core/modes.mjs';
 import {solve} from '../core/solver.mjs';
@@ -11,7 +12,16 @@ import {gradeAnswers,createAnswerTemplate} from '../core/worksheet.mjs';
 import {generateVerifiedEditions} from '../core/verified-bank.mjs';
 import {assertPrintableReport,createReportPdf} from '../src/pdf.mjs';
 
-const autoBank = JSON.parse(readFileSync(new URL('../data/auto-news.json', import.meta.url), 'utf8'));
+function loadFixtureBank() {
+ const base = JSON.parse(readFileSync(new URL('./fixtures/multi-weekly.json', import.meta.url), 'utf8'));
+ const expanded = expandCandidates(base.news.events, base.news.candidates);
+ const seenIdioms = new Set(base.idioms.map(c => c.word));
+ base.news.candidates.push(...expanded.knowledge);
+ base.idioms.push(...expanded.idioms.filter(c => !seenIdioms.has(c.word)));
+ delete base.automation?.generation_check;
+ return base;
+}
+const autoBank = loadFixtureBank();
 
 test('expanded dictionary and idiom bank exceed target thresholds with unique non-leaking clues', () => {
  assert.ok(Object.keys(EXPERIENCED_DEFINITIONS).length >= 500);

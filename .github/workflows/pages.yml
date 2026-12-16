@@ -33,8 +33,14 @@ jobs:
       - name: Verify website and automatic news guards
         run: npm test
       - name: Automatically search and add recent news
+        id: refresh
+        continue-on-error: true
         run: npm run update-news
+      - name: Warn if live news refresh fell back to previous bank
+        if: steps.refresh.outcome != 'success'
+        run: echo "::warning::Live RSS refresh skipped or failed; continuing GitHub Pages build with last validated data/auto-news.json."
       - name: Persist the validated shared news bank
+        if: steps.refresh.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

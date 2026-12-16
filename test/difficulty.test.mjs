@@ -3,11 +3,21 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {EASY_BODIES, definitionBody} from '../core/definitions.mjs';
 import {DIFFICULTY_LEVELS, HARD_WORDS, HARD_IDIOMS, EASY_IDIOMS, applyDifficulty, computeStarterCells} from '../core/difficulty.mjs';
+import {expandCandidates} from '../core/expansion.mjs';
 import {applyGameMode} from '../core/modes.mjs';
 import {generateVerifiedEditions} from '../core/verified-bank.mjs';
 import {assertPrintableReport, createReportPdf} from '../src/pdf.mjs';
 
-const autoBank = JSON.parse(readFileSync(new URL('../data/auto-news.json', import.meta.url), 'utf8'));
+function loadFixtureBank() {
+ const base = JSON.parse(readFileSync(new URL('./fixtures/multi-weekly.json', import.meta.url), 'utf8'));
+ const expanded = expandCandidates(base.news.events, base.news.candidates);
+ const seenIdioms = new Set(base.idioms.map(c => c.word));
+ base.news.candidates.push(...expanded.knowledge);
+ base.idioms.push(...expanded.idioms.filter(c => !seenIdioms.has(c.word)));
+ delete base.automation?.generation_check;
+ return base;
+}
+const autoBank = loadFixtureBank();
 
 test('EASY_BODIES household definitions are valid, concise, and non-leaking', () => {
  assert.ok(Object.keys(EASY_BODIES).length >= 65);
