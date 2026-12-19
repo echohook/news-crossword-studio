@@ -3,7 +3,7 @@
     "profile": "experienced-adults-v1"
   },
   "news": {
-    "issue_date": "2026-12-19",
+    "issue_date": "2026-12-20",
     "dataset_mode": "news",
     "events": [
       {
@@ -3374,16 +3374,16 @@
         "content_revision": "cna-d7ebf71725759d82b2aa"
       },
       {
-        "event_id": "cna-f87bdacfc6b4b2ea9fd9",
-        "dedup_key": "https://www.cna.com.tw/news/acul/202612130011.aspx",
-        "event_date": "2026-12-13",
-        "updated_at": "2026-12-13",
-        "published_at": "2026-12-12T23:55:36.000Z",
-        "title": "許程崴舞團印度巡演　「上造」結合送神儀式與西塔琴引共鳴",
-        "rss_lead": "（中央社記者李晉緯新德里12日專電）許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。",
-        "summary": "許程崴舞團印度巡演　「上造」結合送神儀式與西塔琴引共鳴",
+        "event_id": "cna-d26e7a6a4c864b1d7464",
+        "dedup_key": "https://www.cna.com.tw/news/acn/202612190177.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:40:20.000Z",
+        "title": "中國倡議成立　世界人工智慧合作組織投入運作",
+        "rss_lead": "（中央社台北19日電）中國外交部長王毅今天在上海出席世界人工智慧合作組織（WAICO）理事會全體會議，宣布世界人工智慧合作組織正式投入運作，並呼籲成員國打造開放的AI發展環境、共建開源生態，加強技術監測與風險預警，「避免無節制的發展和競爭」。",
+        "summary": "中國倡議成立　世界人工智慧合作組織投入運作",
         "categories": [
-          "文化"
+          "國際"
         ],
         "fact_status": "reported",
         "content_type": "news",
@@ -3391,140 +3391,22 @@
         "anchor_event": false,
         "sources": [
           {
-            "source_id": "rss-7a49cef13f3b57c44f83",
+            "source_id": "rss-1e8d638659107361fee2",
             "publisher": "中央通訊社",
             "kind": "newswire",
-            "url": "https://www.cna.com.tw/news/acul/202612130011.aspx",
-            "published_at": "2026-12-13",
-            "excerpt": "許程崴舞團印度巡演　「上造」結合送神儀式與西塔琴引共鳴\n（中央社記者李晉緯新德里12日專電）許程崴製作舞團在印度巡演，將「上造」這個以台灣民間信仰的送神儀式為核心所編排的舞蹈作品，加入印度傳統樂器西塔琴的悠揚樂聲，演出深深觸動印度民眾心弦。",
-            "section": "文化"
-          }
-        ],
-        "keywords": [],
-        "aliases": [
-          "cna-f87bdacfc6b4b2ea9fd9"
-        ],
-        "content_revision": "cna-f87bdacfc6b4b2ea9fd9"
-      },
-      {
-        "event_id": "cna-c49f91042795d3242fe6",
-        "dedup_key": "https://www.cna.com.tw/news/acul/202612130020.aspx",
-        "event_date": "2026-12-13",
-        "updated_at": "2026-12-13",
-        "published_at": "2026-12-13T01:28:57.000Z",
-        "title": "即將成真火舞團義大利達人秀零失誤獲盛讚　獲SpaceX邀約明年可望赴美[影]",
-        "rss_lead": "（中央社記者黃雅詩羅馬13日專電）「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖未能晉級奪冠，但獲得評審盛讚與觀眾起立喝采。團長蔡宏毅、表演者楊立微向中央社表示，這次挑戰多個全新高難度動作全程「零失誤」，「雖然沒有贏，但我們沒有輸，很自豪讓下一代能看著台灣火舞眼裡有光。」",
-        "summary": "即將成真火舞團義大利達人秀零失誤獲盛讚　獲SpaceX邀約明年可望赴美[影]",
-        "categories": [
-          "文化"
-        ],
-        "fact_status": "reported",
-        "content_type": "news",
-        "event_score": 80,
-        "anchor_event": false,
-        "sources": [
-          {
-            "source_id": "rss-73384b3eb685186622f7",
-            "publisher": "中央通訊社",
-            "kind": "newswire",
-            "url": "https://www.cna.com.tw/news/acul/202612130020.aspx",
-            "published_at": "2026-12-13",
-            "excerpt": "即將成真火舞團義大利達人秀零失誤獲盛讚　獲SpaceX邀約明年可望赴美[影]\n（中央社記者黃雅詩羅馬13日專電）「即將成真火舞團」12日晚間參加義大利達人秀「Tú Sí Que Vales」總決賽，雖未能晉級奪冠，但獲得評審盛讚與觀眾起立喝采。團長蔡宏毅、表演者楊立微向中央社表示，這次挑戰多個全新高難度動作全程「零失誤」，「雖然沒有贏，但我們沒有輸，很自豪讓下一代能看著台灣火舞眼裡有光。」",
-            "section": "文化"
+            "url": "https://www.cna.com.tw/news/acn/202612190177.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "中國倡議成立　世界人工智慧合作組織投入運作\n（中央社台北19日電）中國外交部長王毅今天在上海出席世界人工智慧合作組織（WAICO）理事會全體會議，宣布世界人工智慧合作組織正式投入運作，並呼籲成員國打造開放的AI發展環境、共建開源生態，加強技術監測與風險預警，「避免無節制的發展和競爭」。",
+            "section": "國際"
           }
         ],
         "keywords": [
           {
-            "word": "晉級",
-            "kind": "專業用語",
-            "answer_domain": "sports",
+            "word": "外交部",
+            "kind": "機關或組織",
             "clue_options": [
               {
-                "clue": "通過預賽或淘汰門檻進入下一階段，可能取決於成績、排名及同分規則。（2字）",
-                "clue_style": "magazine-v1",
-                "clue_kind": "meaning",
-                "clue_profile": "experienced-adults-v1",
-                "difficulty": "medium"
-              }
-            ],
-            "answer_score": 86,
-            "difficulty": "medium",
-            "clue": "通過預賽或淘汰門檻進入下一階段，可能取決於成績、排名及同分規則。（2字）"
-          }
-        ],
-        "aliases": [
-          "cna-c49f91042795d3242fe6"
-        ],
-        "content_revision": "cna-c49f91042795d3242fe6"
-      },
-      {
-        "event_id": "cna-cd70a682a7ea86da34f3",
-        "dedup_key": "https://www.cna.com.tw/news/acul/202612130101.aspx",
-        "event_date": "2026-12-13",
-        "updated_at": "2026-12-13",
-        "published_at": "2026-12-13T07:35:56.000Z",
-        "title": "國家地理影像方舟20週年特展　台灣攝影獲獎作品將同步亮相",
-        "rss_lead": "（中央社記者王寶兒台北13日電）國家地理攝影師喬・沙托瑞（Joel Sartore）20年前發起「影像方舟」計畫，為多種珍稀及瀕危物種留下影像，逾百幅影像將展出，台灣攝影大賽多幅獲獎作品也將同步亮相。",
-        "summary": "國家地理影像方舟20週年特展　台灣攝影獲獎作品將同步亮相",
-        "categories": [
-          "文化"
-        ],
-        "fact_status": "reported",
-        "content_type": "news",
-        "event_score": 80,
-        "anchor_event": false,
-        "sources": [
-          {
-            "source_id": "rss-c60dbf6e1972eca20100",
-            "publisher": "中央通訊社",
-            "kind": "newswire",
-            "url": "https://www.cna.com.tw/news/acul/202612130101.aspx",
-            "published_at": "2026-12-13",
-            "excerpt": "國家地理影像方舟20週年特展　台灣攝影獲獎作品將同步亮相\n（中央社記者王寶兒台北13日電）國家地理攝影師喬・沙托瑞（Joel Sartore）20年前發起「影像方舟」計畫，為多種珍稀及瀕危物種留下影像，逾百幅影像將展出，台灣攝影大賽多幅獲獎作品也將同步亮相。",
-            "section": "文化"
-          }
-        ],
-        "keywords": [],
-        "aliases": [
-          "cna-cd70a682a7ea86da34f3"
-        ],
-        "content_revision": "cna-cd70a682a7ea86da34f3"
-      },
-      {
-        "event_id": "cna-ba87aaf4bb70842a2c6c",
-        "dedup_key": "https://www.cna.com.tw/news/acul/202612130113.aspx",
-        "event_date": "2026-12-13",
-        "updated_at": "2026-12-13",
-        "published_at": "2026-12-13T08:40:22.000Z",
-        "title": "打造全齡博物館  故宮南院曬物節吸近萬人",
-        "rss_lead": "（中央社記者蔡智明嘉義縣13日電）打造全齡博物館，故宮南院昨天及今天舉辦曬物節，結合永續市集、展覽幕後物件展示與跨界親子活動，邀請家長帶著嬰幼兒來參加，2天活動吸引近萬人參與，院內院外都熱鬧非凡。",
-        "summary": "打造全齡博物館  故宮南院曬物節吸近萬人",
-        "categories": [
-          "文化"
-        ],
-        "fact_status": "reported",
-        "content_type": "news",
-        "event_score": 80,
-        "anchor_event": false,
-        "sources": [
-          {
-            "source_id": "rss-2cd0aab934c463615371",
-            "publisher": "中央通訊社",
-            "kind": "newswire",
-            "url": "https://www.cna.com.tw/news/acul/202612130113.aspx",
-            "published_at": "2026-12-13",
-            "excerpt": "打造全齡博物館  故宮南院曬物節吸近萬人\n（中央社記者蔡智明嘉義縣13日電）打造全齡博物館，故宮南院昨天及今天舉辦曬物節，結合永續市集、展覽幕後物件展示與跨界親子活動，邀請家長帶著嬰幼兒來參加，2天活動吸引近萬人參與，院內院外都熱鬧非凡。",
-            "section": "文化"
-          }
-        ],
-        "keywords": [
-          {
-            "word": "博物館",
-            "kind": "專業用語",
-            "answer_domain": "culture",
-            "clue_options": [
-              {
-                "clue": "從事蒐藏、研究、保存與展示的機構，公共教育功能不只在陳列珍品。（3字）",
+                "clue": "辦理對外關係與領事事務，並在海外事故時協調急難協助的中央部會。（3字）",
                 "clue_style": "magazine-v1",
                 "clue_kind": "meaning",
                 "clue_profile": "experienced-adults-v1",
@@ -3533,13 +3415,46 @@
             ],
             "answer_score": 89,
             "difficulty": "medium",
-            "clue": "從事蒐藏、研究、保存與展示的機構，公共教育功能不只在陳列珍品。（3字）"
+            "clue": "辦理對外關係與領事事務，並在海外事故時協調急難協助的中央部會。（3字）"
+          },
+          {
+            "word": "人工智慧",
+            "kind": "科技用語",
+            "clue_options": [
+              {
+                "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 92,
+            "difficulty": "medium",
+            "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）"
+          },
+          {
+            "word": "風險",
+            "kind": "專業用語",
+            "answer_domain": "economy",
+            "clue_options": [
+              {
+                "clue": "結果存在不確定性且可能帶來損失，決策時須衡量機率與影響。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "結果存在不確定性且可能帶來損失，決策時須衡量機率與影響。（2字）"
           }
         ],
         "aliases": [
-          "cna-ba87aaf4bb70842a2c6c"
+          "cna-d26e7a6a4c864b1d7464"
         ],
-        "content_revision": "cna-ba87aaf4bb70842a2c6c"
+        "content_revision": "cna-d26e7a6a4c864b1d7464"
       },
       {
         "event_id": "cna-78c4068f654fe62c003b",
@@ -13940,6 +13855,57 @@
         "content_revision": "cna-647909dae9f7f9e18bd1"
       },
       {
+        "event_id": "cna-38a9e29fdef06ce8aa59",
+        "dedup_key": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T11:15:46.000Z",
+        "title": "智邦：非屬美列管實體　與華運無股權關係將申請BIS更正",
+        "rss_lead": "（中央社記者鍾榮峰台北19日電）美國今天新增實體出口管制名單，台灣10家企業入列，其中在華運國際物流項目，美方將與網通廠智邦科技英文名稱相同的Accton Technology Corporation，列為華運項目別名之一。智邦晚間發布4點聲明指出，智邦科技非屬列管實體，與華運雙方無任何股權與控制關係。",
+        "summary": "智邦：非屬美列管實體　與華運無股權關係將申請BIS更正",
+        "categories": [
+          "財經"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-cc25c810ea399e101364",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "智邦：非屬美列管實體　與華運無股權關係將申請BIS更正\n（中央社記者鍾榮峰台北19日電）美國今天新增實體出口管制名單，台灣10家企業入列，其中在華運國際物流項目，美方將與網通廠智邦科技英文名稱相同的Accton Technology Corporation，列為華運項目別名之一。智邦晚間發布4點聲明指出，智邦科技非屬列管實體，與華運雙方無任何股權與控制關係。",
+            "section": "財經"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "出口管制",
+            "kind": "專業用語",
+            "answer_domain": "international",
+            "clue_options": [
+              {
+                "clue": "基於安全等理由，限制敏感貨品、技術或服務向境外移轉的措施。（4字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 92,
+            "difficulty": "medium",
+            "clue": "基於安全等理由，限制敏感貨品、技術或服務向境外移轉的措施。（4字）"
+          }
+        ],
+        "aliases": [
+          "cna-38a9e29fdef06ce8aa59"
+        ],
+        "content_revision": "cna-38a9e29fdef06ce8aa59"
+      },
+      {
         "event_id": "cna-27e1f77654c99cdb4106",
         "dedup_key": "https://www.cna.com.tw/news/ahel/202612140078.aspx",
         "event_date": "2026-12-14",
@@ -20082,9 +20048,9 @@
         "event_date": "2026-12-19",
         "updated_at": "2026-12-19",
         "published_at": "2026-12-19T10:00:24.000Z",
-        "title": "公醫賺錢難分紅  陳志鴻：賴總統指示檢討鬆綁績效獎金",
+        "title": "公醫賺錢難分紅　陳志鴻：賴總統指示檢討鬆綁績效獎金",
         "rss_lead": "（中央社記者沈佩瑤台北19日電）北榮院長陳威明今天指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人陳志鴻補充，總統賴清德已指示將檢討公立醫院績效獎金辦法，研議鬆綁。",
-        "summary": "公醫賺錢難分紅  陳志鴻：賴總統指示檢討鬆綁績效獎金",
+        "summary": "公醫賺錢難分紅　陳志鴻：賴總統指示檢討鬆綁績效獎金",
         "categories": [
           "生活"
         ],
@@ -20094,12 +20060,12 @@
         "anchor_event": false,
         "sources": [
           {
-            "source_id": "rss-b447732fbe98373e0562",
+            "source_id": "rss-10d37850a1e2dfb43be2",
             "publisher": "中央通訊社",
             "kind": "newswire",
             "url": "https://www.cna.com.tw/news/ahel/202612190154.aspx",
             "published_at": "2026-12-19",
-            "excerpt": "公醫賺錢難分紅  陳志鴻：賴總統指示檢討鬆綁績效獎金\n（中央社記者沈佩瑤台北19日電）北榮院長陳威明今天指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人陳志鴻補充，總統賴清德已指示將檢討公立醫院績效獎金辦法，研議鬆綁。",
+            "excerpt": "公醫賺錢難分紅　陳志鴻：賴總統指示檢討鬆綁績效獎金\n（中央社記者沈佩瑤台北19日電）北榮院長陳威明今天指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人陳志鴻補充，總統賴清德已指示將檢討公立醫院績效獎金辦法，研議鬆綁。",
             "section": "生活"
           }
         ],
@@ -20158,6 +20124,156 @@
           "cna-cb251cc6a4fd2f856ddb"
         ],
         "content_revision": "cna-cb251cc6a4fd2f856ddb"
+      },
+      {
+        "event_id": "cna-69567f283ce19d6ff60a",
+        "dedup_key": "https://www.cna.com.tw/news/ahel/202612190170.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T12:42:02.000Z",
+        "title": "今彩539第115306期開獎",
+        "rss_lead": "（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20。3星彩中獎號碼807，4星彩中獎號碼9721。",
+        "summary": "今彩539第115306期開獎",
+        "categories": [
+          "生活"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-240c428cc25f5299a702",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/ahel/202612190170.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "今彩539第115306期開獎\n（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20。3星彩中獎號碼807，4星彩中獎號碼9721。",
+            "section": "生活"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-69567f283ce19d6ff60a"
+        ],
+        "content_revision": "cna-69567f283ce19d6ff60a"
+      },
+      {
+        "event_id": "cna-942252f9255c24a36270",
+        "dedup_key": "https://www.cna.com.tw/news/ahel/202612190179.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T14:03:24.000Z",
+        "title": "今彩539第115306期　頭獎4注中獎",
+        "rss_lead": "（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。",
+        "summary": "今彩539第115306期　頭獎4注中獎",
+        "categories": [
+          "生活"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-2345ef5f355a0b1b7fab",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/ahel/202612190179.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "今彩539第115306期　頭獎4注中獎\n（中央社台北19日電）今彩539第115306期開獎，中獎號碼11、28、39、35、20；派彩結果，頭獎4注中獎，每注獎金新台幣600萬元。",
+            "section": "生活"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "新台幣",
+            "kind": "財經用語",
+            "clue_options": [
+              {
+                "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "本地法定貨幣，其對外比價變動會影響進口成本與出口換匯收入。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-942252f9255c24a36270"
+        ],
+        "content_revision": "cna-942252f9255c24a36270"
+      },
+      {
+        "event_id": "cna-acc217731934166a6485",
+        "dedup_key": "https://www.cna.com.tw/news/ahel/202612190180.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T15:47:30.000Z",
+        "title": "氣象署發布大雨特報　範圍涵蓋北台灣8縣市",
+        "rss_lead": "（中央社台北19日電）中央氣象署發布大雨特報，鋒面通過及東北季風影響，今天晚間至明天上午北部地區與宜蘭（頭城）有局部大雨發生的機率。",
+        "summary": "氣象署發布大雨特報　範圍涵蓋北台灣8縣市",
+        "categories": [
+          "生活"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-9eb9e4f65e09892b2402",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/ahel/202612190180.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "氣象署發布大雨特報　範圍涵蓋北台灣8縣市\n（中央社台北19日電）中央氣象署發布大雨特報，鋒面通過及東北季風影響，今天晚間至明天上午北部地區與宜蘭（頭城）有局部大雨發生的機率。",
+            "section": "生活"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "氣象署",
+            "kind": "機關或組織",
+            "clue_options": [
+              {
+                "clue": "據報導，某機關或組織發布大雨特報。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "event",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "據報導，某機關或組織發布大雨特報。（3字）"
+          },
+          {
+            "word": "季風",
+            "kind": "專業用語",
+            "answer_domain": "environment",
+            "clue_options": [
+              {
+                "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-acc217731934166a6485"
+        ],
+        "content_revision": "cna-acc217731934166a6485"
       },
       {
         "event_id": "cna-103a848ea2c5388a4246",
@@ -28239,16 +28355,16 @@
         "content_revision": "cna-fd2f6de3468b7c082551"
       },
       {
-        "event_id": "cna-a074ffebe036e2e3163f",
-        "dedup_key": "https://www.cna.com.tw/news/ait/202612130086.aspx",
-        "event_date": "2026-12-13",
-        "updated_at": "2026-12-13",
-        "published_at": "2026-12-13T06:10:22.000Z",
-        "title": "英國資安事件頻傳　核能所稱已控制並分階段復原",
-        "rss_lead": "（中央社倫敦12日綜合外電報導）英國原子能研究所（UKAEA）表示，干擾運作的網路安全事件已獲控制，復原工作正分階段進行；另一方面，近期英國航空、旅館與企業網站接連傳出資安問題，引發各界高度關注。",
-        "summary": "英國資安事件頻傳　核能所稱已控制並分階段復原",
+        "event_id": "cna-fa50e9d46e8e9c3464e0",
+        "dedup_key": "https://www.cna.com.tw/news/aipl/202612190168.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T12:11:57.000Z",
+        "title": "連任民眾黨主席　黃國昌：吹響迎向2028集結號角",
+        "rss_lead": "（中央社記者王承中台北19日電）民眾黨今天舉行第3屆黨主席選舉投票，現任黨主席黃國昌勝出。黃國昌表示，今天的選舉結果，是台灣民眾黨正式吹響迎向2028、開創新局的集結號角；他會延續創黨主席柯文哲教導的科學、理性、務實精神，帶領戰鬥團隊向光前行、實現目標。",
+        "summary": "連任民眾黨主席　黃國昌：吹響迎向2028集結號角",
         "categories": [
-          "科技"
+          "台灣"
         ],
         "fact_status": "reported",
         "content_type": "news",
@@ -28256,22 +28372,23 @@
         "anchor_event": false,
         "sources": [
           {
-            "source_id": "rss-a60aface7c508522bfce",
+            "source_id": "rss-2bbfb6bb1b742103fa8a",
             "publisher": "中央通訊社",
             "kind": "newswire",
-            "url": "https://www.cna.com.tw/news/ait/202612130086.aspx",
-            "published_at": "2026-12-13",
-            "excerpt": "英國資安事件頻傳　核能所稱已控制並分階段復原\n（中央社倫敦12日綜合外電報導）英國原子能研究所（UKAEA）表示，干擾運作的網路安全事件已獲控制，復原工作正分階段進行；另一方面，近期英國航空、旅館與企業網站接連傳出資安問題，引發各界高度關注。",
-            "section": "科技"
+            "url": "https://www.cna.com.tw/news/aipl/202612190168.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "連任民眾黨主席　黃國昌：吹響迎向2028集結號角\n（中央社記者王承中台北19日電）民眾黨今天舉行第3屆黨主席選舉投票，現任黨主席黃國昌勝出。黃國昌表示，今天的選舉結果，是台灣民眾黨正式吹響迎向2028、開創新局的集結號角；他會延續創黨主席柯文哲教導的科學、理性、務實精神，帶領戰鬥團隊向光前行、實現目標。",
+            "section": "台灣"
           }
         ],
         "keywords": [
           {
-            "word": "資安",
-            "kind": "科技用語",
+            "word": "選舉",
+            "kind": "專業用語",
+            "answer_domain": "politics",
             "clue_options": [
               {
-                "clue": "從帳號權限、系統防護到事件應變，維護數位資料機密與完整性的工作簡稱。（2字）",
+                "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）",
                 "clue_style": "magazine-v1",
                 "clue_kind": "meaning",
                 "clue_profile": "experienced-adults-v1",
@@ -28280,96 +28397,13 @@
             ],
             "answer_score": 86,
             "difficulty": "medium",
-            "clue": "從帳號權限、系統防護到事件應變，維護數位資料機密與完整性的工作簡稱。（2字）"
+            "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）"
           }
         ],
         "aliases": [
-          "cna-a074ffebe036e2e3163f"
+          "cna-fa50e9d46e8e9c3464e0"
         ],
-        "content_revision": "cna-a074ffebe036e2e3163f"
-      },
-      {
-        "event_id": "cna-cfaab4153886a6fcd1a5",
-        "dedup_key": "https://www.cna.com.tw/news/ait/202612130157.aspx",
-        "event_date": "2026-12-13",
-        "updated_at": "2026-12-13",
-        "published_at": "2026-12-13T12:51:01.000Z",
-        "title": "AI模型日新月異　比爾蓋茲警告未來1年恐週週有網攻",
-        "rss_lead": "（中央社舊金山13日綜合外電報導）微軟（Microsoft）創辦人之一比爾．蓋茲（Bill Gates）11日警告，隨著人工智慧（AI）模型日益複雜精密，在駭客利用下，未來1年恐怕每週都有網路攻擊事件。",
-        "summary": "AI模型日新月異　比爾蓋茲警告未來1年恐週週有網攻",
-        "categories": [
-          "科技"
-        ],
-        "fact_status": "reported",
-        "content_type": "news",
-        "event_score": 80,
-        "anchor_event": false,
-        "sources": [
-          {
-            "source_id": "rss-524e97d568f420c0869e",
-            "publisher": "中央通訊社",
-            "kind": "newswire",
-            "url": "https://www.cna.com.tw/news/ait/202612130157.aspx",
-            "published_at": "2026-12-13",
-            "excerpt": "AI模型日新月異　比爾蓋茲警告未來1年恐週週有網攻\n（中央社舊金山13日綜合外電報導）微軟（Microsoft）創辦人之一比爾．蓋茲（Bill Gates）11日警告，隨著人工智慧（AI）模型日益複雜精密，在駭客利用下，未來1年恐怕每週都有網路攻擊事件。",
-            "section": "科技"
-          }
-        ],
-        "keywords": [
-          {
-            "word": "人工智慧",
-            "kind": "科技用語",
-            "clue_options": [
-              {
-                "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）",
-                "clue_style": "magazine-v1",
-                "clue_kind": "meaning",
-                "clue_profile": "experienced-adults-v1",
-                "difficulty": "medium"
-              }
-            ],
-            "answer_score": 92,
-            "difficulty": "medium",
-            "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）"
-          },
-          {
-            "word": "網路攻擊",
-            "kind": "科技用語",
-            "clue_options": [
-              {
-                "clue": "針對電腦系統或通訊設備發動入侵、勒索或癱瘓服務的惡意數位行動。（4字）",
-                "clue_style": "magazine-v1",
-                "clue_kind": "meaning",
-                "clue_profile": "experienced-adults-v1",
-                "difficulty": "medium"
-              }
-            ],
-            "answer_score": 92,
-            "difficulty": "medium",
-            "clue": "針對電腦系統或通訊設備發動入侵、勒索或癱瘓服務的惡意數位行動。（4字）"
-          },
-          {
-            "word": "日新月異",
-            "kind": "專業用語",
-            "answer_domain": "culture",
-            "clue_options": [
-              {
-                "clue": "形容發展或進步極為快速，每隔極短時間就呈現全新面貌。（4字）",
-                "clue_style": "magazine-v1",
-                "clue_kind": "meaning",
-                "clue_profile": "experienced-adults-v1",
-                "difficulty": "medium"
-              }
-            ],
-            "answer_score": 92,
-            "difficulty": "medium",
-            "clue": "形容發展或進步極為快速，每隔極短時間就呈現全新面貌。（4字）"
-          }
-        ],
-        "aliases": [
-          "cna-cfaab4153886a6fcd1a5"
-        ],
-        "content_revision": "cna-cfaab4153886a6fcd1a5"
+        "content_revision": "cna-fa50e9d46e8e9c3464e0"
       },
       {
         "event_id": "cna-d21638115e8cacae9bd7",
@@ -34107,6 +34141,39 @@
           "cna-db23eb54012e86cfe527"
         ],
         "content_revision": "cna-db23eb54012e86cfe527"
+      },
+      {
+        "event_id": "cna-9bbd67fbfd9dac3edb0c",
+        "dedup_key": "https://www.cna.com.tw/news/aloc/202612190175.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:36:16.000Z",
+        "title": "李四川延攬新北副市長  周榆修：落實地方聯合治理",
+        "rss_lead": "（中央社記者黃旭昇新北19日電）新北市長當選人李四川今天公布小內閣名單，延攬台灣民眾黨秘書長周榆修擔任副市長。周榆修晚間表示，藍白兩黨落實地方聯合治理從新北開始；綠營議員則批評，新團隊換湯不換藥。",
+        "summary": "李四川延攬新北副市長  周榆修：落實地方聯合治理",
+        "categories": [
+          "台灣"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-52e24f0210a75a5ab132",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aloc/202612190175.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "李四川延攬新北副市長  周榆修：落實地方聯合治理\n（中央社記者黃旭昇新北19日電）新北市長當選人李四川今天公布小內閣名單，延攬台灣民眾黨秘書長周榆修擔任副市長。周榆修晚間表示，藍白兩黨落實地方聯合治理從新北開始；綠營議員則批評，新團隊換湯不換藥。",
+            "section": "台灣"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-9bbd67fbfd9dac3edb0c"
+        ],
+        "content_revision": "cna-9bbd67fbfd9dac3edb0c"
       },
       {
         "event_id": "cna-a6eefbafc0c926442055",
@@ -44964,7 +45031,7 @@
         "rss_lead": "（中央社班加羅爾/倫敦/巴黎19日綜合外電報導）人工智慧（AI）快速發展，正改變全球就業市場，其中印度資訊科技業首當其衝，年輕世代就業機會受到影響，初階白領職缺縮減。",
         "summary": "AI衝擊年輕世代就業市場　全球初階白領職缺縮減",
         "categories": [
-          "國際"
+          "財經"
         ],
         "fact_status": "reported",
         "content_type": "news",
@@ -44978,7 +45045,7 @@
             "url": "https://www.cna.com.tw/news/aopl/202612190164.aspx",
             "published_at": "2026-12-19",
             "excerpt": "AI衝擊年輕世代就業市場　全球初階白領職缺縮減\n（中央社班加羅爾/倫敦/巴黎19日綜合外電報導）人工智慧（AI）快速發展，正改變全球就業市場，其中印度資訊科技業首當其衝，年輕世代就業機會受到影響，初階白領職缺縮減。",
-            "section": "國際"
+            "section": "財經"
           }
         ],
         "keywords": [
@@ -45086,6 +45153,456 @@
           "cna-c74b1b31890068a83f92"
         ],
         "content_revision": "cna-c74b1b31890068a83f92"
+      },
+      {
+        "event_id": "cna-7733f5930dea98ad672f",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612190167.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T11:52:55.000Z",
+        "title": "塞爾維亞大爆炸增至16死　調查未排除人為破壞可能",
+        "rss_lead": "（中央社貝爾格勒19日綜合外電報導）塞爾維亞一座炸藥工廠12日發生原因不明的連環爆炸，死亡數已經增加到16人。緊急救援當局昨天表示，消防人員撲滅了殘餘火勢，以利展開調查作業。",
+        "summary": "塞爾維亞大爆炸增至16死　調查未排除人為破壞可能",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-f9399823d1d4049b2157",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612190167.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "塞爾維亞大爆炸增至16死　調查未排除人為破壞可能\n（中央社貝爾格勒19日綜合外電報導）塞爾維亞一座炸藥工廠12日發生原因不明的連環爆炸，死亡數已經增加到16人。緊急救援當局昨天表示，消防人員撲滅了殘餘火勢，以利展開調查作業。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-7733f5930dea98ad672f"
+        ],
+        "content_revision": "cna-7733f5930dea98ad672f"
+      },
+      {
+        "event_id": "cna-f7cf6bed7ae0c6a8b125",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612190169.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T12:39:00.000Z",
+        "title": "德國高速列車與汽車平交道相撞　造成2人死亡",
+        "rss_lead": "（中央社柏林19日綜合外電報導）德國警方今天表示，一列高速列車在首都柏林附近的波茨坦市（Potsdam）一處平交道與一輛汽車相撞，造成2人死亡。",
+        "summary": "德國高速列車與汽車平交道相撞　造成2人死亡",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-6dcbc46b9fa28572ab17",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612190169.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "德國高速列車與汽車平交道相撞　造成2人死亡\n（中央社柏林19日綜合外電報導）德國警方今天表示，一列高速列車在首都柏林附近的波茨坦市（Potsdam）一處平交道與一輛汽車相撞，造成2人死亡。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-f7cf6bed7ae0c6a8b125"
+        ],
+        "content_revision": "cna-f7cf6bed7ae0c6a8b125"
+      },
+      {
+        "event_id": "cna-7de9f19ca29b0eef31b1",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612190171.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T12:51:04.000Z",
+        "title": "分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷",
+        "rss_lead": "（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。",
+        "summary": "分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-ee46e69323b9a4a410ad",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612190171.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "分析：荷莫茲船隻遇襲　主因為無人機與飛彈而非觸雷\n（中央社倫敦19日綜合外電報導）根據航運業消息人士、專家及法新社分析，伊朗一再聲稱船隻在荷莫茲海峽觸及水雷，這樣的說法似乎缺乏事實根據；相關證據反而顯示，船隻是遭到無人機及飛彈攻擊。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "無人機",
+            "kind": "科技用語",
+            "clue_options": [
+              {
+                "clue": "可遙控或自主飛行的載具，軍事偵察與民用巡檢皆有應用。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "可遙控或自主飛行的載具，軍事偵察與民用巡檢皆有應用。（3字）"
+          }
+        ],
+        "aliases": [
+          "cna-7de9f19ca29b0eef31b1"
+        ],
+        "content_revision": "cna-7de9f19ca29b0eef31b1"
+      },
+      {
+        "event_id": "cna-876dd43a9843ffd979e5",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612190174.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:36:13.000Z",
+        "title": "聯合國難民署：今年逾9萬名蘇丹難民逃往查德",
+        "rss_lead": "（中央社加彭自由市18日綜合外電報導）聯合國難民署（UNHCR）今天表示，今年已有超過9萬人逃離戰火蹂躪的蘇丹，前往鄰國查德。該署並讚揚查德當局持續開放邊境。",
+        "summary": "聯合國難民署：今年逾9萬名蘇丹難民逃往查德",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-54b63d10f70ce6860a22",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612190174.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "聯合國難民署：今年逾9萬名蘇丹難民逃往查德\n（中央社加彭自由市18日綜合外電報導）聯合國難民署（UNHCR）今天表示，今年已有超過9萬人逃離戰火蹂躪的蘇丹，前往鄰國查德。該署並讚揚查德當局持續開放邊境。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "聯合國",
+            "kind": "機關或組織",
+            "clue_options": [
+              {
+                "clue": "以憲章為基礎、透過會員國合作處理和平安全與發展議題的國際組織。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "以憲章為基礎、透過會員國合作處理和平安全與發展議題的國際組織。（3字）"
+          },
+          {
+            "word": "難民",
+            "kind": "專業用語",
+            "answer_domain": "international",
+            "clue_options": [
+              {
+                "clue": "因迫害等原因離開本國、無法或不願接受本國保護的人。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "因迫害等原因離開本國、無法或不願接受本國保護的人。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-876dd43a9843ffd979e5"
+        ],
+        "content_revision": "cna-876dd43a9843ffd979e5"
+      },
+      {
+        "event_id": "cna-19bebec823407ce989f4",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612190176.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:39:18.000Z",
+        "title": "俄羅斯南部軍醫院火警　造成7名軍人喪命",
+        "rss_lead": "（中央社莫斯科19日綜合外電報導）俄羅斯軍方發言人今天告訴官方媒體，俄國南部城市伏爾加格勒（Volgograd）一所軍方醫院發生火災，導致7位軍人死亡。",
+        "summary": "俄羅斯南部軍醫院火警　造成7名軍人喪命",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-59110853dd9b796b3a73",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612190176.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "俄羅斯南部軍醫院火警　造成7名軍人喪命\n（中央社莫斯科19日綜合外電報導）俄羅斯軍方發言人今天告訴官方媒體，俄國南部城市伏爾加格勒（Volgograd）一所軍方醫院發生火災，導致7位軍人死亡。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-19bebec823407ce989f4"
+        ],
+        "content_revision": "cna-19bebec823407ce989f4"
+      },
+      {
+        "event_id": "cna-58eaf1cce7e00b039102",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612190178.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:51:22.000Z",
+        "title": "印度煤礦場爆炸增至50死　約8名礦工受困地下",
+        "rss_lead": "（中央社阿散索爾19日綜合外電報導）印度東部一座煤礦場日前發生爆炸，事發至今已過6天，死亡人數攀升至50人。救援人員受到積水與局部積聚的有毒氣體阻礙，今天依然難以深入礦坑最深處，目前約有8名礦工仍下落不明。",
+        "summary": "印度煤礦場爆炸增至50死　約8名礦工受困地下",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-b630430129b48b6f22da",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612190178.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "印度煤礦場爆炸增至50死　約8名礦工受困地下\n（中央社阿散索爾19日綜合外電報導）印度東部一座煤礦場日前發生爆炸，事發至今已過6天，死亡人數攀升至50人。救援人員受到積水與局部積聚的有毒氣體阻礙，今天依然難以深入礦坑最深處，目前約有8名礦工仍下落不明。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-58eaf1cce7e00b039102"
+        ],
+        "content_revision": "cna-58eaf1cce7e00b039102"
+      },
+      {
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612200002.aspx",
+        "event_date": "2026-12-20",
+        "updated_at": "2026-12-20",
+        "published_at": "2026-12-19T18:02:39.000Z",
+        "title": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+        "rss_lead": "（中央社布加勒斯特19日綜合外電報導）羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。歐洲聯盟理事會主席柯斯塔對俄國此舉嚴厲譴責。",
+        "summary": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-f774c371c11d493c34eb",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612200002.aspx",
+            "published_at": "2026-12-20",
+            "excerpt": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱\n（中央社布加勒斯特19日綜合外電報導）羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。歐洲聯盟理事會主席柯斯塔對俄國此舉嚴厲譴責。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "無人機",
+            "kind": "科技用語",
+            "clue_options": [
+              {
+                "clue": "可遙控或自主飛行的載具，軍事偵察與民用巡檢皆有應用。（3字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 89,
+            "difficulty": "medium",
+            "clue": "可遙控或自主飛行的載具，軍事偵察與民用巡檢皆有應用。（3字）"
+          },
+          {
+            "word": "領海",
+            "kind": "專業用語",
+            "answer_domain": "international",
+            "clue_options": [
+              {
+                "clue": "沿海國依法享有主權的鄰接海域，外國船舶仍可能享有無害通過權。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "沿海國依法享有主權的鄰接海域，外國船舶仍可能享有無害通過權。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-fae3dd47dd28e45b8d39"
+        ],
+        "content_revision": "cna-fae3dd47dd28e45b8d39"
+      },
+      {
+        "event_id": "cna-0b7f6eb520468327482b",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612200003.aspx",
+        "event_date": "2026-12-20",
+        "updated_at": "2026-12-20",
+        "published_at": "2026-12-19T19:08:42.000Z",
+        "title": "塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使",
+        "rss_lead": "（中央社華盛頓19日綜合外電報導）美國官員及一名知悉調查內情的盟國情報官員透露，美國情報體系評估認為，俄羅斯軍事情報局（G.R.U.）是塞爾維亞一座炸藥工廠發生劇烈爆炸的幕後主使者。",
+        "summary": "塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-eaa5377966a20fb3361c",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612200003.aspx",
+            "published_at": "2026-12-20",
+            "excerpt": "塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使\n（中央社華盛頓19日綜合外電報導）美國官員及一名知悉調查內情的盟國情報官員透露，美國情報體系評估認為，俄羅斯軍事情報局（G.R.U.）是塞爾維亞一座炸藥工廠發生劇烈爆炸的幕後主使者。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "情報",
+            "kind": "專業用語",
+            "answer_domain": "international",
+            "clue_options": [
+              {
+                "clue": "經蒐集、分析供安全決策使用的資訊，分享範圍取決於合作與信任。（2字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 86,
+            "difficulty": "medium",
+            "clue": "經蒐集、分析供安全決策使用的資訊，分享範圍取決於合作與信任。（2字）"
+          }
+        ],
+        "aliases": [
+          "cna-0b7f6eb520468327482b"
+        ],
+        "content_revision": "cna-0b7f6eb520468327482b"
+      },
+      {
+        "event_id": "cna-4f0458081475137a23ee",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612200004.aspx",
+        "event_date": "2026-12-20",
+        "updated_at": "2026-12-20",
+        "published_at": "2026-12-19T19:57:45.000Z",
+        "title": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
+        "rss_lead": "（中央社華盛頓19日綜合外電報導）「紐約時報」報導，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分目前由航空交通管制員執行的工作。FAA今天駁斥這項報導。",
+        "summary": "紐時稱AI擬接手部分航管工作　美FAA駁斥",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-6f3ef236acb6db5af8f3",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612200004.aspx",
+            "published_at": "2026-12-20",
+            "excerpt": "紐時稱AI擬接手部分航管工作　美FAA駁斥\n（中央社華盛頓19日綜合外電報導）「紐約時報」報導，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分目前由航空交通管制員執行的工作。FAA今天駁斥這項報導。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [
+          {
+            "word": "人工智慧",
+            "kind": "科技用語",
+            "clue_options": [
+              {
+                "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）",
+                "clue_style": "magazine-v1",
+                "clue_kind": "meaning",
+                "clue_profile": "experienced-adults-v1",
+                "difficulty": "medium"
+              }
+            ],
+            "answer_score": 92,
+            "difficulty": "medium",
+            "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）"
+          }
+        ],
+        "aliases": [
+          "cna-4f0458081475137a23ee"
+        ],
+        "content_revision": "cna-4f0458081475137a23ee"
+      },
+      {
+        "event_id": "cna-4ebc1c9252ff74bc6f76",
+        "dedup_key": "https://www.cna.com.tw/news/aopl/202612200005.aspx",
+        "event_date": "2026-12-20",
+        "updated_at": "2026-12-20",
+        "published_at": "2026-12-19T20:33:47.000Z",
+        "title": "古巴總統：不願與美交戰　侵略者將面臨人間煉獄",
+        "rss_lead": "（中央社哈瓦那19日綜合外電報導）古巴總統狄亞士－卡奈（Miguel Diaz-Canel）今天表示，他不希望與美國發生任何軍事衝突，但警告，任何人若攻擊古巴，都將面臨「人間煉獄」。",
+        "summary": "古巴總統：不願與美交戰　侵略者將面臨人間煉獄",
+        "categories": [
+          "國際"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-0850ab5c1eea2dca6a98",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aopl/202612200005.aspx",
+            "published_at": "2026-12-20",
+            "excerpt": "古巴總統：不願與美交戰　侵略者將面臨人間煉獄\n（中央社哈瓦那19日綜合外電報導）古巴總統狄亞士－卡奈（Miguel Diaz-Canel）今天表示，他不希望與美國發生任何軍事衝突，但警告，任何人若攻擊古巴，都將面臨「人間煉獄」。",
+            "section": "國際"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-4ebc1c9252ff74bc6f76"
+        ],
+        "content_revision": "cna-4ebc1c9252ff74bc6f76"
       },
       {
         "event_id": "cna-feabbb03569a74c99882",
@@ -53327,9 +53844,94 @@
           "cna-6a60449aad45893d4d94"
         ],
         "content_revision": "cna-6a60449aad45893d4d94"
+      },
+      {
+        "event_id": "cna-7351b41dbb173da18aef",
+        "dedup_key": "https://www.cna.com.tw/news/aspt/202612190172.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:26:07.000Z",
+        "title": "城市盃青少棒賽開打  李宏軒開轟助雲林東和勝場開張",
+        "rss_lead": "（中央社記者謝靜雯台北19日電）2026年台北城市盃青少棒賽今天開打，雲林東和國中首戰不敵北市長安國中，第2戰與屏東恆春國中交手，靠著隊長李宏軒2分砲帶起攻勢，以6比0勝場開張。",
+        "summary": "城市盃青少棒賽開打  李宏軒開轟助雲林東和勝場開張",
+        "categories": [
+          "體育"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-8e9592f38d45ba17edd4",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aspt/202612190172.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "城市盃青少棒賽開打  李宏軒開轟助雲林東和勝場開張\n（中央社記者謝靜雯台北19日電）2026年台北城市盃青少棒賽今天開打，雲林東和國中首戰不敵北市長安國中，第2戰與屏東恆春國中交手，靠著隊長李宏軒2分砲帶起攻勢，以6比0勝場開張。",
+            "section": "體育"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-7351b41dbb173da18aef"
+        ],
+        "content_revision": "cna-7351b41dbb173da18aef"
+      },
+      {
+        "event_id": "cna-ce46f4027552374776de",
+        "dedup_key": "https://www.cna.com.tw/news/aspt/202612190173.aspx",
+        "event_date": "2026-12-19",
+        "updated_at": "2026-12-19",
+        "published_at": "2026-12-19T13:35:11.000Z",
+        "title": "PLG勇士擊敗領航猿  開季6連勝平隊史紀錄",
+        "rss_lead": "（中央社記者陳容琛台北19日電）台灣職籃P.LEAGUE+ 台北富邦勇士今天靠著台裔球星車侑城攻下17分，搭配洋將克羅馬挹注20分，終場以86比78擊敗桃園璞園領航猿，勇奪開季6連勝追平隊史紀錄。",
+        "summary": "PLG勇士擊敗領航猿  開季6連勝平隊史紀錄",
+        "categories": [
+          "體育"
+        ],
+        "fact_status": "reported",
+        "content_type": "news",
+        "event_score": 80,
+        "anchor_event": false,
+        "sources": [
+          {
+            "source_id": "rss-81389249aa355752e1ac",
+            "publisher": "中央通訊社",
+            "kind": "newswire",
+            "url": "https://www.cna.com.tw/news/aspt/202612190173.aspx",
+            "published_at": "2026-12-19",
+            "excerpt": "PLG勇士擊敗領航猿  開季6連勝平隊史紀錄\n（中央社記者陳容琛台北19日電）台灣職籃P.LEAGUE+ 台北富邦勇士今天靠著台裔球星車侑城攻下17分，搭配洋將克羅馬挹注20分，終場以86比78擊敗桃園璞園領航猿，勇奪開季6連勝追平隊史紀錄。",
+            "section": "體育"
+          }
+        ],
+        "keywords": [],
+        "aliases": [
+          "cna-ce46f4027552374776de"
+        ],
+        "content_revision": "cna-ce46f4027552374776de"
       }
     ],
     "candidates": [
+      {
+        "word": "氣象署",
+        "kind": "機關或組織",
+        "answer_score": 89,
+        "difficulty": "medium",
+        "clue": "據報導，某機關或組織發布大雨特報。（3字）",
+        "id": "cna-acc217731934166a6485::氣象署",
+        "event_id": "cna-acc217731934166a6485",
+        "event_revision": "cna-acc217731934166a6485",
+        "source_support": [
+          {
+            "source_id": "rss-9eb9e4f65e09892b2402",
+            "evidence": "氣象署發布大雨特報　範圍涵蓋北台灣8縣市\n（中央社台北19日電）中央氣象署發布大雨特報，鋒面通過及東北季風影響，今天晚間至明天上午北部地區與宜蘭（頭城）有局部大雨發生的機率。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "event",
+        "clue_profile": "experienced-adults-v1"
+      },
       {
         "word": "教育部",
         "kind": "機關或組織",
@@ -53419,25 +54021,6 @@
           {
             "source_id": "rss-565838ff3a6115eb7936",
             "evidence": "北海道地震規模7.2　日本呼籲未來1週警戒\n（中央社記者戴雅真東京19日專電）日本北海道東方外海18日晚間9時55分發生規模7.2地震，北海道別海町觀測到最大震度5強。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "event",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "氣象署",
-        "kind": "機關或組織",
-        "answer_score": 89,
-        "difficulty": "medium",
-        "clue": "據報導，某機關或組織發布海嘯消息嚴密監視。（3字）",
-        "id": "cna-21222e851e576aa0d9ba::氣象署",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "event_revision": "cna-21222e851e576aa0d9ba",
-        "source_support": [
-          {
-            "source_id": "rss-39730eb6d63713256f3a",
-            "evidence": "俄羅斯千島群島規模7.2地震　氣象署發布海嘯消息嚴密監視\n（中央社記者黃巧雯台北18日電）交通部中央氣象署今晚9時6分發布海嘯消息，俄羅斯千島群島發生規模7.2地震，太平洋海嘯警報中心研判可能在太平洋地區引發海嘯威脅，氣象署將嚴密監視海嘯的後續影響。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -54167,6 +54750,183 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
+        "word": "人工智慧",
+        "kind": "科技用語",
+        "answer_score": 92,
+        "difficulty": "medium",
+        "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）",
+        "id": "cna-4f0458081475137a23ee::人工智慧",
+        "event_id": "cna-4f0458081475137a23ee",
+        "event_revision": "cna-4f0458081475137a23ee",
+        "source_support": [
+          {
+            "source_id": "rss-6f3ef236acb6db5af8f3",
+            "evidence": "紐時稱AI擬接手部分航管工作　美FAA駁斥\n（中央社華盛頓19日綜合外電報導）「紐約時報」報導，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分目前由航空交通管制員執行的工作。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "情報",
+        "kind": "專業用語",
+        "answer_domain": "international",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "經蒐集、分析供安全決策使用的資訊，分享範圍取決於合作與信任。（2字）",
+        "id": "cna-0b7f6eb520468327482b::情報",
+        "event_id": "cna-0b7f6eb520468327482b",
+        "event_revision": "cna-0b7f6eb520468327482b",
+        "source_support": [
+          {
+            "source_id": "rss-eaa5377966a20fb3361c",
+            "evidence": "塞爾維亞炸藥工廠大爆炸　紐時：美情報指俄軍情局主使\n（中央社華盛頓19日綜合外電報導）美國官員及一名知悉調查內情的盟國情報官員透露，美國情報體系評估認為，俄羅斯軍事情報局（G.R.U.）是塞爾維亞一座炸藥工廠發生劇烈爆炸的幕後主使者。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "無人機",
+        "kind": "科技用語",
+        "answer_score": 89,
+        "difficulty": "medium",
+        "clue": "可遙控或自主飛行的載具，軍事偵察與民用巡檢皆有應用。（3字）",
+        "id": "cna-fae3dd47dd28e45b8d39::無人機",
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "event_revision": "cna-fae3dd47dd28e45b8d39",
+        "source_support": [
+          {
+            "source_id": "rss-f774c371c11d493c34eb",
+            "evidence": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱\n（中央社布加勒斯特19日綜合外電報導）羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "領海",
+        "kind": "專業用語",
+        "answer_domain": "international",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "沿海國依法享有主權的鄰接海域，外國船舶仍可能享有無害通過權。（2字）",
+        "id": "cna-fae3dd47dd28e45b8d39::領海",
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "event_revision": "cna-fae3dd47dd28e45b8d39",
+        "source_support": [
+          {
+            "source_id": "rss-f774c371c11d493c34eb",
+            "evidence": "黑海3商船遭無人機攻擊　羅馬尼亞總統控俄羅斯幕後操縱\n（中央社布加勒斯特19日綜合外電報導）羅馬尼亞總統達恩今天表示，3艘商船昨天在黑海羅馬尼亞領海內或附近遭無人機攻擊，俄羅斯「無疑」是幕後黑手。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "季風",
+        "kind": "專業用語",
+        "answer_domain": "environment",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）",
+        "id": "cna-acc217731934166a6485::季風",
+        "event_id": "cna-acc217731934166a6485",
+        "event_revision": "cna-acc217731934166a6485",
+        "source_support": [
+          {
+            "source_id": "rss-9eb9e4f65e09892b2402",
+            "evidence": "氣象署發布大雨特報　範圍涵蓋北台灣8縣市\n（中央社台北19日電）中央氣象署發布大雨特報，鋒面通過及東北季風影響，今天晚間至明天上午北部地區與宜蘭（頭城）有局部大雨發生的機率。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "風險",
+        "kind": "專業用語",
+        "answer_domain": "economy",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "結果存在不確定性且可能帶來損失，決策時須衡量機率與影響。（2字）",
+        "id": "cna-d26e7a6a4c864b1d7464::風險",
+        "event_id": "cna-d26e7a6a4c864b1d7464",
+        "event_revision": "cna-d26e7a6a4c864b1d7464",
+        "source_support": [
+          {
+            "source_id": "rss-1e8d638659107361fee2",
+            "evidence": "中國倡議成立　世界人工智慧合作組織投入運作\n（中央社台北19日電）中國外交部長王毅今天在上海出席世界人工智慧合作組織（WAICO）理事會全體會議，宣布世界人工智慧合作組織正式投入運作，並呼籲成員國打造開放的AI發展環境、共建開源生態，加強技術監測與風險預警，「避免無節制的發展和競爭」。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "聯合國",
+        "kind": "機關或組織",
+        "answer_score": 89,
+        "difficulty": "medium",
+        "clue": "以憲章為基礎、透過會員國合作處理和平安全與發展議題的國際組織。（3字）",
+        "id": "cna-876dd43a9843ffd979e5::聯合國",
+        "event_id": "cna-876dd43a9843ffd979e5",
+        "event_revision": "cna-876dd43a9843ffd979e5",
+        "source_support": [
+          {
+            "source_id": "rss-54b63d10f70ce6860a22",
+            "evidence": "聯合國難民署：今年逾9萬名蘇丹難民逃往查德\n（中央社加彭自由市18日綜合外電報導）聯合國難民署（UNHCR）今天表示，今年已有超過9萬人逃離戰火蹂躪的蘇丹，前往鄰國查德。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "難民",
+        "kind": "專業用語",
+        "answer_domain": "international",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "因迫害等原因離開本國、無法或不願接受本國保護的人。（2字）",
+        "id": "cna-876dd43a9843ffd979e5::難民",
+        "event_id": "cna-876dd43a9843ffd979e5",
+        "event_revision": "cna-876dd43a9843ffd979e5",
+        "source_support": [
+          {
+            "source_id": "rss-54b63d10f70ce6860a22",
+            "evidence": "聯合國難民署：今年逾9萬名蘇丹難民逃往查德\n（中央社加彭自由市18日綜合外電報導）聯合國難民署（UNHCR）今天表示，今年已有超過9萬人逃離戰火蹂躪的蘇丹，前往鄰國查德。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
+        "word": "選舉",
+        "kind": "專業用語",
+        "answer_domain": "politics",
+        "answer_score": 86,
+        "difficulty": "medium",
+        "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）",
+        "id": "cna-fa50e9d46e8e9c3464e0::選舉",
+        "event_id": "cna-fa50e9d46e8e9c3464e0",
+        "event_revision": "cna-fa50e9d46e8e9c3464e0",
+        "source_support": [
+          {
+            "source_id": "rss-2bbfb6bb1b742103fa8a",
+            "evidence": "連任民眾黨主席　黃國昌：吹響迎向2028集結號角\n（中央社記者王承中台北19日電）民眾黨今天舉行第3屆黨主席選舉投票，現任黨主席黃國昌勝出。"
+          }
+        ],
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1"
+      },
+      {
         "word": "國防",
         "kind": "專業用語",
         "answer_domain": "politics",
@@ -54219,25 +54979,6 @@
           {
             "source_id": "rss-d68b16c968f0360b95d8",
             "evidence": "紐時：黃仁勳曾施壓拜登政府　要求放寬晶片出口管制\n（中央社華盛頓19日綜合外電報導）「紐約時報」引述知情人士報導，美國前總統拜登執政時期，輝達執行長黃仁勳就已強烈反對實施晶片出口管制，並在與華府官員討論相關國安疑慮時，展現相當強硬的態度。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "人工智慧",
-        "kind": "科技用語",
-        "answer_score": 92,
-        "difficulty": "medium",
-        "clue": "讓系統從資料學習並執行辨識、預測或生成工作的技術領域。（4字）",
-        "id": "cna-bfd0af7f8e0b38d60625::人工智慧",
-        "event_id": "cna-bfd0af7f8e0b38d60625",
-        "event_revision": "cna-bfd0af7f8e0b38d60625",
-        "source_support": [
-          {
-            "source_id": "rss-6555aa9c48d189529568",
-            "evidence": "AI衝擊年輕世代就業市場　全球初階白領職缺縮減\n（中央社班加羅爾/倫敦/巴黎19日綜合外電報導）人工智慧（AI）快速發展，正改變全球就業市場，其中印度資訊科技業首當其衝，年輕世代就業機會受到影響，初階白領職缺縮減。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -54323,25 +55064,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "聯合國",
-        "kind": "機關或組織",
-        "answer_score": 89,
-        "difficulty": "medium",
-        "clue": "以憲章為基礎、透過會員國合作處理和平安全與發展議題的國際組織。（3字）",
-        "id": "cna-0fbd381d0ed598e49ac1::聯合國",
-        "event_id": "cna-0fbd381d0ed598e49ac1",
-        "event_revision": "cna-0fbd381d0ed598e49ac1",
-        "source_support": [
-          {
-            "source_id": "rss-8382f646cf62124f223c",
-            "evidence": "聯合國新任秘書長難產　可能推出看守人選\n（中央社紐約聯合國總部18日綜合外電報導）一位資深外交官今天表示，聯合國安全理事會（UN Security Council）成員國未能就新任聯合國秘書長人選達成共識，但決定尋求挑選一名看守秘書長來負責組織運作。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "營收",
         "kind": "財經用語",
         "answer_score": 86,
@@ -54352,8 +55074,8 @@
         "event_revision": "cna-ca07f65f8d686380663e",
         "source_support": [
           {
-            "source_id": "rss-b447732fbe98373e0562",
-            "evidence": "公醫賺錢難分紅  陳志鴻：賴總統指示檢討鬆綁績效獎金\n（中央社記者沈佩瑤台北19日電）北榮院長陳威明今天指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人陳志鴻補充，總統賴清德已指示將檢討公立醫院績效獎金辦法，研議鬆綁。"
+            "source_id": "rss-10d37850a1e2dfb43be2",
+            "evidence": "公醫賺錢難分紅　陳志鴻：賴總統指示檢討鬆綁績效獎金\n（中央社記者沈佩瑤台北19日電）北榮院長陳威明今天指出，北榮營收創新高，更有力量落實「不同工不同酬」；總統府健康台灣推動委員會副召集人陳志鴻補充，總統賴清德已指示將檢討公立醫院績效獎金辦法，研議鬆綁。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -54616,25 +55338,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "無人機",
-        "kind": "科技用語",
-        "answer_score": 89,
-        "difficulty": "medium",
-        "clue": "可遙控或自主飛行的載具，軍事偵察與民用巡檢皆有應用。（3字）",
-        "id": "cna-805c656e49ff6878ebab::無人機",
-        "event_id": "cna-805c656e49ff6878ebab",
-        "event_revision": "cna-805c656e49ff6878ebab",
-        "source_support": [
-          {
-            "source_id": "rss-4e1266076b1f3570450c",
-            "evidence": "屏東無人機航空嘉年華登場　龍鳳造型升空吸睛\n（中央社記者黃郁菁屏東縣19日電）屏東縣無人機航空嘉年華今天登場，從智慧救災到水利巡檢，展現無人機跨域應用成果。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "救災",
         "kind": "生活用語",
         "answer_score": 86,
@@ -54711,26 +55414,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "風險",
-        "kind": "專業用語",
-        "answer_domain": "economy",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "結果存在不確定性且可能帶來損失，決策時須衡量機率與影響。（2字）",
-        "id": "cna-b4247b6431c5ef3bed04::風險",
-        "event_id": "cna-b4247b6431c5ef3bed04",
-        "event_revision": "cna-b4247b6431c5ef3bed04",
-        "source_support": [
-          {
-            "source_id": "rss-e2ebcee1439577cb1823",
-            "evidence": "蕭副總統談國安挑戰　政府每天面臨逾200萬次資安攻擊\n（中央社記者葉素萍台北19日電）副總統蕭美琴今天表示，國家安全不僅是軍事議題，也包括天然災害防救及資通安全等挑戰，目前政府每天面臨超過200萬次資安攻擊，企業、醫療及金融機構也面臨風險。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "預算",
         "kind": "專業用語",
         "answer_domain": "economy",
@@ -54758,26 +55441,6 @@
         "difficulty": "medium",
         "clue": "透過交涉、協商及代表制度處理對外關係，是武力以外的國家行動。（2字）",
         "id": "cna-3c7c301f7307036a47d0::外交",
-        "event_id": "cna-3c7c301f7307036a47d0",
-        "event_revision": "cna-3c7c301f7307036a47d0",
-        "source_support": [
-          {
-            "source_id": "rss-127aa71226f1f585780c",
-            "evidence": "美政府准遣返無綠卡索馬利亞難民　恐影響逾4440人\n（中央社華盛頓18日綜合外電報導）美國國務院今天表示，住在美國但未取得永久居留權（俗稱綠卡）的索馬利亞難民可能遭到遣返，因為他們「對外交政策造成嚴重不利後果」。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "難民",
-        "kind": "專業用語",
-        "answer_domain": "international",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "因迫害等原因離開本國、無法或不願接受本國保護的人。（2字）",
-        "id": "cna-3c7c301f7307036a47d0::難民",
         "event_id": "cna-3c7c301f7307036a47d0",
         "event_revision": "cna-3c7c301f7307036a47d0",
         "source_support": [
@@ -55395,26 +56058,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "情報",
-        "kind": "專業用語",
-        "answer_domain": "international",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "經蒐集、分析供安全決策使用的資訊，分享範圍取決於合作與信任。（2字）",
-        "id": "cna-0c3a724db615f8a12676::情報",
-        "event_id": "cna-0c3a724db615f8a12676",
-        "event_revision": "cna-0c3a724db615f8a12676",
-        "source_support": [
-          {
-            "source_id": "rss-565838ff3a6115eb7936",
-            "evidence": "日本氣象廳與防災廳19日凌晨發布「北海道、三陸外海後續地震注意情報」，呼籲北海道、東北及關東地區共7道縣、182個市町村，未來1週留意可能發生更大規模地震。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "峰會",
         "kind": "專業用語",
         "answer_domain": "international",
@@ -55448,26 +56091,6 @@
           {
             "source_id": "rss-8572a968a44f6f3312bc",
             "evidence": "徵信社3人認助中共跟監八炯、閩南狼　2027年1月宣判\n（中央社記者曹亞沿新北18日電）國華徵信社經理王秉宏配合中共跨國鎮壓，派員跟監、蒐集網紅八炯及閩南狼個人資料，王秉宏與2名徵信社外務員遭起訴。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
-        "word": "選舉",
-        "kind": "專業用語",
-        "answer_domain": "politics",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "由選民投票產生公職代表的制度，結果仍須接受法定程序及監督。（2字）",
-        "id": "cna-4eaeaf0c3f5dde28533f::選舉",
-        "event_id": "cna-4eaeaf0c3f5dde28533f",
-        "event_revision": "cna-4eaeaf0c3f5dde28533f",
-        "source_support": [
-          {
-            "source_id": "rss-c571fe880bfa433785a2",
-            "evidence": "甫完成6連霸　苗縣議員楊恭林涉賄選遭羈押\n（中央社記者郭宣彣苗栗縣18日電）苗栗縣無黨籍議員楊恭林今年九合一選舉甫完成「6連霸」，但因涉及賄選案遭檢方認定罪嫌重大，且有逃亡、勾串共犯及證人之虞，向法院聲請羈押禁見獲准。"
           }
         ],
         "clue_style": "magazine-v1",
@@ -56833,26 +57456,6 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "季風",
-        "kind": "專業用語",
-        "answer_domain": "environment",
-        "answer_score": 86,
-        "difficulty": "medium",
-        "clue": "大範圍盛行風向隨季節轉變，牽動區域乾濕與冷暖變化的氣候現象。（2字）",
-        "id": "cna-0fdd96c6f7ae7a9f8dfa::季風",
-        "event_id": "cna-0fdd96c6f7ae7a9f8dfa",
-        "event_revision": "cna-0fdd96c6f7ae7a9f8dfa",
-        "source_support": [
-          {
-            "source_id": "rss-667b59142aa51233e905",
-            "evidence": "東北季風影響　北北基大雨特報\n（中央社記者張雄風台北17日電）中央氣象署今天發布大雨特報，東北季風影響，今晚至明晨基隆北海岸及台北山區有局部大雨發生，山區注意坍方及落石。"
-          }
-        ],
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
-      },
-      {
         "word": "勞資爭議",
         "kind": "專業用語",
         "answer_domain": "society",
@@ -57721,24 +58324,235 @@
         "clue_profile": "experienced-adults-v1"
       },
       {
-        "word": "日新月異",
-        "kind": "專業用語",
-        "answer_domain": "culture",
-        "answer_score": 92,
+        "id": "knowledge:氣候變遷",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "氣候變遷",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
         "difficulty": "medium",
-        "clue": "形容發展或進步極為快速，每隔極短時間就呈現全新面貌。（4字）",
-        "id": "cna-cfaab4153886a6fcd1a5::日新月異",
-        "event_id": "cna-cfaab4153886a6fcd1a5",
-        "event_revision": "cna-cfaab4153886a6fcd1a5",
-        "source_support": [
-          {
-            "source_id": "rss-524e97d568f420c0869e",
-            "evidence": "AI模型日新月異　比爾蓋茲警告未來1年恐週週有網攻\n（中央社舊金山13日綜合外電報導）微軟（Microsoft）創辦人之一比爾．蓋茲（Bill Gates）11日警告，隨著人工智慧（AI）模型日益複雜精密，在駭客利用下，未來1年恐怕每週都有網路攻擊事件。"
-          }
-        ],
+        "answer_score": 84,
+        "clue": "長期氣候統計特徵的改變，當代暖化主要受到人為溫室氣體增加影響。（4字）",
         "clue_style": "magazine-v1",
         "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1"
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "長期氣候統計特徵的改變，當代暖化主要受到人為溫室氣體增加影響。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "氣",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "氣候變遷",
+              "character": "氣"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:印象派",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "印象派",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "culture",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "重視光線與瞬間視覺感受的繪畫流派，作品常採戶外取景與可見筆觸。（3字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "重視光線與瞬間視覺感受的繪畫流派，作品常採戶外取景與可見筆觸。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "象",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "印象派",
+              "character": "象"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:廢氣",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "廢氣",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "製程或燃燒後排出的氣體，污染防制常須兼顧濃度、排放量及設備效能。（2字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "製程或燃燒後排出的氣體，污染防制常須兼顧濃度、排放量及設備效能。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "氣",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "廢氣",
+              "character": "氣"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:景氣燈號",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "景氣燈號",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "economy",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "綜合多項經濟指標後以顏色呈現冷熱狀態，供判斷循環位置的參考訊號。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "綜合多項經濟指標後以顏色呈現冷熱狀態，供判斷循環位置的參考訊號。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "氣",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "景氣燈號",
+              "character": "氣"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:溫室氣體",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "溫室氣體",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "大氣中能吸收並重新輻射紅外線、過量累積會加劇地表暖化的二氧化碳與甲烷等成分。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "大氣中能吸收並重新輻射紅外線、過量累積會加劇地表暖化的二氧化碳與甲烷等成分。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "氣",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "溫室氣體",
+              "character": "氣"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:極端氣候",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "極端氣候",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "破紀錄高溫、乾旱或短延時強降雨發生頻率與強度顯著偏離歷史常態的天氣現象。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "破紀錄高溫、乾旱或短延時強降雨發生頻率與強度顯著偏離歷史常態的天氣現象。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "氣",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "極端氣候",
+              "character": "氣"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:空氣品質",
+        "event_id": "cna-acc217731934166a6485",
+        "word": "空氣品質",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "environment",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "衡量大氣中懸浮微粒與臭氧等污染物濃度的指標，數值惡化時敏感族群應減少外出。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "衡量大氣中懸浮微粒與臭氧等污染物濃度的指標，數值惡化時敏感族群應減少外出。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "氣象署",
+          "shared_character": "氣",
+          "path": [
+            {
+              "from": "氣象署",
+              "to": "空氣品質",
+              "character": "氣"
+            }
+          ],
+          "source_id": "rss-9eb9e4f65e09892b2402"
+        },
+        "source_support": []
       },
       {
         "id": "knowledge:維和部隊",
@@ -58137,237 +58951,6 @@
         "source_support": []
       },
       {
-        "id": "knowledge:氣候變遷",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "氣候變遷",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "長期氣候統計特徵的改變，當代暖化主要受到人為溫室氣體增加影響。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "長期氣候統計特徵的改變，當代暖化主要受到人為溫室氣體增加影響。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "氣",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "氣候變遷",
-              "character": "氣"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:印象派",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "印象派",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "culture",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "重視光線與瞬間視覺感受的繪畫流派，作品常採戶外取景與可見筆觸。（3字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "重視光線與瞬間視覺感受的繪畫流派，作品常採戶外取景與可見筆觸。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "象",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "印象派",
-              "character": "象"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:廢氣",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "廢氣",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "製程或燃燒後排出的氣體，污染防制常須兼顧濃度、排放量及設備效能。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "製程或燃燒後排出的氣體，污染防制常須兼顧濃度、排放量及設備效能。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "氣",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "廢氣",
-              "character": "氣"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:景氣燈號",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "景氣燈號",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "economy",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "綜合多項經濟指標後以顏色呈現冷熱狀態，供判斷循環位置的參考訊號。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "綜合多項經濟指標後以顏色呈現冷熱狀態，供判斷循環位置的參考訊號。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "氣",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "景氣燈號",
-              "character": "氣"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:溫室氣體",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "溫室氣體",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "大氣中能吸收並重新輻射紅外線、過量累積會加劇地表暖化的二氧化碳與甲烷等成分。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "大氣中能吸收並重新輻射紅外線、過量累積會加劇地表暖化的二氧化碳與甲烷等成分。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "氣",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "溫室氣體",
-              "character": "氣"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:極端氣候",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "極端氣候",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "破紀錄高溫、乾旱或短延時強降雨發生頻率與強度顯著偏離歷史常態的天氣現象。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "破紀錄高溫、乾旱或短延時強降雨發生頻率與強度顯著偏離歷史常態的天氣現象。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "氣",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "極端氣候",
-              "character": "氣"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:空氣品質",
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "word": "空氣品質",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "environment",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "衡量大氣中懸浮微粒與臭氧等污染物濃度的指標，數值惡化時敏感族群應減少外出。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "衡量大氣中懸浮微粒與臭氧等污染物濃度的指標，數值惡化時敏感族群應減少外出。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "氣象署",
-          "shared_character": "氣",
-          "path": [
-            {
-              "from": "氣象署",
-              "to": "空氣品質",
-              "character": "氣"
-            }
-          ],
-          "source_id": "rss-39730eb6d63713256f3a"
-        },
-        "source_support": []
-      },
-      {
         "id": "knowledge:財政紀律",
         "event_id": "cna-313c6b20a399d3163e14",
         "word": "財政紀律",
@@ -58690,39 +59273,6 @@
             {
               "from": "海委會",
               "to": "雲海",
-              "character": "海"
-            }
-          ],
-          "source_id": "rss-94ed1627fccef00c1c59"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:領海",
-        "event_id": "cna-011dd736349003e1791b",
-        "word": "領海",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "international",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "沿海國依法享有主權的鄰接海域，外國船舶仍可能享有無害通過權。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "沿海國依法享有主權的鄰接海域，外國船舶仍可能享有無害通過權。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "海委會",
-          "shared_character": "海",
-          "path": [
-            {
-              "from": "海委會",
-              "to": "領海",
               "character": "海"
             }
           ],
@@ -59358,6 +59908,138 @@
         "source_support": []
       },
       {
+        "id": "knowledge:智慧醫療",
+        "event_id": "cna-4f0458081475137a23ee",
+        "word": "智慧醫療",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "technology",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "將感測、資料分析與遠距系統導入臨床輔助診斷及病房照護的應用模式。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "將感測、資料分析與遠距系統導入臨床輔助診斷及病房照護的應用模式。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "人工智慧",
+          "shared_character": "智",
+          "path": [
+            {
+              "from": "人工智慧",
+              "to": "智慧醫療",
+              "character": "智"
+            }
+          ],
+          "source_id": "rss-6f3ef236acb6db5af8f3"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:智慧製造",
+        "event_id": "cna-4f0458081475137a23ee",
+        "word": "智慧製造",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "technology",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "整合聯網感測、自動化產線與即時資料分析以彈性優化良率的工廠生產模式。（4字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "整合聯網感測、自動化產線與即時資料分析以彈性優化良率的工廠生產模式。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "人工智慧",
+          "shared_character": "智",
+          "path": [
+            {
+              "from": "人工智慧",
+              "to": "智慧製造",
+              "character": "智"
+            }
+          ],
+          "source_id": "rss-6f3ef236acb6db5af8f3"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:領空",
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "word": "領空",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "international",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "國家對領土及領海上方空間行使主權的範圍，與空防識別區不同。（2字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
+          "meaning": "國家對領土及領海上方空間行使主權的範圍，與空防識別區不同。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "領海",
+          "shared_character": "領",
+          "path": [
+            {
+              "from": "領海",
+              "to": "領空",
+              "character": "領"
+            }
+          ],
+          "source_id": "rss-f774c371c11d493c34eb"
+        },
+        "source_support": []
+      },
+      {
+        "id": "knowledge:避難所",
+        "event_id": "cna-876dd43a9843ffd979e5",
+        "word": "避難所",
+        "content_kind": "knowledge",
+        "kind": "延伸知識",
+        "answer_domain": "society",
+        "difficulty": "medium",
+        "answer_score": 84,
+        "clue": "災時供民眾暫時安置、維持基本生活及安全的指定場所。（3字）",
+        "clue_style": "magazine-v1",
+        "clue_kind": "meaning",
+        "clue_profile": "experienced-adults-v1",
+        "knowledge_source": {
+          "publisher": "時事填字樂詞義編輯庫",
+          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+          "meaning": "災時供民眾暫時安置、維持基本生活及安全的指定場所。"
+        },
+        "expansion": {
+          "method": "shared_character",
+          "seed_word": "難民",
+          "shared_character": "難",
+          "path": [
+            {
+              "from": "難民",
+              "to": "避難所",
+              "character": "難"
+            }
+          ],
+          "source_id": "rss-54b63d10f70ce6860a22"
+        },
+        "source_support": []
+      },
+      {
         "id": "knowledge:防波堤",
         "event_id": "cna-fd2f6de3468b7c082551",
         "word": "防波堤",
@@ -59519,72 +60201,6 @@
             }
           ],
           "source_id": "rss-d68b16c968f0360b95d8"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:智慧醫療",
-        "event_id": "cna-bfd0af7f8e0b38d60625",
-        "word": "智慧醫療",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "technology",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "將感測、資料分析與遠距系統導入臨床輔助診斷及病房照護的應用模式。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "將感測、資料分析與遠距系統導入臨床輔助診斷及病房照護的應用模式。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "人工智慧",
-          "shared_character": "智",
-          "path": [
-            {
-              "from": "人工智慧",
-              "to": "智慧醫療",
-              "character": "智"
-            }
-          ],
-          "source_id": "rss-6555aa9c48d189529568"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:智慧製造",
-        "event_id": "cna-bfd0af7f8e0b38d60625",
-        "word": "智慧製造",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "technology",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "整合聯網感測、自動化產線與即時資料分析以彈性優化良率的工廠生產模式。（4字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "整合聯網感測、自動化產線與即時資料分析以彈性優化良率的工廠生產模式。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "人工智慧",
-          "shared_character": "智",
-          "path": [
-            {
-              "from": "人工智慧",
-              "to": "智慧製造",
-              "character": "智"
-            }
-          ],
-          "source_id": "rss-6555aa9c48d189529568"
         },
         "source_support": []
       },
@@ -59782,7 +60398,7 @@
               "character": "收"
             }
           ],
-          "source_id": "rss-b447732fbe98373e0562"
+          "source_id": "rss-10d37850a1e2dfb43be2"
         },
         "source_support": []
       },
@@ -60278,39 +60894,6 @@
             }
           ],
           "source_id": "rss-e2ebcee1439577cb1823"
-        },
-        "source_support": []
-      },
-      {
-        "id": "knowledge:避難所",
-        "event_id": "cna-3c7c301f7307036a47d0",
-        "word": "避難所",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "society",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "災時供民眾暫時安置、維持基本生活及安全的指定場所。（3字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-          "meaning": "災時供民眾暫時安置、維持基本生活及安全的指定場所。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "難民",
-          "shared_character": "難",
-          "path": [
-            {
-              "from": "難民",
-              "to": "避難所",
-              "character": "難"
-            }
-          ],
-          "source_id": "rss-127aa71226f1f585780c"
         },
         "source_support": []
       },
@@ -61962,44 +62545,6 @@
         "source_support": []
       },
       {
-        "id": "knowledge:領空",
-        "event_id": "cna-011dd736349003e1791b",
-        "word": "領空",
-        "content_kind": "knowledge",
-        "kind": "延伸知識",
-        "answer_domain": "international",
-        "difficulty": "medium",
-        "answer_score": 84,
-        "clue": "國家對領土及領海上方空間行使主權的範圍，與空防識別區不同。（2字）",
-        "clue_style": "magazine-v1",
-        "clue_kind": "meaning",
-        "clue_profile": "experienced-adults-v1",
-        "knowledge_source": {
-          "publisher": "時事填字樂詞義編輯庫",
-          "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/experienced-definitions.mjs",
-          "meaning": "國家對領土及領海上方空間行使主權的範圍，與空防識別區不同。"
-        },
-        "expansion": {
-          "method": "shared_character",
-          "seed_word": "海委會",
-          "shared_character": "海",
-          "path": [
-            {
-              "from": "海委會",
-              "to": "領海",
-              "character": "海"
-            },
-            {
-              "from": "領海",
-              "to": "領空",
-              "character": "領"
-            }
-          ],
-          "source_id": "rss-94ed1627fccef00c1c59"
-        },
-        "source_support": []
-      },
-      {
         "id": "knowledge:梅花",
         "event_id": "cna-78e2e91a95912c450e20",
         "word": "梅花",
@@ -62185,7 +62730,7 @@
               "character": "公"
             }
           ],
-          "source_id": "rss-b447732fbe98373e0562"
+          "source_id": "rss-10d37850a1e2dfb43be2"
         },
         "source_support": []
       },
@@ -62589,7 +63134,7 @@
       },
       {
         "id": "knowledge:世界排名",
-        "event_id": "cna-c49f91042795d3242fe6",
+        "event_id": "cna-a3c7a7dd9bb4f3dd6b06",
         "word": "世界排名",
         "content_kind": "knowledge",
         "kind": "延伸知識",
@@ -62608,14 +63153,14 @@
         "expansion": {
           "method": "topic",
           "rule_id": "sports",
-          "seed_word": "奪冠",
-          "source_id": "rss-73384b3eb685186622f7"
+          "seed_word": "棒球",
+          "source_id": "rss-d66077dcae4f38b793b9"
         },
         "source_support": []
       },
       {
         "id": "knowledge:主場優勢",
-        "event_id": "cna-c49f91042795d3242fe6",
+        "event_id": "cna-a3c7a7dd9bb4f3dd6b06",
         "word": "主場優勢",
         "content_kind": "knowledge",
         "kind": "延伸知識",
@@ -62634,8 +63179,8 @@
         "expansion": {
           "method": "topic",
           "rule_id": "sports",
-          "seed_word": "奪冠",
-          "source_id": "rss-73384b3eb685186622f7"
+          "seed_word": "棒球",
+          "source_id": "rss-d66077dcae4f38b793b9"
         },
         "source_support": []
       }
@@ -62721,6 +63266,72 @@
       "clue_style": "magazine-v1",
       "clue_kind": "meaning",
       "clue_profile": "experienced-adults-v1"
+    },
+    {
+      "id": "idiom:萬象更新",
+      "event_id": "idiom:萬象更新",
+      "word": "萬象更新",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "季節交替或新局展開時，一切事物呈現嶄新氣象。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "季節交替或新局展開時，一切事物呈現嶄新氣象。"
+      },
+      "related_news": {
+        "event_id": "cna-acc217731934166a6485",
+        "method": "shared_character",
+        "seed_word": "氣象署",
+        "shared_character": "象",
+        "path": [
+          {
+            "from": "氣象署",
+            "to": "萬象更新",
+            "character": "象"
+          }
+        ],
+        "source_id": "rss-9eb9e4f65e09892b2402"
+      }
+    },
+    {
+      "id": "idiom:心平氣和",
+      "event_id": "idiom:心平氣和",
+      "word": "心平氣和",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "心情平靜、態度溫和，不急躁也不動怒。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "心情平靜、態度溫和，不急躁也不動怒。"
+      },
+      "related_news": {
+        "event_id": "cna-acc217731934166a6485",
+        "method": "shared_character",
+        "seed_word": "氣象署",
+        "shared_character": "氣",
+        "path": [
+          {
+            "from": "氣象署",
+            "to": "心平氣和",
+            "character": "氣"
+          }
+        ],
+        "source_id": "rss-9eb9e4f65e09892b2402"
+      }
     },
     {
       "id": "idiom:按部就班",
@@ -62822,6 +63433,39 @@
       }
     },
     {
+      "id": "idiom:日新月異",
+      "event_id": "idiom:日新月異",
+      "word": "日新月異",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "形容發展或進步極為快速，每隔極短時間就呈現全新面貌。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "形容發展或進步極為快速，每隔極短時間就呈現全新面貌。"
+      },
+      "related_news": {
+        "event_id": "cna-0c3a724db615f8a12676",
+        "method": "shared_character",
+        "seed_word": "日本",
+        "shared_character": "日",
+        "path": [
+          {
+            "from": "日本",
+            "to": "日新月異",
+            "character": "日"
+          }
+        ],
+        "source_id": "rss-565838ff3a6115eb7936"
+      }
+    },
+    {
       "id": "idiom:蒸蒸日上",
       "event_id": "idiom:蒸蒸日上",
       "word": "蒸蒸日上",
@@ -62852,72 +63496,6 @@
           }
         ],
         "source_id": "rss-565838ff3a6115eb7936"
-      }
-    },
-    {
-      "id": "idiom:萬象更新",
-      "event_id": "idiom:萬象更新",
-      "word": "萬象更新",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "季節交替或新局展開時，一切事物呈現嶄新氣象。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "季節交替或新局展開時，一切事物呈現嶄新氣象。"
-      },
-      "related_news": {
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "method": "shared_character",
-        "seed_word": "氣象署",
-        "shared_character": "象",
-        "path": [
-          {
-            "from": "氣象署",
-            "to": "萬象更新",
-            "character": "象"
-          }
-        ],
-        "source_id": "rss-39730eb6d63713256f3a"
-      }
-    },
-    {
-      "id": "idiom:心平氣和",
-      "event_id": "idiom:心平氣和",
-      "word": "心平氣和",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "心情平靜、態度溫和，不急躁也不動怒。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "心情平靜、態度溫和，不急躁也不動怒。"
-      },
-      "related_news": {
-        "event_id": "cna-21222e851e576aa0d9ba",
-        "method": "shared_character",
-        "seed_word": "氣象署",
-        "shared_character": "氣",
-        "path": [
-          {
-            "from": "氣象署",
-            "to": "心平氣和",
-            "character": "氣"
-          }
-        ],
-        "source_id": "rss-39730eb6d63713256f3a"
       }
     },
     {
@@ -63878,6 +64456,336 @@
       }
     },
     {
+      "id": "idiom:平易近人",
+      "event_id": "idiom:平易近人",
+      "word": "平易近人",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "態度謙和親切、不擺架子，或指文字淺白容易理解。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "態度謙和親切、不擺架子，或指文字淺白容易理解。"
+      },
+      "related_news": {
+        "event_id": "cna-4f0458081475137a23ee",
+        "method": "shared_character",
+        "seed_word": "人工智慧",
+        "shared_character": "人",
+        "path": [
+          {
+            "from": "人工智慧",
+            "to": "平易近人",
+            "character": "人"
+          }
+        ],
+        "source_id": "rss-6f3ef236acb6db5af8f3"
+      }
+    },
+    {
+      "id": "idiom:竹報平安",
+      "event_id": "idiom:竹報平安",
+      "word": "竹報平安",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "傳統書信與吉祥圖案中，借植物意象傳達家人無恙的祝頌語。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "傳統書信與吉祥圖案中，借植物意象傳達家人無恙的祝頌語。"
+      },
+      "related_news": {
+        "event_id": "cna-0b7f6eb520468327482b",
+        "method": "shared_character",
+        "seed_word": "情報",
+        "shared_character": "報",
+        "path": [
+          {
+            "from": "情報",
+            "to": "竹報平安",
+            "character": "報"
+          }
+        ],
+        "source_id": "rss-eaa5377966a20fb3361c"
+      }
+    },
+    {
+      "id": "idiom:當機立斷",
+      "event_id": "idiom:當機立斷",
+      "word": "當機立斷",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "面臨關鍵時刻能立刻做出明確決定，毫不猶豫拖延。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "面臨關鍵時刻能立刻做出明確決定，毫不猶豫拖延。"
+      },
+      "related_news": {
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "method": "shared_character",
+        "seed_word": "無人機",
+        "shared_character": "機",
+        "path": [
+          {
+            "from": "無人機",
+            "to": "當機立斷",
+            "character": "機"
+          }
+        ],
+        "source_id": "rss-f774c371c11d493c34eb"
+      }
+    },
+    {
+      "id": "idiom:有備無患",
+      "event_id": "idiom:有備無患",
+      "word": "有備無患",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "事先做好妥善準備，遇到突發狀況便能免於禍害。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "事先做好妥善準備，遇到突發狀況便能免於禍害。"
+      },
+      "related_news": {
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "method": "shared_character",
+        "seed_word": "無人機",
+        "shared_character": "無",
+        "path": [
+          {
+            "from": "無人機",
+            "to": "有備無患",
+            "character": "無"
+          }
+        ],
+        "source_id": "rss-f774c371c11d493c34eb"
+      }
+    },
+    {
+      "id": "idiom:洞燭機先",
+      "event_id": "idiom:洞燭機先",
+      "word": "洞燭機先",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "在事態尚未明朗前，便能預先看透關鍵動向。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "在事態尚未明朗前，便能預先看透關鍵動向。"
+      },
+      "related_news": {
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "method": "shared_character",
+        "seed_word": "無人機",
+        "shared_character": "機",
+        "path": [
+          {
+            "from": "無人機",
+            "to": "洞燭機先",
+            "character": "機"
+          }
+        ],
+        "source_id": "rss-f774c371c11d493c34eb"
+      }
+    },
+    {
+      "id": "idiom:生機盎然",
+      "event_id": "idiom:生機盎然",
+      "word": "生機盎然",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "充滿旺盛生命力與蓬勃發展的氣息。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "充滿旺盛生命力與蓬勃發展的氣息。"
+      },
+      "related_news": {
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "method": "shared_character",
+        "seed_word": "無人機",
+        "shared_character": "機",
+        "path": [
+          {
+            "from": "無人機",
+            "to": "生機盎然",
+            "character": "機"
+          }
+        ],
+        "source_id": "rss-f774c371c11d493c34eb"
+      }
+    },
+    {
+      "id": "idiom:隨機應變",
+      "event_id": "idiom:隨機應變",
+      "word": "隨機應變",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "隨著臨時出現的狀況靈活調整對策，不死守成規。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "隨著臨時出現的狀況靈活調整對策，不死守成規。"
+      },
+      "related_news": {
+        "event_id": "cna-fae3dd47dd28e45b8d39",
+        "method": "shared_character",
+        "seed_word": "無人機",
+        "shared_character": "機",
+        "path": [
+          {
+            "from": "無人機",
+            "to": "隨機應變",
+            "character": "機"
+          }
+        ],
+        "source_id": "rss-f774c371c11d493c34eb"
+      }
+    },
+    {
+      "id": "idiom:患難與共",
+      "event_id": "idiom:患難與共",
+      "word": "患難與共",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "在艱困危急的處境中彼此扶持、共同承擔壓力。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "在艱困危急的處境中彼此扶持、共同承擔壓力。"
+      },
+      "related_news": {
+        "event_id": "cna-876dd43a9843ffd979e5",
+        "method": "shared_character",
+        "seed_word": "難民",
+        "shared_character": "難",
+        "path": [
+          {
+            "from": "難民",
+            "to": "患難與共",
+            "character": "難"
+          }
+        ],
+        "source_id": "rss-54b63d10f70ce6860a22"
+      }
+    },
+    {
+      "id": "idiom:一舉兩得",
+      "event_id": "idiom:一舉兩得",
+      "word": "一舉兩得",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "採取一項行動卻同時收穫兩方面的好處。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "採取一項行動卻同時收穫兩方面的好處。"
+      },
+      "related_news": {
+        "event_id": "cna-fa50e9d46e8e9c3464e0",
+        "method": "shared_character",
+        "seed_word": "選舉",
+        "shared_character": "舉",
+        "path": [
+          {
+            "from": "選舉",
+            "to": "一舉兩得",
+            "character": "舉"
+          }
+        ],
+        "source_id": "rss-2bbfb6bb1b742103fa8a"
+      }
+    },
+    {
+      "id": "idiom:舉一反三",
+      "event_id": "idiom:舉一反三",
+      "word": "舉一反三",
+      "content_kind": "idiom",
+      "kind": "成語",
+      "answer_domain": "culture",
+      "difficulty": "medium",
+      "answer_score": 84,
+      "clue": "從一件已知事例類推理解其他相通的道理。（4字）",
+      "clue_style": "magazine-v1",
+      "clue_kind": "meaning",
+      "clue_profile": "experienced-adults-v1",
+      "knowledge_source": {
+        "publisher": "時事填字樂詞義編輯庫",
+        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
+        "meaning": "從一件已知事例類推理解其他相通的道理。"
+      },
+      "related_news": {
+        "event_id": "cna-fa50e9d46e8e9c3464e0",
+        "method": "shared_character",
+        "seed_word": "選舉",
+        "shared_character": "舉",
+        "path": [
+          {
+            "from": "選舉",
+            "to": "舉一反三",
+            "character": "舉"
+          }
+        ],
+        "source_id": "rss-2bbfb6bb1b742103fa8a"
+      }
+    },
+    {
       "id": "idiom:防患未然",
       "event_id": "idiom:防患未然",
       "word": "防患未然",
@@ -64076,39 +64984,6 @@
       }
     },
     {
-      "id": "idiom:平易近人",
-      "event_id": "idiom:平易近人",
-      "word": "平易近人",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "態度謙和親切、不擺架子，或指文字淺白容易理解。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "態度謙和親切、不擺架子，或指文字淺白容易理解。"
-      },
-      "related_news": {
-        "event_id": "cna-bfd0af7f8e0b38d60625",
-        "method": "shared_character",
-        "seed_word": "人工智慧",
-        "shared_character": "人",
-        "path": [
-          {
-            "from": "人工智慧",
-            "to": "平易近人",
-            "character": "人"
-          }
-        ],
-        "source_id": "rss-6555aa9c48d189529568"
-      }
-    },
-    {
       "id": "idiom:安居樂業",
       "event_id": "idiom:安居樂業",
       "word": "安居樂業",
@@ -64238,39 +65113,6 @@
           }
         ],
         "source_id": "rss-354cf756a9eb8cd11bab"
-      }
-    },
-    {
-      "id": "idiom:洞燭機先",
-      "event_id": "idiom:洞燭機先",
-      "word": "洞燭機先",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "在事態尚未明朗前，便能預先看透關鍵動向。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "在事態尚未明朗前，便能預先看透關鍵動向。"
-      },
-      "related_news": {
-        "event_id": "cna-3bae73fdd1c18443c956",
-        "method": "shared_character",
-        "seed_word": "先發",
-        "shared_character": "先",
-        "path": [
-          {
-            "from": "先發",
-            "to": "洞燭機先",
-            "character": "先"
-          }
-        ],
-        "source_id": "rss-00bec11a768af9fe52ee"
       }
     },
     {
@@ -64406,39 +65248,6 @@
       }
     },
     {
-      "id": "idiom:竹報平安",
-      "event_id": "idiom:竹報平安",
-      "word": "竹報平安",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "傳統書信與吉祥圖案中，借植物意象傳達家人無恙的祝頌語。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "傳統書信與吉祥圖案中，借植物意象傳達家人無恙的祝頌語。"
-      },
-      "related_news": {
-        "event_id": "cna-3ac51569ed1b67a92278",
-        "method": "shared_character",
-        "seed_word": "國家安全",
-        "shared_character": "安",
-        "path": [
-          {
-            "from": "國家安全",
-            "to": "竹報平安",
-            "character": "安"
-          }
-        ],
-        "source_id": "rss-8c3f8ee699bc2ef3ff08"
-      }
-    },
-    {
       "id": "idiom:全力以赴",
       "event_id": "idiom:全力以赴",
       "word": "全力以赴",
@@ -64469,39 +65278,6 @@
           }
         ],
         "source_id": "rss-8c3f8ee699bc2ef3ff08"
-      }
-    },
-    {
-      "id": "idiom:隨機應變",
-      "event_id": "idiom:隨機應變",
-      "word": "隨機應變",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "隨著臨時出現的狀況靈活調整對策，不死守成規。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "隨著臨時出現的狀況靈活調整對策，不死守成規。"
-      },
-      "related_news": {
-        "event_id": "cna-0d9c62b55c3f8cf11ac6",
-        "method": "shared_character",
-        "seed_word": "供應鏈",
-        "shared_character": "應",
-        "path": [
-          {
-            "from": "供應鏈",
-            "to": "隨機應變",
-            "character": "應"
-          }
-        ],
-        "source_id": "rss-39d0648bdac3655acc7e"
       }
     },
     {
@@ -64667,138 +65443,6 @@
           }
         ],
         "source_id": "rss-d984e2837f712ad99992"
-      }
-    },
-    {
-      "id": "idiom:當機立斷",
-      "event_id": "idiom:當機立斷",
-      "word": "當機立斷",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "面臨關鍵時刻能立刻做出明確決定，毫不猶豫拖延。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "面臨關鍵時刻能立刻做出明確決定，毫不猶豫拖延。"
-      },
-      "related_news": {
-        "event_id": "cna-805c656e49ff6878ebab",
-        "method": "shared_character",
-        "seed_word": "無人機",
-        "shared_character": "機",
-        "path": [
-          {
-            "from": "無人機",
-            "to": "當機立斷",
-            "character": "機"
-          }
-        ],
-        "source_id": "rss-4e1266076b1f3570450c"
-      }
-    },
-    {
-      "id": "idiom:有備無患",
-      "event_id": "idiom:有備無患",
-      "word": "有備無患",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "事先做好妥善準備，遇到突發狀況便能免於禍害。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "事先做好妥善準備，遇到突發狀況便能免於禍害。"
-      },
-      "related_news": {
-        "event_id": "cna-805c656e49ff6878ebab",
-        "method": "shared_character",
-        "seed_word": "無人機",
-        "shared_character": "無",
-        "path": [
-          {
-            "from": "無人機",
-            "to": "有備無患",
-            "character": "無"
-          }
-        ],
-        "source_id": "rss-4e1266076b1f3570450c"
-      }
-    },
-    {
-      "id": "idiom:生機盎然",
-      "event_id": "idiom:生機盎然",
-      "word": "生機盎然",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "充滿旺盛生命力與蓬勃發展的氣息。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "充滿旺盛生命力與蓬勃發展的氣息。"
-      },
-      "related_news": {
-        "event_id": "cna-805c656e49ff6878ebab",
-        "method": "shared_character",
-        "seed_word": "無人機",
-        "shared_character": "機",
-        "path": [
-          {
-            "from": "無人機",
-            "to": "生機盎然",
-            "character": "機"
-          }
-        ],
-        "source_id": "rss-4e1266076b1f3570450c"
-      }
-    },
-    {
-      "id": "idiom:患難與共",
-      "event_id": "idiom:患難與共",
-      "word": "患難與共",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "在艱困危急的處境中彼此扶持、共同承擔壓力。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "在艱困危急的處境中彼此扶持、共同承擔壓力。"
-      },
-      "related_news": {
-        "event_id": "cna-3c7c301f7307036a47d0",
-        "method": "shared_character",
-        "seed_word": "難民",
-        "shared_character": "難",
-        "path": [
-          {
-            "from": "難民",
-            "to": "患難與共",
-            "character": "難"
-          }
-        ],
-        "source_id": "rss-127aa71226f1f585780c"
       }
     },
     {
@@ -65294,72 +65938,6 @@
           }
         ],
         "source_id": "rss-d9a826dbfda6ddff4ae0"
-      }
-    },
-    {
-      "id": "idiom:一舉兩得",
-      "event_id": "idiom:一舉兩得",
-      "word": "一舉兩得",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "採取一項行動卻同時收穫兩方面的好處。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "採取一項行動卻同時收穫兩方面的好處。"
-      },
-      "related_news": {
-        "event_id": "cna-4eaeaf0c3f5dde28533f",
-        "method": "shared_character",
-        "seed_word": "選舉",
-        "shared_character": "舉",
-        "path": [
-          {
-            "from": "選舉",
-            "to": "一舉兩得",
-            "character": "舉"
-          }
-        ],
-        "source_id": "rss-c571fe880bfa433785a2"
-      }
-    },
-    {
-      "id": "idiom:舉一反三",
-      "event_id": "idiom:舉一反三",
-      "word": "舉一反三",
-      "content_kind": "idiom",
-      "kind": "成語",
-      "answer_domain": "culture",
-      "difficulty": "medium",
-      "answer_score": 84,
-      "clue": "從一件已知事例類推理解其他相通的道理。（4字）",
-      "clue_style": "magazine-v1",
-      "clue_kind": "meaning",
-      "clue_profile": "experienced-adults-v1",
-      "knowledge_source": {
-        "publisher": "時事填字樂詞義編輯庫",
-        "url": "https://github.com/echohook/news-crossword-studio/blob/main/core/expansion-definitions.mjs",
-        "meaning": "從一件已知事例類推理解其他相通的道理。"
-      },
-      "related_news": {
-        "event_id": "cna-4eaeaf0c3f5dde28533f",
-        "method": "shared_character",
-        "seed_word": "選舉",
-        "shared_character": "舉",
-        "path": [
-          {
-            "from": "選舉",
-            "to": "舉一反三",
-            "character": "舉"
-          }
-        ],
-        "source_id": "rss-c571fe880bfa433785a2"
       }
     },
     {
@@ -66851,14 +67429,14 @@
   },
   "automation": {
     "enabled": true,
-    "updated_at": "2026-12-19T12:25:39.438Z",
+    "updated_at": "2026-12-19T21:26:57.995Z",
     "window": {
-      "from": "2026-12-13",
-      "to": "2026-12-19"
+      "from": "2026-12-14",
+      "to": "2026-12-20"
     },
     "interval_hours": 6,
     "source_count": 10,
-    "candidate_count": 374,
+    "candidate_count": 373,
     "sources": [
       {
         "id": "cna-politics",
@@ -66945,13 +67523,13 @@
     "status": "UPDATED",
     "method": "RSS 七天新聞；事件、主題聯想、共字延伸與成語；延伸知識不冒充新聞事實",
     "generation_check": {
-      "issue_date": "2026-12-19",
+      "issue_date": "2026-12-20",
       "tested_count": 15,
       "generated_count": 15,
       "seed": 2,
       "attempts": 16,
       "backtrack": true,
-      "fingerprint": "42fed3cea1b2365dab4147cb988c97b63963cbe971d105dce02b976946301756",
+      "fingerprint": "996afdb7132bcb4210dc713831dec4a32c53da2b61a4123706f31223958304be",
       "grid_valid": true,
       "editorial_valid": true,
       "nonrepeating": true
